@@ -1,0 +1,72 @@
+{
+    "de|deepl": {
+        "avg_sentence_length": 30.31,
+        "std_sentence_length": 11.768683018927819,
+        "wrong_prediction_rate": 0.267
+    },
+    "fr|deepl": {
+        "avg_sentence_length": 29.95281124497992,
+        "std_sentence_length": 11.741474824430062,
+        "wrong_prediction_rate": 0.24899598393574296
+    },
+    "es|deepl": {
+        "avg_sentence_length": 30.7,
+        "std_sentence_length": 12.046576277100478,
+        "wrong_prediction_rate": 0.235
+    },
+    "it|deepl": {
+        "avg_sentence_length": 29.51751751751752,
+        "std_sentence_length": 11.700185373797488,
+        "wrong_prediction_rate": 0.2552552552552553
+    },
+    "pt|deepl": {
+        "avg_sentence_length": 30.338,
+        "std_sentence_length": 11.733360814361756,
+        "wrong_prediction_rate": 0.255
+    },
+    "nl|deepl": {
+        "avg_sentence_length": 30.341,
+        "std_sentence_length": 11.863166482857771,
+        "wrong_prediction_rate": 0.264
+    },
+    "ro|deepl": {
+        "avg_sentence_length": 29.92092092092092,
+        "std_sentence_length": 11.506048057202237,
+        "wrong_prediction_rate": 0.2532532532532532
+    },
+    "de|m2m12B": {
+        "avg_sentence_length": 28.786585365853657,
+        "std_sentence_length": 11.096911555196376,
+        "wrong_prediction_rate": 0.2845528455284553
+    },
+    "fr|m2m12B": {
+        "avg_sentence_length": 29.593561368209254,
+        "std_sentence_length": 11.449293283557463,
+        "wrong_prediction_rate": 0.25050301810865194
+    },
+    "es|m2m12B": {
+        "avg_sentence_length": 30.36016096579477,
+        "std_sentence_length": 11.850980414928362,
+        "wrong_prediction_rate": 0.23440643863179078
+    },
+    "it|m2m12B": {
+        "avg_sentence_length": 28.821096173733196,
+        "std_sentence_length": 11.166505613178998,
+        "wrong_prediction_rate": 0.2647362978283351
+    },
+    "pt|m2m12B": {
+        "avg_sentence_length": 29.756294058408862,
+        "std_sentence_length": 11.571965949382614,
+        "wrong_prediction_rate": 0.2668680765357503
+    },
+    "nl|m2m12B": {
+        "avg_sentence_length": 29.596969696969698,
+        "std_sentence_length": 11.215708271410449,
+        "wrong_prediction_rate": 0.26262626262626265
+    },
+    "ro|m2m12B": {
+        "avg_sentence_length": 29.61608040201005,
+        "std_sentence_length": 11.16956303557108,
+        "wrong_prediction_rate": 0.2522613065326633
+    }
+}

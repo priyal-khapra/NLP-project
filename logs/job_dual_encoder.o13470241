@@ -1,0 +1,23 @@
+Starting test.py at Mon Apr 28 11:16:04 CDT 2025...
+
+====== Training for DE ======
+2025-04-28 11:16:27.824296: I tensorflow/core/platform/cpu_feature_guard.cc:193] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX2 AVX512F AVX512_VNNI FMA
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2025-04-28 11:16:28.140467: I tensorflow/core/util/port.cc:104] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2025-04-28 11:16:28.301753: W tensorflow/compiler/xla/stream_executor/platform/default/dso_loader.cc:64] Could not load dynamic library 'libcudart.so.11.0'; dlerror: libcudart.so.11.0: cannot open shared object file: No such file or directory; LD_LIBRARY_PATH: /sw/eb/sw/CUDA/12.4.1/nvvm/lib64:/sw/eb/sw/CUDA/12.4.1/extras/CUPTI/lib64:/sw/eb/sw/CUDA/12.4.1/lib:/sw/eb/sw/Python/3.10.8-GCCcore-12.2.0/lib:/sw/eb/sw/libffi/3.4.4-GCCcore-12.2.0/lib64:/sw/eb/sw/GMP/6.2.1-GCCcore-12.2.0/lib:/sw/eb/sw/XZ/5.2.7-GCCcore-12.2.0/lib:/sw/eb/sw/SQLite/3.39.4-GCCcore-12.2.0/lib:/sw/eb/sw/Tcl/8.6.12-GCCcore-12.2.0/lib:/sw/eb/sw/libreadline/8.2-GCCcore-12.2.0/lib:/sw/eb/sw/bzip2/1.0.8-GCCcore-12.2.0/lib:/sw/eb/sw/ncurses/6.3-GCCcore-12.2.0/lib:/sw/eb/sw/binutils/2.39-GCCcore-12.2.0/lib:/sw/eb/sw/zlib/1.2.12-GCCcore-12.2.0/lib:/sw/eb/sw/GCCcore/12.2.0/lib64:/sw/eb/sw/OpenSSL/1.1/lib64:/usr/local/cuda/lib64::
+2025-04-28 11:16:28.301797: I tensorflow/compiler/xla/stream_executor/cuda/cudart_stub.cc:29] Ignore above cudart dlerror if you do not have a GPU set up on your machine.
+2025-04-28 11:16:30.232670: W tensorflow/compiler/xla/stream_executor/platform/default/dso_loader.cc:64] Could not load dynamic library 'libnvinfer.so.7'; dlerror: libnvinfer.so.7: cannot open shared object file: No such file or directory; LD_LIBRARY_PATH: /sw/eb/sw/CUDA/12.4.1/nvvm/lib64:/sw/eb/sw/CUDA/12.4.1/extras/CUPTI/lib64:/sw/eb/sw/CUDA/12.4.1/lib:/sw/eb/sw/Python/3.10.8-GCCcore-12.2.0/lib:/sw/eb/sw/libffi/3.4.4-GCCcore-12.2.0/lib64:/sw/eb/sw/GMP/6.2.1-GCCcore-12.2.0/lib:/sw/eb/sw/XZ/5.2.7-GCCcore-12.2.0/lib:/sw/eb/sw/SQLite/3.39.4-GCCcore-12.2.0/lib:/sw/eb/sw/Tcl/8.6.12-GCCcore-12.2.0/lib:/sw/eb/sw/libreadline/8.2-GCCcore-12.2.0/lib:/sw/eb/sw/bzip2/1.0.8-GCCcore-12.2.0/lib:/sw/eb/sw/ncurses/6.3-GCCcore-12.2.0/lib:/sw/eb/sw/binutils/2.39-GCCcore-12.2.0/lib:/sw/eb/sw/zlib/1.2.12-GCCcore-12.2.0/lib:/sw/eb/sw/GCCcore/12.2.0/lib64:/sw/eb/sw/OpenSSL/1.1/lib64:/usr/local/cuda/lib64::
+2025-04-28 11:16:30.233054: W tensorflow/compiler/xla/stream_executor/platform/default/dso_loader.cc:64] Could not load dynamic library 'libnvinfer_plugin.so.7'; dlerror: libnvinfer_plugin.so.7: cannot open shared object file: No such file or directory; LD_LIBRARY_PATH: /sw/eb/sw/CUDA/12.4.1/nvvm/lib64:/sw/eb/sw/CUDA/12.4.1/extras/CUPTI/lib64:/sw/eb/sw/CUDA/12.4.1/lib:/sw/eb/sw/Python/3.10.8-GCCcore-12.2.0/lib:/sw/eb/sw/libffi/3.4.4-GCCcore-12.2.0/lib64:/sw/eb/sw/GMP/6.2.1-GCCcore-12.2.0/lib:/sw/eb/sw/XZ/5.2.7-GCCcore-12.2.0/lib:/sw/eb/sw/SQLite/3.39.4-GCCcore-12.2.0/lib:/sw/eb/sw/Tcl/8.6.12-GCCcore-12.2.0/lib:/sw/eb/sw/libreadline/8.2-GCCcore-12.2.0/lib:/sw/eb/sw/bzip2/1.0.8-GCCcore-12.2.0/lib:/sw/eb/sw/ncurses/6.3-GCCcore-12.2.0/lib:/sw/eb/sw/binutils/2.39-GCCcore-12.2.0/lib:/sw/eb/sw/zlib/1.2.12-GCCcore-12.2.0/lib:/sw/eb/sw/GCCcore/12.2.0/lib64:/sw/eb/sw/OpenSSL/1.1/lib64:/usr/local/cuda/lib64::
+2025-04-28 11:16:30.233085: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Cannot dlopen some TensorRT libraries. If you would like to use Nvidia GPU with TensorRT, please make sure the missing libraries mentioned above are installed properly.
+Traceback (most recent call last):
+  File "/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/dual_encoder_fusion.py", line 178, in <module>
+    train_one_language(lang)
+  File "/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/dual_encoder_fusion.py", line 95, in train_one_language
+    class_weights = compute_class_weights(train_dataset)
+  File "/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/dual_encoder_fusion.py", line 155, in compute_class_weights
+    labels = [b.sentiments for b in dataset]
+  File "/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/dual_encoder_fusion.py", line 155, in <listcomp>
+    labels = [b.sentiments for b in dataset]
+AttributeError: 'tuple' object has no attribute 'sentiments'
+[Mon Apr 28 11:16:36 CDT 2025] Duration: 00:00:32 (Exit code: 1)
+

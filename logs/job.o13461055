@@ -1,0 +1,1502 @@
+sending incremental file list
+./
+test.jsonl
+train.jsonl
+validation.jsonl
+
+sent 1.95M bytes  received 76 bytes  3.89M bytes/sec
+total size is 1.94M  speedup is 1.00
+Starting training at Sun Apr 27 10:13:12 CDT 2025...
+[INFO] Training SPC model on deepl/from_en_to_es with model bertin-project/bertin-roberta-base-spanish
+2025-04-27 10:17:58.388429: I tensorflow/core/platform/cpu_feature_guard.cc:193] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX2 AVX512F AVX512_VNNI FMA
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2025-04-27 10:18:28.014981: I tensorflow/core/util/port.cc:104] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2025-04-27 10:18:33.453819: W tensorflow/compiler/xla/stream_executor/platform/default/dso_loader.cc:64] Could not load dynamic library 'libcudart.so.11.0'; dlerror: libcudart.so.11.0: cannot open shared object file: No such file or directory; LD_LIBRARY_PATH: /sw/eb/sw/CUDA/12.4.1/nvvm/lib64:/sw/eb/sw/CUDA/12.4.1/extras/CUPTI/lib64:/sw/eb/sw/CUDA/12.4.1/lib:/sw/eb/sw/Python/3.10.8-GCCcore-12.2.0/lib:/sw/eb/sw/libffi/3.4.4-GCCcore-12.2.0/lib64:/sw/eb/sw/GMP/6.2.1-GCCcore-12.2.0/lib:/sw/eb/sw/XZ/5.2.7-GCCcore-12.2.0/lib:/sw/eb/sw/SQLite/3.39.4-GCCcore-12.2.0/lib:/sw/eb/sw/Tcl/8.6.12-GCCcore-12.2.0/lib:/sw/eb/sw/libreadline/8.2-GCCcore-12.2.0/lib:/sw/eb/sw/bzip2/1.0.8-GCCcore-12.2.0/lib:/sw/eb/sw/ncurses/6.3-GCCcore-12.2.0/lib:/sw/eb/sw/binutils/2.39-GCCcore-12.2.0/lib:/sw/eb/sw/zlib/1.2.12-GCCcore-12.2.0/lib:/sw/eb/sw/GCCcore/12.2.0/lib64:/sw/eb/sw/OpenSSL/1.1/lib64:/usr/local/cuda/lib64::
+2025-04-27 10:18:33.483573: I tensorflow/compiler/xla/stream_executor/cuda/cudart_stub.cc:29] Ignore above cudart dlerror if you do not have a GPU set up on your machine.
+2025-04-27 10:19:41.198334: W tensorflow/compiler/xla/stream_executor/platform/default/dso_loader.cc:64] Could not load dynamic library 'libnvinfer.so.7'; dlerror: libnvinfer.so.7: cannot open shared object file: No such file or directory; LD_LIBRARY_PATH: /sw/eb/sw/CUDA/12.4.1/nvvm/lib64:/sw/eb/sw/CUDA/12.4.1/extras/CUPTI/lib64:/sw/eb/sw/CUDA/12.4.1/lib:/sw/eb/sw/Python/3.10.8-GCCcore-12.2.0/lib:/sw/eb/sw/libffi/3.4.4-GCCcore-12.2.0/lib64:/sw/eb/sw/GMP/6.2.1-GCCcore-12.2.0/lib:/sw/eb/sw/XZ/5.2.7-GCCcore-12.2.0/lib:/sw/eb/sw/SQLite/3.39.4-GCCcore-12.2.0/lib:/sw/eb/sw/Tcl/8.6.12-GCCcore-12.2.0/lib:/sw/eb/sw/libreadline/8.2-GCCcore-12.2.0/lib:/sw/eb/sw/bzip2/1.0.8-GCCcore-12.2.0/lib:/sw/eb/sw/ncurses/6.3-GCCcore-12.2.0/lib:/sw/eb/sw/binutils/2.39-GCCcore-12.2.0/lib:/sw/eb/sw/zlib/1.2.12-GCCcore-12.2.0/lib:/sw/eb/sw/GCCcore/12.2.0/lib64:/sw/eb/sw/OpenSSL/1.1/lib64:/usr/local/cuda/lib64::
+2025-04-27 10:19:41.207328: W tensorflow/compiler/xla/stream_executor/platform/default/dso_loader.cc:64] Could not load dynamic library 'libnvinfer_plugin.so.7'; dlerror: libnvinfer_plugin.so.7: cannot open shared object file: No such file or directory; LD_LIBRARY_PATH: /sw/eb/sw/CUDA/12.4.1/nvvm/lib64:/sw/eb/sw/CUDA/12.4.1/extras/CUPTI/lib64:/sw/eb/sw/CUDA/12.4.1/lib:/sw/eb/sw/Python/3.10.8-GCCcore-12.2.0/lib:/sw/eb/sw/libffi/3.4.4-GCCcore-12.2.0/lib64:/sw/eb/sw/GMP/6.2.1-GCCcore-12.2.0/lib:/sw/eb/sw/XZ/5.2.7-GCCcore-12.2.0/lib:/sw/eb/sw/SQLite/3.39.4-GCCcore-12.2.0/lib:/sw/eb/sw/Tcl/8.6.12-GCCcore-12.2.0/lib:/sw/eb/sw/libreadline/8.2-GCCcore-12.2.0/lib:/sw/eb/sw/bzip2/1.0.8-GCCcore-12.2.0/lib:/sw/eb/sw/ncurses/6.3-GCCcore-12.2.0/lib:/sw/eb/sw/binutils/2.39-GCCcore-12.2.0/lib:/sw/eb/sw/zlib/1.2.12-GCCcore-12.2.0/lib:/sw/eb/sw/GCCcore/12.2.0/lib64:/sw/eb/sw/OpenSSL/1.1/lib64:/usr/local/cuda/lib64::
+2025-04-27 10:19:41.207399: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Cannot dlopen some TensorRT libraries. If you would like to use Nvidia GPU with TensorRT, please make sure the missing libraries mentioned above are installed properly.
+2025-04-27 10:20:41.355 | INFO     | tscbench.commands.finetuning:finetune_tsc:83 - Launching finetuning of bertin-roberta-base-spanish model with architecture spc_model_default.json over MAD_TSC_deepl_from_en_to_es.json dataset
+2025-04-27 10:20:41.355 | INFO     | tscbench.finetuning.finetuner:__init__:92 - Only best models will be kept
+2025-04-27 10:20:41.498 | INFO     | tscbench.finetuning.finetuner:__init__:103 - Experiment Dir: None
+2025-04-27 10:20:41.498 | INFO     | tscbench.finetuning.finetuner:__init__:104 - Data Dir: None
+2025-04-27 10:20:41.498 | INFO     | tscbench.finetuning.finetuner:__init__:105 - Experiment Scratch: None
+2025-04-27 10:20:41.498 | INFO     | tscbench.finetuning.finetuner:__init__:106 - Data Scratch: None
+2025-04-27 10:20:41.498 | INFO     | tscbench.finetuning.finetuner:__init__:112 - Max batch size per gpu: 16
+2025-04-27 10:20:41.498 | INFO     | tscbench.finetuning.finetuner:run:247 - Creating folders experiment
+CRITICAL:root:/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/experiments/run_outputs/deepl_from_en_to_es_es_spc/spc_deepl_from_en_to_es_es_exp
+2025-04-27 10:20:41.502 | INFO     | tscbench.finetuning.finetuner:run:249 - Creating pipeline experiment
+2025-04-27 10:20:41.502 | INFO     | tscbench.finetuning.finetuner:run:251 - Running experiment
+[I 2025-04-27 10:20:44,782] Using an existing study with name 'best_top5_spc_deepl_from_en_to_es_es_exp' instead of creating a new one.
+[rank: 0] Seed set to 343
+CRITICAL:root:['upbeat_feistel_trial_2']
+CRITICAL:root:True
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+You are using a CUDA device ('NVIDIA A100-PCIE-40GB') that has Tensor Cores. To properly utilize them, you should set `torch.set_float32_matmul_precision('medium' | 'high')` which will trade-off precision for performance. For more details, read https://pytorch.org/docs/stable/generated/torch.set_float32_matmul_precision.html#torch.set_float32_matmul_precision
+CRITICAL:root:layers frozen
+Check type of computing device
+Found g015 as computing device
+job id is 13461055
+Sampled config: {'batch_size': 32, 'lr': 2e-05, 'epochs': 40, 'seeds': 343}
+Setting seed to 343
+{'optimizer': {'scheduler': 'warmup_linear', 'hyperparameters': {'batch_size': [32], 'lr': [2e-05], 'epochs': [40], 'seeds': [42, 302, 668, 745, 343]}, 'checkpoint_metrics': {'validation_loss': 'min', 'validation_f1score': 'max'}, 'optuna_metrics': {'test_loss': 'min', 'test_f1score': 'max'}, 'adam_epsilon': 1e-06, 'weight_decay': 0.01, 'proportion_warmup': 0.06, 'precision': 16, 'max_batch_size_per_gpu': 16, 'num_workers': 2, 'direction': 'min'}, 'freeze_layers': [], 'freeze_representation_layer': False, 'partial_gradient_wordsembeddings': False}
+Max batch size per gpu is 16
+Effective batch size is 32, batch size per gpu is 16
+Effective batch size: 32
+Dataloader batch size: 16
+{'tied': False}
+Custom name: upbeat_feistel
+Absa model is spc
+Starting training
+Creating checkpoint callback
+Creating checkpoint callback for metric  validation_loss_sg min
+Creating checkpoint callback for metric  validation_f1score_sg max
+Creating early stopping callback
+Loading pl configuration flags
+Max epochs  40
+Starting training
+  0%|          | 0/3810 [00:00<?, ?it/s]  8%|▊         | 315/3810 [00:00<00:01, 3146.01it/s] 20%|█▉        | 755/3810 [00:00<00:00, 3881.39it/s] 32%|███▏      | 1210/3810 [00:00<00:00, 4183.51it/s] 44%|████▍     | 1672/3810 [00:00<00:00, 4354.73it/s] 56%|█████▋    | 2146/3810 [00:00<00:00, 4491.53it/s] 69%|██████▊   | 2616/3810 [00:00<00:00, 4559.97it/s] 81%|████████  | 3093/3810 [00:00<00:00, 4625.11it/s] 94%|█████████▍| 3573/3810 [00:00<00:00, 4678.02it/s]100%|██████████| 3810/3810 [00:00<00:00, 4472.98it/s]
+  0%|          | 0/1000 [00:00<?, ?it/s] 46%|████▌     | 455/1000 [00:00<00:00, 4549.59it/s] 91%|█████████▏| 913/1000 [00:00<00:00, 4562.05it/s]100%|██████████| 1000/1000 [00:00<00:00, 4556.28it/s]
+  0%|          | 0/300 [00:00<?, ?it/s]100%|██████████| 300/300 [00:00<00:00, 4558.22it/s]
+WARNING:root:0 over 5110 entries were filtered
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+
+  | Name                        | Type               | Params | Mode 
+---------------------------------------------------------------------------
+0 | model_mlm                   | RobertaForMaskedLM | 124 M  | eval 
+1 | model                       | SpcModel           | 124 M  | train
+2 | validation_tracking_metrics | ModuleDict         | 0      | train
+---------------------------------------------------------------------------
+125 M     Trainable params
+0         Non-trainable params
+125 M     Total params
+501.152   Total estimated model params size (MB)
+14        Modules in train mode
+230       Modules in eval mode
+/scratch/user/ps41/ws/nlp/nlpvenv/lib/python3.10/site-packages/torch/utils/data/dataloader.py:624: UserWarning: This DataLoader will create 2 worker processes in total. Our suggested max number of worker in current system is 1, which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  warnings.warn(
+dataset sg train has 3810 examples
+dataset sg validation has 1000 examples
+dataset sg test has 300 examples
+/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/src/tscbench/finetuning/plightning/plfinetuneabsa.py:555: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/src/tscbench/finetuning/plightning/plfinetuneabsa.py:535: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+Metric validation_f1score_sg improved. New best score: 0.291
+Epoch 0, global step 39: 'validation_loss_sg' reached 1.08336 (best 1.08336), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_loss_sg/upbeat_feistel#validation_loss_sg=1.0834.ckpt' as top 1
+Epoch 0, global step 39: 'validation_f1score_sg' reached 0.29071 (best 0.29071), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/upbeat_feistel#validation_f1score_sg=0.2907.ckpt' as top 1
+Epoch 0, global step 78: 'validation_loss_sg' reached 1.06743 (best 1.06743), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_loss_sg/upbeat_feistel#validation_loss_sg=1.0674.ckpt' as top 1
+Epoch 0, global step 78: 'validation_f1score_sg' was not in top 1
+Epoch 0, global step 117: 'validation_loss_sg' was not in top 1
+Epoch 0, global step 117: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved. New best score: 1.085
+Metric validation_f1score_sg improved by 0.093 >= min_delta = 0.0. New best score: 0.383
+Epoch 1, global step 158: 'validation_loss_sg' reached 0.99426 (best 0.99426), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_loss_sg/upbeat_feistel#validation_loss_sg=0.9943.ckpt' as top 1
+Epoch 1, global step 158: 'validation_f1score_sg' reached 0.38332 (best 0.38332), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/upbeat_feistel#validation_f1score_sg=0.3833.ckpt' as top 1
+Metric validation_f1score_sg improved by 0.121 >= min_delta = 0.0. New best score: 0.505
+Epoch 1, global step 197: 'validation_loss_sg' reached 0.92813 (best 0.92813), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_loss_sg/upbeat_feistel#validation_loss_sg=0.9281.ckpt' as top 1
+Epoch 1, global step 197: 'validation_f1score_sg' reached 0.50453 (best 0.50453), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/upbeat_feistel#validation_f1score_sg=0.5045.ckpt' as top 1
+Metric validation_f1score_sg improved by 0.060 >= min_delta = 0.0. New best score: 0.564
+Epoch 1, global step 236: 'validation_loss_sg' reached 0.84463 (best 0.84463), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_loss_sg/upbeat_feistel#validation_loss_sg=0.8446.ckpt' as top 1
+Epoch 1, global step 236: 'validation_f1score_sg' reached 0.56427 (best 0.56427), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/upbeat_feistel#validation_f1score_sg=0.5643.ckpt' as top 1
+Metric train_loss improved by 0.097 >= min_delta = 0.0. New best score: 0.988
+Metric validation_f1score_sg improved by 0.047 >= min_delta = 0.0. New best score: 0.612
+Epoch 2, global step 277: 'validation_loss_sg' reached 0.81982 (best 0.81982), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_loss_sg/upbeat_feistel#validation_loss_sg=0.8198.ckpt' as top 1
+Epoch 2, global step 277: 'validation_f1score_sg' reached 0.61157 (best 0.61157), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/upbeat_feistel#validation_f1score_sg=0.6116.ckpt' as top 1
+Metric validation_f1score_sg improved by 0.020 >= min_delta = 0.0. New best score: 0.631
+Epoch 2, global step 316: 'validation_loss_sg' was not in top 1
+Epoch 2, global step 316: 'validation_f1score_sg' reached 0.63128 (best 0.63128), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/upbeat_feistel#validation_f1score_sg=0.6313.ckpt' as top 1
+Metric validation_f1score_sg improved by 0.007 >= min_delta = 0.0. New best score: 0.638
+Epoch 2, global step 355: 'validation_loss_sg' reached 0.80715 (best 0.80715), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_loss_sg/upbeat_feistel#validation_loss_sg=0.8071.ckpt' as top 1
+Epoch 2, global step 355: 'validation_f1score_sg' reached 0.63801 (best 0.63801), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/upbeat_feistel#validation_f1score_sg=0.6380.ckpt' as top 1
+Metric train_loss improved by 0.216 >= min_delta = 0.0. New best score: 0.771
+Epoch 3, global step 396: 'validation_loss_sg' was not in top 1
+Epoch 3, global step 396: 'validation_f1score_sg' was not in top 1
+Epoch 3, global step 435: 'validation_loss_sg' was not in top 1
+Epoch 3, global step 435: 'validation_f1score_sg' was not in top 1
+Metric validation_f1score_sg improved by 0.006 >= min_delta = 0.0. New best score: 0.644
+Epoch 3, global step 474: 'validation_loss_sg' was not in top 1
+Epoch 3, global step 474: 'validation_f1score_sg' reached 0.64391 (best 0.64391), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/upbeat_feistel#validation_f1score_sg=0.6439.ckpt' as top 1
+Metric train_loss improved by 0.294 >= min_delta = 0.0. New best score: 0.478
+Epoch 4, global step 515: 'validation_loss_sg' was not in top 1
+Epoch 4, global step 515: 'validation_f1score_sg' was not in top 1
+Epoch 4, global step 554: 'validation_loss_sg' was not in top 1
+Epoch 4, global step 554: 'validation_f1score_sg' was not in top 1
+Epoch 4, global step 593: 'validation_loss_sg' was not in top 1
+Epoch 4, global step 593: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.262 >= min_delta = 0.0. New best score: 0.216
+Metric validation_f1score_sg improved by 0.001 >= min_delta = 0.0. New best score: 0.644
+Epoch 5, global step 634: 'validation_loss_sg' was not in top 1
+Epoch 5, global step 634: 'validation_f1score_sg' reached 0.64441 (best 0.64441), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/upbeat_feistel#validation_f1score_sg=0.6444.ckpt' as top 1
+Epoch 5, global step 673: 'validation_loss_sg' was not in top 1
+Epoch 5, global step 673: 'validation_f1score_sg' was not in top 1
+Epoch 5, global step 712: 'validation_loss_sg' was not in top 1
+Epoch 5, global step 712: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.090 >= min_delta = 0.0. New best score: 0.126
+Epoch 6, global step 753: 'validation_loss_sg' was not in top 1
+Epoch 6, global step 753: 'validation_f1score_sg' was not in top 1
+Epoch 6, global step 792: 'validation_loss_sg' was not in top 1
+Epoch 6, global step 792: 'validation_f1score_sg' was not in top 1
+Epoch 6, global step 831: 'validation_loss_sg' was not in top 1
+Epoch 6, global step 831: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.024 >= min_delta = 0.0. New best score: 0.102
+Epoch 7, global step 872: 'validation_loss_sg' was not in top 1
+Epoch 7, global step 872: 'validation_f1score_sg' was not in top 1
+Epoch 7, global step 911: 'validation_loss_sg' was not in top 1
+Epoch 7, global step 911: 'validation_f1score_sg' was not in top 1
+Epoch 7, global step 950: 'validation_loss_sg' was not in top 1
+Epoch 7, global step 950: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.035 >= min_delta = 0.0. New best score: 0.068
+Epoch 8, global step 991: 'validation_loss_sg' was not in top 1
+Epoch 8, global step 991: 'validation_f1score_sg' was not in top 1
+Epoch 8, global step 1030: 'validation_loss_sg' was not in top 1
+Epoch 8, global step 1030: 'validation_f1score_sg' was not in top 1
+Epoch 8, global step 1069: 'validation_loss_sg' was not in top 1
+Epoch 8, global step 1069: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.015 >= min_delta = 0.0. New best score: 0.053
+Epoch 9, global step 1110: 'validation_loss_sg' was not in top 1
+Epoch 9, global step 1110: 'validation_f1score_sg' was not in top 1
+Epoch 9, global step 1149: 'validation_loss_sg' was not in top 1
+Epoch 9, global step 1149: 'validation_f1score_sg' was not in top 1
+Epoch 9, global step 1188: 'validation_loss_sg' was not in top 1
+Epoch 9, global step 1188: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.015 >= min_delta = 0.0. New best score: 0.038
+Epoch 10, global step 1229: 'validation_loss_sg' was not in top 1
+Epoch 10, global step 1229: 'validation_f1score_sg' was not in top 1
+Epoch 10, global step 1268: 'validation_loss_sg' was not in top 1
+Epoch 10, global step 1268: 'validation_f1score_sg' was not in top 1
+Epoch 10, global step 1307: 'validation_loss_sg' was not in top 1
+Epoch 10, global step 1307: 'validation_f1score_sg' was not in top 1
+Epoch 11, global step 1348: 'validation_loss_sg' was not in top 1
+Epoch 11, global step 1348: 'validation_f1score_sg' was not in top 1
+Epoch 11, global step 1387: 'validation_loss_sg' was not in top 1
+Epoch 11, global step 1387: 'validation_f1score_sg' was not in top 1
+Epoch 11, global step 1426: 'validation_loss_sg' was not in top 1
+Epoch 11, global step 1426: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.011 >= min_delta = 0.0. New best score: 0.027
+Epoch 12, global step 1467: 'validation_loss_sg' was not in top 1
+Epoch 12, global step 1467: 'validation_f1score_sg' was not in top 1
+Epoch 12, global step 1506: 'validation_loss_sg' was not in top 1
+Epoch 12, global step 1506: 'validation_f1score_sg' was not in top 1
+Epoch 12, global step 1545: 'validation_loss_sg' was not in top 1
+Epoch 12, global step 1545: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.006 >= min_delta = 0.0. New best score: 0.021
+Epoch 13, global step 1586: 'validation_loss_sg' was not in top 1
+Epoch 13, global step 1586: 'validation_f1score_sg' was not in top 1
+Epoch 13, global step 1625: 'validation_loss_sg' was not in top 1
+Epoch 13, global step 1625: 'validation_f1score_sg' was not in top 1
+Epoch 13, global step 1664: 'validation_loss_sg' was not in top 1
+Epoch 13, global step 1664: 'validation_f1score_sg' was not in top 1
+Epoch 14, global step 1705: 'validation_loss_sg' was not in top 1
+Epoch 14, global step 1705: 'validation_f1score_sg' was not in top 1
+Epoch 14, global step 1744: 'validation_loss_sg' was not in top 1
+Epoch 14, global step 1744: 'validation_f1score_sg' was not in top 1
+Epoch 14, global step 1783: 'validation_loss_sg' was not in top 1
+Epoch 14, global step 1783: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.007 >= min_delta = 0.0. New best score: 0.013
+Monitored metric validation_f1score_sg did not improve in the last 30 records. Best score: 0.644. Signaling Trainer to stop.
+Epoch 15, global step 1824: 'validation_loss_sg' was not in top 1
+Epoch 15, global step 1824: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.010 >= min_delta = 0.0. New best score: 0.004
+CRITICAL:root:layers frozen
+Training finished
+Retrieving best models checkpoints
+Copying best models checkpoints to final folder
+[]
+/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/experiments/run_outputs/deepl_from_en_to_es_es_spc/validation_loss_sg
+[]
+/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/experiments/run_outputs/deepl_from_en_to_es_es_spc/validation_f1score_sg
+Computing test and validation sets metrics
+test
+sg
+###
+validation_loss_sg
+###
+{'tied': False}
+  0%|          | 0/3810 [00:00<?, ?it/s] 11%|█         | 405/3810 [00:00<00:00, 4043.19it/s] 22%|██▏       | 850/3810 [00:00<00:00, 4280.66it/s] 34%|███▍      | 1308/3810 [00:00<00:00, 4412.35it/s] 47%|████▋     | 1773/3810 [00:00<00:00, 4505.62it/s] 59%|█████▉    | 2239/3810 [00:00<00:00, 4560.28it/s] 71%|███████   | 2713/3810 [00:00<00:00, 4618.04it/s] 84%|████████▍ | 3191/3810 [00:00<00:00, 4669.24it/s] 96%|█████████▌| 3658/3810 [00:00<00:00, 4668.71it/s]100%|██████████| 3810/3810 [00:00<00:00, 4569.89it/s]
+  0%|          | 0/1000 [00:00<?, ?it/s] 45%|████▌     | 454/1000 [00:00<00:00, 4536.71it/s] 91%|█████████▏| 913/1000 [00:00<00:00, 4562.80it/s]100%|██████████| 1000/1000 [00:00<00:00, 4556.56it/s]
+  0%|          | 0/300 [00:00<?, ?it/s]100%|██████████| 300/300 [00:00<00:00, 4573.18it/s]
+WARNING:root:0 over 5110 entries were filtered
+dataset sg train has 3810 examples
+dataset sg validation has 1000 examples
+dataset sg test has 300 examples
+loading test dataloader
+start predictions for test
+  0%|          | 0/10 [00:00<?, ?it/s] 10%|█         | 1/10 [00:00<00:02,  3.38it/s] 20%|██        | 2/10 [00:00<00:01,  4.34it/s] 30%|███       | 3/10 [00:00<00:01,  4.76it/s] 40%|████      | 4/10 [00:00<00:01,  5.00it/s] 50%|█████     | 5/10 [00:01<00:00,  5.13it/s] 60%|██████    | 6/10 [00:01<00:00,  5.22it/s] 70%|███████   | 7/10 [00:01<00:00,  5.28it/s] 80%|████████  | 8/10 [00:01<00:00,  5.31it/s] 90%|█████████ | 9/10 [00:01<00:00,  5.34it/s]100%|██████████| 10/10 [00:01<00:00,  5.40it/s]
+CRITICAL:root:layers frozen
+predictions done
+300
+computing metrics predictions...
+CrossEntropyLoss()
+True
+['T_destination', '__annotations__', '__call__', '__class__', '__constants__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattr__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__setstate__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', '_apply', '_backward_hooks', '_backward_pre_hooks', '_buffers', '_call_impl', '_compiled_call_impl', '_forward_hooks', '_forward_hooks_always_called', '_forward_hooks_with_kwargs', '_forward_pre_hooks', '_forward_pre_hooks_with_kwargs', '_get_backward_hooks', '_get_backward_pre_hooks', '_get_name', '_is_full_backward_hook', '_load_from_state_dict', '_load_state_dict_post_hooks', '_load_state_dict_pre_hooks', '_maybe_warn_non_full_backward_hook', '_modules', '_named_members', '_non_persistent_buffers_set', '_parameters', '_register_load_state_dict_pre_hook', '_register_state_dict_hook', '_replicate_for_data_parallel', '_save_to_state_dict', '_slow_forward', '_state_dict_hooks', '_state_dict_pre_hooks', '_version', '_wrapped_call_impl', 'add_module', 'apply', 'bfloat16', 'buffers', 'call_super_init', 'children', 'compile', 'cpu', 'cuda', 'double', 'dump_patches', 'eval', 'extra_repr', 'float', 'forward', 'get_buffer', 'get_extra_state', 'get_parameter', 'get_submodule', 'half', 'ignore_index', 'ipu', 'label_smoothing', 'load_state_dict', 'modules', 'mtia', 'named_buffers', 'named_children', 'named_modules', 'named_parameters', 'parameters', 'reduction', 'register_backward_hook', 'register_buffer', 'register_forward_hook', 'register_forward_pre_hook', 'register_full_backward_hook', 'register_full_backward_pre_hook', 'register_load_state_dict_post_hook', 'register_load_state_dict_pre_hook', 'register_module', 'register_parameter', 'register_state_dict_post_hook', 'register_state_dict_pre_hook', 'requires_grad_', 'set_extra_state', 'set_submodule', 'share_memory', 'state_dict', 'to', 'to_empty', 'train', 'training', 'type', 'weight', 'xpu', 'zero_grad']
+computing metrics predictions done
+###
+validation_f1score_sg
+###
+{'tied': False}
+  0%|          | 0/3810 [00:00<?, ?it/s] 10%|█         | 393/3810 [00:00<00:00, 3922.49it/s] 21%|██▏       | 812/3810 [00:00<00:00, 4075.43it/s] 33%|███▎      | 1271/3810 [00:00<00:00, 4309.32it/s] 46%|████▌     | 1736/3810 [00:00<00:00, 4443.21it/s] 58%|█████▊    | 2205/3810 [00:00<00:00, 4529.95it/s] 70%|██████▉   | 2665/3810 [00:00<00:00, 4550.64it/s] 82%|████████▏ | 3135/3810 [00:00<00:00, 4596.78it/s] 95%|█████████▍| 3605/3810 [00:00<00:00, 4627.93it/s]100%|██████████| 3810/3810 [00:00<00:00, 4510.33it/s]
+  0%|          | 0/1000 [00:00<?, ?it/s] 46%|████▌     | 457/1000 [00:00<00:00, 4567.34it/s] 92%|█████████▏| 917/1000 [00:00<00:00, 4582.37it/s]100%|██████████| 1000/1000 [00:00<00:00, 4576.94it/s]
+  0%|          | 0/300 [00:00<?, ?it/s]100%|██████████| 300/300 [00:00<00:00, 4593.91it/s]
+WARNING:root:0 over 5110 entries were filtered
+dataset sg train has 3810 examples
+dataset sg validation has 1000 examples
+dataset sg test has 300 examples
+loading test dataloader
+start predictions for test
+  0%|          | 0/10 [00:00<?, ?it/s] 10%|█         | 1/10 [00:00<00:02,  3.46it/s] 20%|██        | 2/10 [00:00<00:01,  4.41it/s] 30%|███       | 3/10 [00:00<00:01,  4.82it/s] 40%|████      | 4/10 [00:00<00:01,  5.04it/s] 50%|█████     | 5/10 [00:01<00:00,  5.18it/s] 60%|██████    | 6/10 [00:01<00:00,  5.25it/s] 70%|███████   | 7/10 [00:01<00:00,  5.31it/s] 80%|████████  | 8/10 [00:01<00:00,  5.34it/s] 90%|█████████ | 9/10 [00:01<00:00,  5.36it/s]100%|██████████| 10/10 [00:01<00:00,  5.44it/s]
+CRITICAL:root:layers frozen
+predictions done
+300
+computing metrics predictions...
+CrossEntropyLoss()
+True
+['T_destination', '__annotations__', '__call__', '__class__', '__constants__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattr__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__setstate__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', '_apply', '_backward_hooks', '_backward_pre_hooks', '_buffers', '_call_impl', '_compiled_call_impl', '_forward_hooks', '_forward_hooks_always_called', '_forward_hooks_with_kwargs', '_forward_pre_hooks', '_forward_pre_hooks_with_kwargs', '_get_backward_hooks', '_get_backward_pre_hooks', '_get_name', '_is_full_backward_hook', '_load_from_state_dict', '_load_state_dict_post_hooks', '_load_state_dict_pre_hooks', '_maybe_warn_non_full_backward_hook', '_modules', '_named_members', '_non_persistent_buffers_set', '_parameters', '_register_load_state_dict_pre_hook', '_register_state_dict_hook', '_replicate_for_data_parallel', '_save_to_state_dict', '_slow_forward', '_state_dict_hooks', '_state_dict_pre_hooks', '_version', '_wrapped_call_impl', 'add_module', 'apply', 'bfloat16', 'buffers', 'call_super_init', 'children', 'compile', 'cpu', 'cuda', 'double', 'dump_patches', 'eval', 'extra_repr', 'float', 'forward', 'get_buffer', 'get_extra_state', 'get_parameter', 'get_submodule', 'half', 'ignore_index', 'ipu', 'label_smoothing', 'load_state_dict', 'modules', 'mtia', 'named_buffers', 'named_children', 'named_modules', 'named_parameters', 'parameters', 'reduction', 'register_backward_hook', 'register_buffer', 'register_forward_hook', 'register_forward_pre_hook', 'register_full_backward_hook', 'register_full_backward_pre_hook', 'register_load_state_dict_post_hook', 'register_load_state_dict_pre_hook', 'register_module', 'register_parameter', 'register_state_dict_post_hook', 'register_state_dict_pre_hook', 'requires_grad_', 'set_extra_state', 'set_submodule', 'share_memory', 'state_dict', 'to', 'to_empty', 'train', 'training', 'type', 'weight', 'xpu', 'zero_grad']
+computing metrics predictions done
+validation
+sg
+###
+validation_loss_sg
+###
+{'tied': False}
+  0%|          | 0/3810 [00:00<?, ?it/s] 11%|█         | 401/3810 [00:00<00:00, 4003.79it/s] 22%|██▏       | 837/3810 [00:00<00:00, 4212.86it/s] 34%|███▍      | 1297/3810 [00:00<00:00, 4387.40it/s] 46%|████▌     | 1758/3810 [00:00<00:00, 4473.28it/s] 58%|█████▊    | 2224/3810 [00:00<00:00, 4538.72it/s] 71%|███████   | 2697/3810 [00:00<00:00, 4603.11it/s] 83%|████████▎ | 3177/3810 [00:00<00:00, 4665.91it/s] 96%|█████████▌| 3652/3810 [00:00<00:00, 4692.43it/s]100%|██████████| 3810/3810 [00:00<00:00, 4564.86it/s]
+  0%|          | 0/1000 [00:00<?, ?it/s] 45%|████▌     | 453/1000 [00:00<00:00, 4529.50it/s] 91%|█████████ | 906/1000 [00:00<00:00, 4429.63it/s]100%|██████████| 1000/1000 [00:00<00:00, 4432.93it/s]
+  0%|          | 0/300 [00:00<?, ?it/s]100%|██████████| 300/300 [00:00<00:00, 4350.55it/s]
+WARNING:root:0 over 5110 entries were filtered
+dataset sg train has 3810 examples
+dataset sg validation has 1000 examples
+dataset sg test has 300 examples
+loading val dataloader
+start predictions for validation
+  0%|          | 0/32 [00:00<?, ?it/s]  3%|▎         | 1/32 [00:00<00:09,  3.37it/s]  6%|▋         | 2/32 [00:00<00:06,  4.35it/s]  9%|▉         | 3/32 [00:00<00:06,  4.80it/s] 12%|█▎        | 4/32 [00:00<00:05,  5.03it/s] 16%|█▌        | 5/32 [00:01<00:05,  5.17it/s] 19%|█▉        | 6/32 [00:01<00:04,  5.25it/s] 22%|██▏       | 7/32 [00:01<00:04,  5.29it/s] 25%|██▌       | 8/32 [00:01<00:04,  5.34it/s] 28%|██▊       | 9/32 [00:01<00:04,  5.37it/s] 31%|███▏      | 10/32 [00:01<00:04,  5.38it/s] 34%|███▍      | 11/32 [00:02<00:03,  5.40it/s] 38%|███▊      | 12/32 [00:02<00:03,  5.41it/s] 41%|████      | 13/32 [00:02<00:03,  5.40it/s] 44%|████▍     | 14/32 [00:02<00:03,  5.41it/s] 47%|████▋     | 15/32 [00:02<00:03,  5.42it/s] 50%|█████     | 16/32 [00:03<00:02,  5.42it/s] 53%|█████▎    | 17/32 [00:03<00:02,  5.42it/s] 56%|█████▋    | 18/32 [00:03<00:02,  5.42it/s] 59%|█████▉    | 19/32 [00:03<00:02,  5.42it/s] 62%|██████▎   | 20/32 [00:03<00:02,  5.42it/s] 66%|██████▌   | 21/32 [00:03<00:02,  5.42it/s] 69%|██████▉   | 22/32 [00:04<00:01,  5.42it/s] 72%|███████▏  | 23/32 [00:04<00:01,  5.42it/s] 75%|███████▌  | 24/32 [00:04<00:01,  5.41it/s] 78%|███████▊  | 25/32 [00:04<00:01,  5.42it/s] 81%|████████▏ | 26/32 [00:04<00:01,  5.42it/s] 84%|████████▍ | 27/32 [00:05<00:00,  5.42it/s] 88%|████████▊ | 28/32 [00:05<00:00,  5.42it/s] 91%|█████████ | 29/32 [00:05<00:00,  5.42it/s] 94%|█████████▍| 30/32 [00:05<00:00,  5.41it/s] 97%|█████████▋| 31/32 [00:05<00:00,  5.41it/s]100%|██████████| 32/32 [00:05<00:00,  5.44it/s]
+CRITICAL:root:layers frozen
+predictions done
+1000
+computing metrics predictions...
+CrossEntropyLoss()
+True
+['T_destination', '__annotations__', '__call__', '__class__', '__constants__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattr__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__setstate__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', '_apply', '_backward_hooks', '_backward_pre_hooks', '_buffers', '_call_impl', '_compiled_call_impl', '_forward_hooks', '_forward_hooks_always_called', '_forward_hooks_with_kwargs', '_forward_pre_hooks', '_forward_pre_hooks_with_kwargs', '_get_backward_hooks', '_get_backward_pre_hooks', '_get_name', '_is_full_backward_hook', '_load_from_state_dict', '_load_state_dict_post_hooks', '_load_state_dict_pre_hooks', '_maybe_warn_non_full_backward_hook', '_modules', '_named_members', '_non_persistent_buffers_set', '_parameters', '_register_load_state_dict_pre_hook', '_register_state_dict_hook', '_replicate_for_data_parallel', '_save_to_state_dict', '_slow_forward', '_state_dict_hooks', '_state_dict_pre_hooks', '_version', '_wrapped_call_impl', 'add_module', 'apply', 'bfloat16', 'buffers', 'call_super_init', 'children', 'compile', 'cpu', 'cuda', 'double', 'dump_patches', 'eval', 'extra_repr', 'float', 'forward', 'get_buffer', 'get_extra_state', 'get_parameter', 'get_submodule', 'half', 'ignore_index', 'ipu', 'label_smoothing', 'load_state_dict', 'modules', 'mtia', 'named_buffers', 'named_children', 'named_modules', 'named_parameters', 'parameters', 'reduction', 'register_backward_hook', 'register_buffer', 'register_forward_hook', 'register_forward_pre_hook', 'register_full_backward_hook', 'register_full_backward_pre_hook', 'register_load_state_dict_post_hook', 'register_load_state_dict_pre_hook', 'register_module', 'register_parameter', 'register_state_dict_post_hook', 'register_state_dict_pre_hook', 'requires_grad_', 'set_extra_state', 'set_submodule', 'share_memory', 'state_dict', 'to', 'to_empty', 'train', 'training', 'type', 'weight', 'xpu', 'zero_grad']
+computing metrics predictions done
+###
+validation_f1score_sg
+###
+{'tied': False}
+  0%|          | 0/3810 [00:00<?, ?it/s] 11%|█         | 406/3810 [00:00<00:00, 4057.17it/s] 22%|██▏       | 839/3810 [00:00<00:00, 4213.97it/s] 34%|███▍      | 1296/3810 [00:00<00:00, 4376.27it/s] 46%|████▌     | 1752/3810 [00:00<00:00, 4446.78it/s] 58%|█████▊    | 2212/3810 [00:00<00:00, 4499.07it/s] 70%|███████   | 2674/3810 [00:00<00:00, 4539.56it/s] 82%|████████▏ | 3134/3810 [00:00<00:00, 4558.58it/s] 94%|█████████▍| 3595/3810 [00:00<00:00, 4572.17it/s]100%|██████████| 3810/3810 [00:00<00:00, 4492.35it/s]
+  0%|          | 0/1000 [00:00<?, ?it/s] 44%|████▍     | 444/1000 [00:00<00:00, 4430.25it/s] 89%|████████▉ | 894/1000 [00:00<00:00, 4468.15it/s]100%|██████████| 1000/1000 [00:00<00:00, 4460.77it/s]
+  0%|          | 0/300 [00:00<?, ?it/s]100%|██████████| 300/300 [00:00<00:00, 4497.75it/s]
+WARNING:root:0 over 5110 entries were filtered
+dataset sg train has 3810 examples
+dataset sg validation has 1000 examples
+dataset sg test has 300 examples
+loading val dataloader
+start predictions for validation
+  0%|          | 0/32 [00:00<?, ?it/s]  3%|▎         | 1/32 [00:00<00:07,  4.03it/s]  6%|▋         | 2/32 [00:00<00:06,  4.71it/s]  9%|▉         | 3/32 [00:00<00:05,  5.03it/s] 12%|█▎        | 4/32 [00:00<00:05,  5.17it/s] 16%|█▌        | 5/32 [00:00<00:05,  5.26it/s] 19%|█▉        | 6/32 [00:01<00:04,  5.31it/s] 22%|██▏       | 7/32 [00:01<00:04,  5.34it/s] 25%|██▌       | 8/32 [00:01<00:04,  5.37it/s] 28%|██▊       | 9/32 [00:01<00:04,  5.39it/s] 31%|███▏      | 10/32 [00:01<00:04,  5.40it/s] 34%|███▍      | 11/32 [00:02<00:03,  5.41it/s] 38%|███▊      | 12/32 [00:02<00:03,  5.41it/s] 41%|████      | 13/32 [00:02<00:03,  5.41it/s] 44%|████▍     | 14/32 [00:02<00:03,  5.42it/s] 47%|████▋     | 15/32 [00:02<00:03,  5.42it/s] 50%|█████     | 16/32 [00:03<00:02,  5.42it/s] 53%|█████▎    | 17/32 [00:03<00:02,  5.42it/s] 56%|█████▋    | 18/32 [00:03<00:02,  5.42it/s] 59%|█████▉    | 19/32 [00:03<00:02,  5.41it/s] 62%|██████▎   | 20/32 [00:03<00:02,  5.42it/s] 66%|██████▌   | 21/32 [00:03<00:02,  5.42it/s] 69%|██████▉   | 22/32 [00:04<00:01,  5.41it/s] 72%|███████▏  | 23/32 [00:04<00:01,  5.41it/s] 75%|███████▌  | 24/32 [00:04<00:01,  5.41it/s] 78%|███████▊  | 25/32 [00:04<00:01,  5.41it/s] 81%|████████▏ | 26/32 [00:04<00:01,  5.41it/s] 84%|████████▍ | 27/32 [00:05<00:00,  5.41it/s] 88%|████████▊ | 28/32 [00:05<00:00,  5.41it/s] 91%|█████████ | 29/32 [00:05<00:00,  5.41it/s] 94%|█████████▍| 30/32 [00:05<00:00,  5.41it/s] 97%|█████████▋| 31/32 [00:05<00:00,  5.41it/s]100%|██████████| 32/32 [00:05<00:00,  5.48it/s]
+CRITICAL:root:rsync -avh --progress /scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch/ /scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/experiments/run_outputs/deepl_from_en_to_es_es_spc/
+sending incremental file list
+./
+spc_deepl_from_en_to_es_es_exp/
+spc_deepl_from_en_to_es_es_exp/logs/
+spc_deepl_from_en_to_es_es_exp/logs/upbeat_feistel_trial_2/
+spc_deepl_from_en_to_es_es_exp/logs/upbeat_feistel_trial_2/version_0/
+spc_deepl_from_en_to_es_es_exp/logs/upbeat_feistel_trial_2/version_0/events.out.tfevents.1745767248.g015.3435352.0
+         32.77K  96%    0.00kB/s    0:00:00           33.88K 100%    1.06MB/s    0:00:00 (xfr#1, to-chk=1/7)
+spc_deepl_from_en_to_es_es_exp/logs/upbeat_feistel_trial_2/version_0/hparams.yaml
+          1.94K 100%    1.85MB/s    0:00:00            1.94K 100%    1.85MB/s    0:00:00 (xfr#2, to-chk=0/7)
+
+sent 36.19K bytes  received 77 bytes  72.53K bytes/sec
+total size is 35.83K  speedup is 0.99
+[I 2025-04-27 10:46:14,774] Trial 2 finished with values: [0.0, 0.0] and parameters: {'batch_size': 32, 'lr': 2e-05, 'epochs': 40, 'seeds': 343}.
+[rank: 0] Seed set to 42
+CRITICAL:root:['fervent_hugle_trial_3', 'upbeat_feistel_trial_2']
+CRITICAL:root:True
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+/scratch/user/ps41/ws/nlp/nlpvenv/lib/python3.10/site-packages/pytorch_lightning/callbacks/model_checkpoint.py:654: Checkpoint directory /scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_loss_sg exists and is not empty.
+/scratch/user/ps41/ws/nlp/nlpvenv/lib/python3.10/site-packages/pytorch_lightning/callbacks/model_checkpoint.py:654: Checkpoint directory /scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg exists and is not empty.
+CRITICAL:root:layers frozen
+predictions done
+1000
+computing metrics predictions...
+CrossEntropyLoss()
+True
+['T_destination', '__annotations__', '__call__', '__class__', '__constants__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattr__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__setstate__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', '_apply', '_backward_hooks', '_backward_pre_hooks', '_buffers', '_call_impl', '_compiled_call_impl', '_forward_hooks', '_forward_hooks_always_called', '_forward_hooks_with_kwargs', '_forward_pre_hooks', '_forward_pre_hooks_with_kwargs', '_get_backward_hooks', '_get_backward_pre_hooks', '_get_name', '_is_full_backward_hook', '_load_from_state_dict', '_load_state_dict_post_hooks', '_load_state_dict_pre_hooks', '_maybe_warn_non_full_backward_hook', '_modules', '_named_members', '_non_persistent_buffers_set', '_parameters', '_register_load_state_dict_pre_hook', '_register_state_dict_hook', '_replicate_for_data_parallel', '_save_to_state_dict', '_slow_forward', '_state_dict_hooks', '_state_dict_pre_hooks', '_version', '_wrapped_call_impl', 'add_module', 'apply', 'bfloat16', 'buffers', 'call_super_init', 'children', 'compile', 'cpu', 'cuda', 'double', 'dump_patches', 'eval', 'extra_repr', 'float', 'forward', 'get_buffer', 'get_extra_state', 'get_parameter', 'get_submodule', 'half', 'ignore_index', 'ipu', 'label_smoothing', 'load_state_dict', 'modules', 'mtia', 'named_buffers', 'named_children', 'named_modules', 'named_parameters', 'parameters', 'reduction', 'register_backward_hook', 'register_buffer', 'register_forward_hook', 'register_forward_pre_hook', 'register_full_backward_hook', 'register_full_backward_pre_hook', 'register_load_state_dict_post_hook', 'register_load_state_dict_pre_hook', 'register_module', 'register_parameter', 'register_state_dict_post_hook', 'register_state_dict_pre_hook', 'requires_grad_', 'set_extra_state', 'set_submodule', 'share_memory', 'state_dict', 'to', 'to_empty', 'train', 'training', 'type', 'weight', 'xpu', 'zero_grad']
+computing metrics predictions done
+Registering configuration in results json
+Save json
+dict_keys(['validation_loss_sg_epoch', 'validation_loss_sg_global_step', 'sg_validation_loss_sg_test_predictions', 'sg_validation_loss_sg_test_true_labels', 'sg_validation_loss_sg_test_loss', 'sg_validation_loss_sg_test_f1score', 'sg_validation_loss_sg_test_acc', 'sg_validation_loss_sg_test_all_f1score', 'sg_validation_loss_sg_test_pn_acc', 'validation_f1score_sg_epoch', 'validation_f1score_sg_global_step', 'sg_validation_f1score_sg_test_predictions', 'sg_validation_f1score_sg_test_true_labels', 'sg_validation_f1score_sg_test_loss', 'sg_validation_f1score_sg_test_f1score', 'sg_validation_f1score_sg_test_acc', 'sg_validation_f1score_sg_test_all_f1score', 'sg_validation_f1score_sg_test_pn_acc', 'sg_validation_loss_sg_validation_predictions', 'sg_validation_loss_sg_validation_true_labels', 'sg_validation_loss_sg_validation_loss', 'sg_validation_loss_sg_validation_f1score', 'sg_validation_loss_sg_validation_acc', 'sg_validation_loss_sg_validation_all_f1score', 'sg_validation_loss_sg_validation_pn_acc', 'sg_validation_f1score_sg_validation_predictions', 'sg_validation_f1score_sg_validation_true_labels', 'sg_validation_f1score_sg_validation_loss', 'sg_validation_f1score_sg_validation_f1score', 'sg_validation_f1score_sg_validation_acc', 'sg_validation_f1score_sg_validation_all_f1score', 'sg_validation_f1score_sg_validation_pn_acc', 'seed', 'sample_config', 'optimizer_config', 'model_config', 'gpu_pl_config', 'node', 'job_id', 'model_identification', 'model_hyper_identifier'])
+Transfer data to final folder
+Gather metrics to return to optuna
+End of trial
+Check type of computing device
+Found g015 as computing device
+job id is 13461055
+Sampled config: {'batch_size': 32, 'lr': 2e-05, 'epochs': 40, 'seeds': 42}
+Setting seed to 42
+{'optimizer': {'scheduler': 'warmup_linear', 'hyperparameters': {'batch_size': [32], 'lr': [2e-05], 'epochs': [40], 'seeds': [42, 302, 668, 745, 343]}, 'checkpoint_metrics': {'validation_loss': 'min', 'validation_f1score': 'max'}, 'optuna_metrics': {'test_loss': 'min', 'test_f1score': 'max'}, 'adam_epsilon': 1e-06, 'weight_decay': 0.01, 'proportion_warmup': 0.06, 'precision': 16, 'max_batch_size_per_gpu': 16, 'num_workers': 2, 'direction': 'min', 'batch_size_dataloader': 16}, 'freeze_layers': [], 'freeze_representation_layer': False, 'partial_gradient_wordsembeddings': False}
+Max batch size per gpu is 16
+Effective batch size is 32, batch size per gpu is 16
+Effective batch size: 32
+Dataloader batch size: 16
+{'tied': False}
+Custom name: fervent_hugle
+Absa model is spc
+Starting training
+Creating checkpoint callback
+Creating checkpoint callback for metric  validation_loss_sg min
+Creating checkpoint callback for metric  validation_f1score_sg max
+Creating early stopping callback
+Loading pl configuration flags
+Max epochs  40
+Starting training
+  0%|          | 0/3810 [00:00<?, ?it/s] 11%|█         | 404/3810 [00:00<00:00, 4033.08it/s] 22%|██▏       | 838/3810 [00:00<00:00, 4211.15it/s] 34%|███▎      | 1282/3810 [00:00<00:00, 4312.51it/s] 45%|████▌     | 1732/3810 [00:00<00:00, 4384.88it/s] 58%|█████▊    | 2195/3810 [00:00<00:00, 4473.05it/s] 70%|██████▉   | 2649/3810 [00:00<00:00, 4494.98it/s] 82%|████████▏ | 3114/3810 [00:00<00:00, 4543.80it/s] 94%|█████████▍| 3572/3810 [00:00<00:00, 4552.78it/s]100%|██████████| 3810/3810 [00:00<00:00, 4464.80it/s]
+  0%|          | 0/1000 [00:00<?, ?it/s] 44%|████▍     | 440/1000 [00:00<00:00, 4399.42it/s] 89%|████████▊ | 886/1000 [00:00<00:00, 4432.90it/s]100%|██████████| 1000/1000 [00:00<00:00, 4445.36it/s]
+  0%|          | 0/300 [00:00<?, ?it/s]100%|██████████| 300/300 [00:00<00:00, 4522.01it/s]
+WARNING:root:0 over 5110 entries were filtered
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+
+  | Name                        | Type               | Params | Mode 
+---------------------------------------------------------------------------
+0 | model_mlm                   | RobertaForMaskedLM | 124 M  | eval 
+1 | model                       | SpcModel           | 124 M  | train
+2 | validation_tracking_metrics | ModuleDict         | 0      | train
+---------------------------------------------------------------------------
+125 M     Trainable params
+0         Non-trainable params
+125 M     Total params
+501.152   Total estimated model params size (MB)
+14        Modules in train mode
+230       Modules in eval mode
+/scratch/user/ps41/ws/nlp/nlpvenv/lib/python3.10/site-packages/torch/utils/data/dataloader.py:624: UserWarning: This DataLoader will create 2 worker processes in total. Our suggested max number of worker in current system is 1, which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  warnings.warn(
+dataset sg train has 3810 examples
+dataset sg validation has 1000 examples
+dataset sg test has 300 examples
+/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/src/tscbench/finetuning/plightning/plfinetuneabsa.py:555: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/src/tscbench/finetuning/plightning/plfinetuneabsa.py:535: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+Metric validation_f1score_sg improved. New best score: 0.191
+Epoch 0, global step 39: 'validation_loss_sg' reached 1.08970 (best 1.08970), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_loss_sg/fervent_hugle#validation_loss_sg=1.0897.ckpt' as top 1
+Epoch 0, global step 39: 'validation_f1score_sg' reached 0.19082 (best 0.19082), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/fervent_hugle#validation_f1score_sg=0.1908.ckpt' as top 1
+Epoch 0, global step 78: 'validation_loss_sg' reached 1.07685 (best 1.07685), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_loss_sg/fervent_hugle#validation_loss_sg=1.0768.ckpt' as top 1
+Epoch 0, global step 78: 'validation_f1score_sg' was not in top 1
+Metric validation_f1score_sg improved by 0.205 >= min_delta = 0.0. New best score: 0.396
+Epoch 0, global step 117: 'validation_loss_sg' reached 1.02950 (best 1.02950), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_loss_sg/fervent_hugle#validation_loss_sg=1.0295.ckpt' as top 1
+Epoch 0, global step 117: 'validation_f1score_sg' reached 0.39566 (best 0.39566), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/fervent_hugle#validation_f1score_sg=0.3957.ckpt' as top 1
+Metric train_loss improved. New best score: 1.087
+Metric validation_f1score_sg improved by 0.038 >= min_delta = 0.0. New best score: 0.434
+Epoch 1, global step 158: 'validation_loss_sg' reached 0.90072 (best 0.90072), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_loss_sg/fervent_hugle#validation_loss_sg=0.9007.ckpt' as top 1
+Epoch 1, global step 158: 'validation_f1score_sg' reached 0.43389 (best 0.43389), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/fervent_hugle#validation_f1score_sg=0.4339.ckpt' as top 1
+Metric validation_f1score_sg improved by 0.021 >= min_delta = 0.0. New best score: 0.455
+Epoch 1, global step 197: 'validation_loss_sg' was not in top 1
+Epoch 1, global step 197: 'validation_f1score_sg' reached 0.45470 (best 0.45470), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/fervent_hugle#validation_f1score_sg=0.4547.ckpt' as top 1
+Metric validation_f1score_sg improved by 0.148 >= min_delta = 0.0. New best score: 0.603
+Epoch 1, global step 236: 'validation_loss_sg' was not in top 1
+Epoch 1, global step 236: 'validation_f1score_sg' reached 0.60271 (best 0.60271), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/fervent_hugle#validation_f1score_sg=0.6027.ckpt' as top 1
+Metric train_loss improved by 0.125 >= min_delta = 0.0. New best score: 0.962
+Metric validation_f1score_sg improved by 0.034 >= min_delta = 0.0. New best score: 0.637
+Epoch 2, global step 277: 'validation_loss_sg' reached 0.80833 (best 0.80833), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_loss_sg/fervent_hugle#validation_loss_sg=0.8083.ckpt' as top 1
+Epoch 2, global step 277: 'validation_f1score_sg' reached 0.63699 (best 0.63699), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/fervent_hugle#validation_f1score_sg=0.6370.ckpt' as top 1
+Metric validation_f1score_sg improved by 0.001 >= min_delta = 0.0. New best score: 0.638
+Epoch 2, global step 316: 'validation_loss_sg' reached 0.80094 (best 0.80094), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_loss_sg/fervent_hugle#validation_loss_sg=0.8009.ckpt' as top 1
+Epoch 2, global step 316: 'validation_f1score_sg' reached 0.63828 (best 0.63828), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/fervent_hugle#validation_f1score_sg=0.6383.ckpt' as top 1
+Epoch 2, global step 355: 'validation_loss_sg' was not in top 1
+Epoch 2, global step 355: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.251 >= min_delta = 0.0. New best score: 0.711
+Metric validation_f1score_sg improved by 0.007 >= min_delta = 0.0. New best score: 0.645
+Epoch 3, global step 396: 'validation_loss_sg' was not in top 1
+Epoch 3, global step 396: 'validation_f1score_sg' reached 0.64482 (best 0.64482), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/fervent_hugle#validation_f1score_sg=0.6448.ckpt' as top 1
+Metric validation_f1score_sg improved by 0.001 >= min_delta = 0.0. New best score: 0.645
+Epoch 3, global step 435: 'validation_loss_sg' was not in top 1
+Epoch 3, global step 435: 'validation_f1score_sg' reached 0.64537 (best 0.64537), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/fervent_hugle#validation_f1score_sg=0.6454.ckpt' as top 1
+Epoch 3, global step 474: 'validation_loss_sg' was not in top 1
+Epoch 3, global step 474: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.331 >= min_delta = 0.0. New best score: 0.380
+Epoch 4, global step 515: 'validation_loss_sg' was not in top 1
+Epoch 4, global step 515: 'validation_f1score_sg' was not in top 1
+Metric validation_f1score_sg improved by 0.002 >= min_delta = 0.0. New best score: 0.648
+Epoch 4, global step 554: 'validation_loss_sg' was not in top 1
+Epoch 4, global step 554: 'validation_f1score_sg' reached 0.64751 (best 0.64751), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/fervent_hugle#validation_f1score_sg=0.6475.ckpt' as top 1
+Epoch 4, global step 593: 'validation_loss_sg' was not in top 1
+Epoch 4, global step 593: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.206 >= min_delta = 0.0. New best score: 0.174
+Metric validation_f1score_sg improved by 0.009 >= min_delta = 0.0. New best score: 0.657
+Epoch 5, global step 634: 'validation_loss_sg' was not in top 1
+Epoch 5, global step 634: 'validation_f1score_sg' reached 0.65693 (best 0.65693), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/fervent_hugle#validation_f1score_sg=0.6569.ckpt' as top 1
+Epoch 5, global step 673: 'validation_loss_sg' was not in top 1
+Epoch 5, global step 673: 'validation_f1score_sg' was not in top 1
+Epoch 5, global step 712: 'validation_loss_sg' was not in top 1
+Epoch 5, global step 712: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.096 >= min_delta = 0.0. New best score: 0.078
+Epoch 6, global step 753: 'validation_loss_sg' was not in top 1
+Epoch 6, global step 753: 'validation_f1score_sg' was not in top 1
+Epoch 6, global step 792: 'validation_loss_sg' was not in top 1
+Epoch 6, global step 792: 'validation_f1score_sg' was not in top 1
+Epoch 6, global step 831: 'validation_loss_sg' was not in top 1
+Epoch 6, global step 831: 'validation_f1score_sg' was not in top 1
+Epoch 7, global step 872: 'validation_loss_sg' was not in top 1
+Epoch 7, global step 872: 'validation_f1score_sg' was not in top 1
+Epoch 7, global step 911: 'validation_loss_sg' was not in top 1
+Epoch 7, global step 911: 'validation_f1score_sg' was not in top 1
+Epoch 7, global step 950: 'validation_loss_sg' was not in top 1
+Epoch 7, global step 950: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.027 >= min_delta = 0.0. New best score: 0.050
+Epoch 8, global step 991: 'validation_loss_sg' was not in top 1
+Epoch 8, global step 991: 'validation_f1score_sg' was not in top 1
+Epoch 8, global step 1030: 'validation_loss_sg' was not in top 1
+Epoch 8, global step 1030: 'validation_f1score_sg' was not in top 1
+Epoch 8, global step 1069: 'validation_loss_sg' was not in top 1
+Epoch 8, global step 1069: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.011 >= min_delta = 0.0. New best score: 0.039
+Epoch 9, global step 1110: 'validation_loss_sg' was not in top 1
+Epoch 9, global step 1110: 'validation_f1score_sg' was not in top 1
+Epoch 9, global step 1149: 'validation_loss_sg' was not in top 1
+Epoch 9, global step 1149: 'validation_f1score_sg' was not in top 1
+Epoch 9, global step 1188: 'validation_loss_sg' was not in top 1
+Epoch 9, global step 1188: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.013 >= min_delta = 0.0. New best score: 0.026
+Epoch 10, global step 1229: 'validation_loss_sg' was not in top 1
+Epoch 10, global step 1229: 'validation_f1score_sg' was not in top 1
+Epoch 10, global step 1268: 'validation_loss_sg' was not in top 1
+Epoch 10, global step 1268: 'validation_f1score_sg' was not in top 1
+Epoch 10, global step 1307: 'validation_loss_sg' was not in top 1
+Epoch 10, global step 1307: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.003 >= min_delta = 0.0. New best score: 0.023
+Epoch 11, global step 1348: 'validation_loss_sg' was not in top 1
+Epoch 11, global step 1348: 'validation_f1score_sg' was not in top 1
+Epoch 11, global step 1387: 'validation_loss_sg' was not in top 1
+Epoch 11, global step 1387: 'validation_f1score_sg' was not in top 1
+Epoch 11, global step 1426: 'validation_loss_sg' was not in top 1
+Epoch 11, global step 1426: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.004 >= min_delta = 0.0. New best score: 0.019
+Epoch 12, global step 1467: 'validation_loss_sg' was not in top 1
+Epoch 12, global step 1467: 'validation_f1score_sg' was not in top 1
+Epoch 12, global step 1506: 'validation_loss_sg' was not in top 1
+Epoch 12, global step 1506: 'validation_f1score_sg' was not in top 1
+Epoch 12, global step 1545: 'validation_loss_sg' was not in top 1
+Epoch 12, global step 1545: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.007 >= min_delta = 0.0. New best score: 0.012
+Epoch 13, global step 1586: 'validation_loss_sg' was not in top 1
+Epoch 13, global step 1586: 'validation_f1score_sg' was not in top 1
+Epoch 13, global step 1625: 'validation_loss_sg' was not in top 1
+Epoch 13, global step 1625: 'validation_f1score_sg' was not in top 1
+Epoch 13, global step 1664: 'validation_loss_sg' was not in top 1
+Epoch 13, global step 1664: 'validation_f1score_sg' was not in top 1
+Epoch 14, global step 1705: 'validation_loss_sg' was not in top 1
+Epoch 14, global step 1705: 'validation_f1score_sg' was not in top 1
+Epoch 14, global step 1744: 'validation_loss_sg' was not in top 1
+Epoch 14, global step 1744: 'validation_f1score_sg' was not in top 1
+Epoch 14, global step 1783: 'validation_loss_sg' was not in top 1
+Epoch 14, global step 1783: 'validation_f1score_sg' was not in top 1
+Monitored metric validation_f1score_sg did not improve in the last 30 records. Best score: 0.657. Signaling Trainer to stop.
+Epoch 15, global step 1824: 'validation_loss_sg' was not in top 1
+Epoch 15, global step 1824: 'validation_f1score_sg' was not in top 1
+CRITICAL:root:layers frozen
+Training finished
+Retrieving best models checkpoints
+Copying best models checkpoints to final folder
+['upbeat_feistel_0.8071475625038147.json']
+/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/experiments/run_outputs/deepl_from_en_to_es_es_spc/validation_loss_sg
+['upbeat_feistel_0.6444121599197388.json']
+/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/experiments/run_outputs/deepl_from_en_to_es_es_spc/validation_f1score_sg
+Computing test and validation sets metrics
+test
+sg
+###
+validation_loss_sg
+###
+{'tied': False}
+  0%|          | 0/3810 [00:00<?, ?it/s] 10%|█         | 389/3810 [00:00<00:00, 3887.84it/s] 21%|██        | 798/3810 [00:00<00:00, 4002.90it/s] 32%|███▏      | 1223/3810 [00:00<00:00, 4112.91it/s] 43%|████▎     | 1645/3810 [00:00<00:00, 4154.27it/s] 55%|█████▍    | 2094/3810 [00:00<00:00, 4274.44it/s] 67%|██████▋   | 2534/3810 [00:00<00:00, 4314.47it/s] 78%|███████▊  | 2978/3810 [00:00<00:00, 4354.15it/s] 90%|████████▉ | 3425/3810 [00:00<00:00, 4387.16it/s]100%|██████████| 3810/3810 [00:00<00:00, 4287.79it/s]
+  0%|          | 0/1000 [00:00<?, ?it/s] 42%|████▏     | 420/1000 [00:00<00:00, 4196.31it/s] 84%|████████▍ | 843/1000 [00:00<00:00, 4215.17it/s]100%|██████████| 1000/1000 [00:00<00:00, 4234.80it/s]
+  0%|          | 0/300 [00:00<?, ?it/s]100%|██████████| 300/300 [00:00<00:00, 4260.28it/s]
+WARNING:root:0 over 5110 entries were filtered
+dataset sg train has 3810 examples
+dataset sg validation has 1000 examples
+dataset sg test has 300 examples
+loading test dataloader
+start predictions for test
+  0%|          | 0/10 [00:00<?, ?it/s] 10%|█         | 1/10 [00:00<00:02,  3.73it/s] 20%|██        | 2/10 [00:00<00:01,  4.57it/s] 30%|███       | 3/10 [00:00<00:01,  4.92it/s] 40%|████      | 4/10 [00:00<00:01,  5.10it/s] 50%|█████     | 5/10 [00:01<00:00,  5.21it/s] 60%|██████    | 6/10 [00:01<00:00,  5.27it/s] 70%|███████   | 7/10 [00:01<00:00,  5.31it/s] 80%|████████  | 8/10 [00:01<00:00,  5.34it/s] 90%|█████████ | 9/10 [00:01<00:00,  5.37it/s]100%|██████████| 10/10 [00:01<00:00,  5.49it/s]
+CRITICAL:root:layers frozen
+predictions done
+300
+computing metrics predictions...
+CrossEntropyLoss()
+True
+['T_destination', '__annotations__', '__call__', '__class__', '__constants__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattr__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__setstate__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', '_apply', '_backward_hooks', '_backward_pre_hooks', '_buffers', '_call_impl', '_compiled_call_impl', '_forward_hooks', '_forward_hooks_always_called', '_forward_hooks_with_kwargs', '_forward_pre_hooks', '_forward_pre_hooks_with_kwargs', '_get_backward_hooks', '_get_backward_pre_hooks', '_get_name', '_is_full_backward_hook', '_load_from_state_dict', '_load_state_dict_post_hooks', '_load_state_dict_pre_hooks', '_maybe_warn_non_full_backward_hook', '_modules', '_named_members', '_non_persistent_buffers_set', '_parameters', '_register_load_state_dict_pre_hook', '_register_state_dict_hook', '_replicate_for_data_parallel', '_save_to_state_dict', '_slow_forward', '_state_dict_hooks', '_state_dict_pre_hooks', '_version', '_wrapped_call_impl', 'add_module', 'apply', 'bfloat16', 'buffers', 'call_super_init', 'children', 'compile', 'cpu', 'cuda', 'double', 'dump_patches', 'eval', 'extra_repr', 'float', 'forward', 'get_buffer', 'get_extra_state', 'get_parameter', 'get_submodule', 'half', 'ignore_index', 'ipu', 'label_smoothing', 'load_state_dict', 'modules', 'mtia', 'named_buffers', 'named_children', 'named_modules', 'named_parameters', 'parameters', 'reduction', 'register_backward_hook', 'register_buffer', 'register_forward_hook', 'register_forward_pre_hook', 'register_full_backward_hook', 'register_full_backward_pre_hook', 'register_load_state_dict_post_hook', 'register_load_state_dict_pre_hook', 'register_module', 'register_parameter', 'register_state_dict_post_hook', 'register_state_dict_pre_hook', 'requires_grad_', 'set_extra_state', 'set_submodule', 'share_memory', 'state_dict', 'to', 'to_empty', 'train', 'training', 'type', 'weight', 'xpu', 'zero_grad']
+computing metrics predictions done
+###
+validation_f1score_sg
+###
+{'tied': False}
+  0%|          | 0/3810 [00:00<?, ?it/s] 10%|█         | 394/3810 [00:00<00:00, 3939.85it/s] 21%|██▏       | 813/3810 [00:00<00:00, 4083.38it/s] 33%|███▎      | 1249/3810 [00:00<00:00, 4209.07it/s] 44%|████▍     | 1686/3810 [00:00<00:00, 4270.32it/s] 56%|█████▌    | 2140/3810 [00:00<00:00, 4367.41it/s] 68%|██████▊   | 2584/3810 [00:00<00:00, 4388.20it/s] 80%|███████▉  | 3033/3810 [00:00<00:00, 4420.29it/s] 91%|█████████▏| 3484/3810 [00:00<00:00, 4448.28it/s]100%|██████████| 3810/3810 [00:00<00:00, 4353.28it/s]
+  0%|          | 0/1000 [00:00<?, ?it/s] 43%|████▎     | 427/1000 [00:00<00:00, 4259.98it/s] 86%|████████▌ | 855/1000 [00:00<00:00, 4271.38it/s]100%|██████████| 1000/1000 [00:00<00:00, 4288.79it/s]
+  0%|          | 0/300 [00:00<?, ?it/s]100%|██████████| 300/300 [00:00<00:00, 4287.35it/s]
+WARNING:root:0 over 5110 entries were filtered
+dataset sg train has 3810 examples
+dataset sg validation has 1000 examples
+dataset sg test has 300 examples
+loading test dataloader
+start predictions for test
+  0%|          | 0/10 [00:00<?, ?it/s] 10%|█         | 1/10 [00:00<00:02,  4.01it/s] 20%|██        | 2/10 [00:00<00:01,  4.71it/s] 30%|███       | 3/10 [00:00<00:01,  5.01it/s] 40%|████      | 4/10 [00:00<00:01,  5.16it/s] 50%|█████     | 5/10 [00:00<00:00,  5.25it/s] 60%|██████    | 6/10 [00:01<00:00,  5.31it/s] 70%|███████   | 7/10 [00:01<00:00,  5.35it/s] 80%|████████  | 8/10 [00:01<00:00,  5.37it/s] 90%|█████████ | 9/10 [00:01<00:00,  5.38it/s]100%|██████████| 10/10 [00:01<00:00,  5.55it/s]
+CRITICAL:root:layers frozen
+predictions done
+300
+computing metrics predictions...
+CrossEntropyLoss()
+True
+['T_destination', '__annotations__', '__call__', '__class__', '__constants__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattr__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__setstate__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', '_apply', '_backward_hooks', '_backward_pre_hooks', '_buffers', '_call_impl', '_compiled_call_impl', '_forward_hooks', '_forward_hooks_always_called', '_forward_hooks_with_kwargs', '_forward_pre_hooks', '_forward_pre_hooks_with_kwargs', '_get_backward_hooks', '_get_backward_pre_hooks', '_get_name', '_is_full_backward_hook', '_load_from_state_dict', '_load_state_dict_post_hooks', '_load_state_dict_pre_hooks', '_maybe_warn_non_full_backward_hook', '_modules', '_named_members', '_non_persistent_buffers_set', '_parameters', '_register_load_state_dict_pre_hook', '_register_state_dict_hook', '_replicate_for_data_parallel', '_save_to_state_dict', '_slow_forward', '_state_dict_hooks', '_state_dict_pre_hooks', '_version', '_wrapped_call_impl', 'add_module', 'apply', 'bfloat16', 'buffers', 'call_super_init', 'children', 'compile', 'cpu', 'cuda', 'double', 'dump_patches', 'eval', 'extra_repr', 'float', 'forward', 'get_buffer', 'get_extra_state', 'get_parameter', 'get_submodule', 'half', 'ignore_index', 'ipu', 'label_smoothing', 'load_state_dict', 'modules', 'mtia', 'named_buffers', 'named_children', 'named_modules', 'named_parameters', 'parameters', 'reduction', 'register_backward_hook', 'register_buffer', 'register_forward_hook', 'register_forward_pre_hook', 'register_full_backward_hook', 'register_full_backward_pre_hook', 'register_load_state_dict_post_hook', 'register_load_state_dict_pre_hook', 'register_module', 'register_parameter', 'register_state_dict_post_hook', 'register_state_dict_pre_hook', 'requires_grad_', 'set_extra_state', 'set_submodule', 'share_memory', 'state_dict', 'to', 'to_empty', 'train', 'training', 'type', 'weight', 'xpu', 'zero_grad']
+computing metrics predictions done
+validation
+sg
+###
+validation_loss_sg
+###
+{'tied': False}
+  0%|          | 0/3810 [00:00<?, ?it/s] 10%|█         | 393/3810 [00:00<00:00, 3929.43it/s] 21%|██▏       | 811/3810 [00:00<00:00, 4075.50it/s] 33%|███▎      | 1248/3810 [00:00<00:00, 4208.81it/s] 44%|████▍     | 1681/3810 [00:00<00:00, 4256.24it/s] 56%|█████▌    | 2135/3810 [00:00<00:00, 4356.30it/s] 68%|██████▊   | 2577/3810 [00:00<00:00, 4376.79it/s] 79%|███████▉  | 3027/3810 [00:00<00:00, 4415.10it/s] 91%|█████████▏| 3478/3810 [00:00<00:00, 4443.60it/s]100%|██████████| 3810/3810 [00:00<00:00, 4346.72it/s]
+  0%|          | 0/1000 [00:00<?, ?it/s] 43%|████▎     | 428/1000 [00:00<00:00, 4277.44it/s] 86%|████████▌ | 856/1000 [00:00<00:00, 4260.51it/s]100%|██████████| 1000/1000 [00:00<00:00, 4279.22it/s]
+  0%|          | 0/300 [00:00<?, ?it/s]100%|██████████| 300/300 [00:00<00:00, 4305.59it/s]
+WARNING:root:0 over 5110 entries were filtered
+dataset sg train has 3810 examples
+dataset sg validation has 1000 examples
+dataset sg test has 300 examples
+loading val dataloader
+start predictions for validation
+  0%|          | 0/32 [00:00<?, ?it/s]  3%|▎         | 1/32 [00:00<00:08,  3.63it/s]  6%|▋         | 2/32 [00:00<00:06,  4.51it/s]  9%|▉         | 3/32 [00:00<00:05,  4.89it/s] 12%|█▎        | 4/32 [00:00<00:05,  5.09it/s] 16%|█▌        | 5/32 [00:01<00:05,  5.20it/s] 19%|█▉        | 6/32 [00:01<00:04,  5.28it/s] 22%|██▏       | 7/32 [00:01<00:04,  5.32it/s] 25%|██▌       | 8/32 [00:01<00:04,  5.35it/s] 28%|██▊       | 9/32 [00:01<00:04,  5.37it/s] 31%|███▏      | 10/32 [00:01<00:04,  5.39it/s] 34%|███▍      | 11/32 [00:02<00:03,  5.40it/s] 38%|███▊      | 12/32 [00:02<00:03,  5.41it/s] 41%|████      | 13/32 [00:02<00:03,  5.41it/s] 44%|████▍     | 14/32 [00:02<00:03,  5.41it/s] 47%|████▋     | 15/32 [00:02<00:03,  5.41it/s] 50%|█████     | 16/32 [00:03<00:02,  5.41it/s] 53%|█████▎    | 17/32 [00:03<00:02,  5.42it/s] 56%|█████▋    | 18/32 [00:03<00:02,  5.42it/s] 59%|█████▉    | 19/32 [00:03<00:02,  5.42it/s] 62%|██████▎   | 20/32 [00:03<00:02,  5.42it/s] 66%|██████▌   | 21/32 [00:03<00:02,  5.42it/s] 69%|██████▉   | 22/32 [00:04<00:01,  5.41it/s] 72%|███████▏  | 23/32 [00:04<00:01,  5.41it/s] 75%|███████▌  | 24/32 [00:04<00:01,  5.41it/s] 78%|███████▊  | 25/32 [00:04<00:01,  5.42it/s] 81%|████████▏ | 26/32 [00:04<00:01,  5.41it/s] 84%|████████▍ | 27/32 [00:05<00:00,  5.42it/s] 88%|████████▊ | 28/32 [00:05<00:00,  5.41it/s] 91%|█████████ | 29/32 [00:05<00:00,  5.41it/s] 94%|█████████▍| 30/32 [00:05<00:00,  5.41it/s] 97%|█████████▋| 31/32 [00:05<00:00,  5.41it/s]100%|██████████| 32/32 [00:05<00:00,  5.46it/s]
+CRITICAL:root:layers frozen
+predictions done
+1000
+computing metrics predictions...
+CrossEntropyLoss()
+True
+['T_destination', '__annotations__', '__call__', '__class__', '__constants__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattr__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__setstate__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', '_apply', '_backward_hooks', '_backward_pre_hooks', '_buffers', '_call_impl', '_compiled_call_impl', '_forward_hooks', '_forward_hooks_always_called', '_forward_hooks_with_kwargs', '_forward_pre_hooks', '_forward_pre_hooks_with_kwargs', '_get_backward_hooks', '_get_backward_pre_hooks', '_get_name', '_is_full_backward_hook', '_load_from_state_dict', '_load_state_dict_post_hooks', '_load_state_dict_pre_hooks', '_maybe_warn_non_full_backward_hook', '_modules', '_named_members', '_non_persistent_buffers_set', '_parameters', '_register_load_state_dict_pre_hook', '_register_state_dict_hook', '_replicate_for_data_parallel', '_save_to_state_dict', '_slow_forward', '_state_dict_hooks', '_state_dict_pre_hooks', '_version', '_wrapped_call_impl', 'add_module', 'apply', 'bfloat16', 'buffers', 'call_super_init', 'children', 'compile', 'cpu', 'cuda', 'double', 'dump_patches', 'eval', 'extra_repr', 'float', 'forward', 'get_buffer', 'get_extra_state', 'get_parameter', 'get_submodule', 'half', 'ignore_index', 'ipu', 'label_smoothing', 'load_state_dict', 'modules', 'mtia', 'named_buffers', 'named_children', 'named_modules', 'named_parameters', 'parameters', 'reduction', 'register_backward_hook', 'register_buffer', 'register_forward_hook', 'register_forward_pre_hook', 'register_full_backward_hook', 'register_full_backward_pre_hook', 'register_load_state_dict_post_hook', 'register_load_state_dict_pre_hook', 'register_module', 'register_parameter', 'register_state_dict_post_hook', 'register_state_dict_pre_hook', 'requires_grad_', 'set_extra_state', 'set_submodule', 'share_memory', 'state_dict', 'to', 'to_empty', 'train', 'training', 'type', 'weight', 'xpu', 'zero_grad']
+computing metrics predictions done
+###
+validation_f1score_sg
+###
+{'tied': False}
+  0%|          | 0/3810 [00:00<?, ?it/s] 10%|█         | 389/3810 [00:00<00:00, 3884.16it/s] 21%|██        | 800/3810 [00:00<00:00, 4012.04it/s] 32%|███▏      | 1231/3810 [00:00<00:00, 4146.30it/s] 44%|████▎     | 1659/3810 [00:00<00:00, 4197.66it/s] 55%|█████▌    | 2106/3810 [00:00<00:00, 4294.76it/s] 67%|██████▋   | 2543/3810 [00:00<00:00, 4318.12it/s] 78%|███████▊  | 2987/3810 [00:00<00:00, 4356.08it/s] 90%|█████████ | 3429/3810 [00:00<00:00, 4374.85it/s]100%|██████████| 3810/3810 [00:00<00:00, 4288.22it/s]
+  0%|          | 0/1000 [00:00<?, ?it/s] 42%|████▏     | 421/1000 [00:00<00:00, 4200.46it/s] 84%|████████▍ | 842/1000 [00:00<00:00, 4193.61it/s]100%|██████████| 1000/1000 [00:00<00:00, 4212.46it/s]
+  0%|          | 0/300 [00:00<?, ?it/s]100%|██████████| 300/300 [00:00<00:00, 4244.90it/s]
+WARNING:root:0 over 5110 entries were filtered
+dataset sg train has 3810 examples
+dataset sg validation has 1000 examples
+dataset sg test has 300 examples
+loading val dataloader
+start predictions for validation
+  0%|          | 0/32 [00:00<?, ?it/s]  3%|▎         | 1/32 [00:00<00:08,  3.79it/s]  6%|▋         | 2/32 [00:00<00:06,  4.62it/s]  9%|▉         | 3/32 [00:00<00:05,  4.97it/s] 12%|█▎        | 4/32 [00:00<00:05,  5.15it/s] 16%|█▌        | 5/32 [00:00<00:05,  5.25it/s] 19%|█▉        | 6/32 [00:01<00:04,  5.30it/s] 22%|██▏       | 7/32 [00:01<00:04,  5.33it/s] 25%|██▌       | 8/32 [00:01<00:04,  5.36it/s] 28%|██▊       | 9/32 [00:01<00:04,  5.38it/s] 31%|███▏      | 10/32 [00:01<00:04,  5.39it/s] 34%|███▍      | 11/32 [00:02<00:03,  5.40it/s] 38%|███▊      | 12/32 [00:02<00:03,  5.41it/s] 41%|████      | 13/32 [00:02<00:03,  5.41it/s] 44%|████▍     | 14/32 [00:02<00:03,  5.41it/s] 47%|████▋     | 15/32 [00:02<00:03,  5.42it/s] 50%|█████     | 16/32 [00:03<00:02,  5.41it/s] 53%|█████▎    | 17/32 [00:03<00:02,  5.41it/s] 56%|█████▋    | 18/32 [00:03<00:02,  5.41it/s] 59%|█████▉    | 19/32 [00:03<00:02,  5.42it/s] 62%|██████▎   | 20/32 [00:03<00:02,  5.42it/s] 66%|██████▌   | 21/32 [00:03<00:02,  5.42it/s] 69%|██████▉   | 22/32 [00:04<00:01,  5.42it/s] 72%|███████▏  | 23/32 [00:04<00:01,  5.41it/s] 75%|███████▌  | 24/32 [00:04<00:01,  5.41it/s] 78%|███████▊  | 25/32 [00:04<00:01,  5.41it/s] 81%|████████▏ | 26/32 [00:04<00:01,  5.41it/s] 84%|████████▍ | 27/32 [00:05<00:00,  5.41it/s] 88%|████████▊ | 28/32 [00:05<00:00,  5.41it/s] 91%|█████████ | 29/32 [00:05<00:00,  5.41it/s] 94%|█████████▍| 30/32 [00:05<00:00,  5.41it/s] 97%|█████████▋| 31/32 [00:05<00:00,  5.41it/s]100%|██████████| 32/32 [00:05<00:00,  5.47it/s]
+CRITICAL:root:rsync -avh --progress /scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch/ /scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/experiments/run_outputs/deepl_from_en_to_es_es_spc/
+sending incremental file list
+./
+spc_deepl_from_en_to_es_es_exp/
+spc_deepl_from_en_to_es_es_exp/logs/
+spc_deepl_from_en_to_es_es_exp/logs/fervent_hugle_trial_3/
+spc_deepl_from_en_to_es_es_exp/logs/fervent_hugle_trial_3/version_0/
+spc_deepl_from_en_to_es_es_exp/logs/fervent_hugle_trial_3/version_0/events.out.tfevents.1745768775.g015.3435352.1
+         32.77K  95%    0.00kB/s    0:00:00           34.14K 100%    1.31MB/s    0:00:00 (xfr#1, to-chk=4/11)
+spc_deepl_from_en_to_es_es_exp/logs/fervent_hugle_trial_3/version_0/hparams.yaml
+          1.99K 100%    1.90MB/s    0:00:00            1.99K 100%    1.90MB/s    0:00:00 (xfr#2, to-chk=3/11)
+
+sent 36.69K bytes  received 79 bytes  73.54K bytes/sec
+total size is 71.96K  speedup is 1.96
+[I 2025-04-27 11:11:39,864] Trial 3 finished with values: [0.0, 0.0] and parameters: {'batch_size': 32, 'lr': 2e-05, 'epochs': 40, 'seeds': 42}.
+[rank: 0] Seed set to 745
+CRITICAL:root:['fervent_hugle_trial_3', 'unruffled_jones_trial_4', 'upbeat_feistel_trial_2']
+CRITICAL:root:True
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+/scratch/user/ps41/ws/nlp/nlpvenv/lib/python3.10/site-packages/pytorch_lightning/callbacks/model_checkpoint.py:654: Checkpoint directory /scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_loss_sg exists and is not empty.
+/scratch/user/ps41/ws/nlp/nlpvenv/lib/python3.10/site-packages/pytorch_lightning/callbacks/model_checkpoint.py:654: Checkpoint directory /scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg exists and is not empty.
+CRITICAL:root:layers frozen
+predictions done
+1000
+computing metrics predictions...
+CrossEntropyLoss()
+True
+['T_destination', '__annotations__', '__call__', '__class__', '__constants__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattr__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__setstate__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', '_apply', '_backward_hooks', '_backward_pre_hooks', '_buffers', '_call_impl', '_compiled_call_impl', '_forward_hooks', '_forward_hooks_always_called', '_forward_hooks_with_kwargs', '_forward_pre_hooks', '_forward_pre_hooks_with_kwargs', '_get_backward_hooks', '_get_backward_pre_hooks', '_get_name', '_is_full_backward_hook', '_load_from_state_dict', '_load_state_dict_post_hooks', '_load_state_dict_pre_hooks', '_maybe_warn_non_full_backward_hook', '_modules', '_named_members', '_non_persistent_buffers_set', '_parameters', '_register_load_state_dict_pre_hook', '_register_state_dict_hook', '_replicate_for_data_parallel', '_save_to_state_dict', '_slow_forward', '_state_dict_hooks', '_state_dict_pre_hooks', '_version', '_wrapped_call_impl', 'add_module', 'apply', 'bfloat16', 'buffers', 'call_super_init', 'children', 'compile', 'cpu', 'cuda', 'double', 'dump_patches', 'eval', 'extra_repr', 'float', 'forward', 'get_buffer', 'get_extra_state', 'get_parameter', 'get_submodule', 'half', 'ignore_index', 'ipu', 'label_smoothing', 'load_state_dict', 'modules', 'mtia', 'named_buffers', 'named_children', 'named_modules', 'named_parameters', 'parameters', 'reduction', 'register_backward_hook', 'register_buffer', 'register_forward_hook', 'register_forward_pre_hook', 'register_full_backward_hook', 'register_full_backward_pre_hook', 'register_load_state_dict_post_hook', 'register_load_state_dict_pre_hook', 'register_module', 'register_parameter', 'register_state_dict_post_hook', 'register_state_dict_pre_hook', 'requires_grad_', 'set_extra_state', 'set_submodule', 'share_memory', 'state_dict', 'to', 'to_empty', 'train', 'training', 'type', 'weight', 'xpu', 'zero_grad']
+computing metrics predictions done
+Registering configuration in results json
+Save json
+dict_keys(['validation_loss_sg_epoch', 'validation_loss_sg_global_step', 'sg_validation_loss_sg_test_predictions', 'sg_validation_loss_sg_test_true_labels', 'sg_validation_loss_sg_test_loss', 'sg_validation_loss_sg_test_f1score', 'sg_validation_loss_sg_test_acc', 'sg_validation_loss_sg_test_all_f1score', 'sg_validation_loss_sg_test_pn_acc', 'validation_f1score_sg_epoch', 'validation_f1score_sg_global_step', 'sg_validation_f1score_sg_test_predictions', 'sg_validation_f1score_sg_test_true_labels', 'sg_validation_f1score_sg_test_loss', 'sg_validation_f1score_sg_test_f1score', 'sg_validation_f1score_sg_test_acc', 'sg_validation_f1score_sg_test_all_f1score', 'sg_validation_f1score_sg_test_pn_acc', 'sg_validation_loss_sg_validation_predictions', 'sg_validation_loss_sg_validation_true_labels', 'sg_validation_loss_sg_validation_loss', 'sg_validation_loss_sg_validation_f1score', 'sg_validation_loss_sg_validation_acc', 'sg_validation_loss_sg_validation_all_f1score', 'sg_validation_loss_sg_validation_pn_acc', 'sg_validation_f1score_sg_validation_predictions', 'sg_validation_f1score_sg_validation_true_labels', 'sg_validation_f1score_sg_validation_loss', 'sg_validation_f1score_sg_validation_f1score', 'sg_validation_f1score_sg_validation_acc', 'sg_validation_f1score_sg_validation_all_f1score', 'sg_validation_f1score_sg_validation_pn_acc', 'seed', 'sample_config', 'optimizer_config', 'model_config', 'gpu_pl_config', 'node', 'job_id', 'model_identification', 'model_hyper_identifier'])
+Transfer data to final folder
+Gather metrics to return to optuna
+End of trial
+Check type of computing device
+Found g015 as computing device
+job id is 13461055
+Sampled config: {'batch_size': 32, 'lr': 2e-05, 'epochs': 40, 'seeds': 745}
+Setting seed to 745
+{'optimizer': {'scheduler': 'warmup_linear', 'hyperparameters': {'batch_size': [32], 'lr': [2e-05], 'epochs': [40], 'seeds': [42, 302, 668, 745, 343]}, 'checkpoint_metrics': {'validation_loss': 'min', 'validation_f1score': 'max'}, 'optuna_metrics': {'test_loss': 'min', 'test_f1score': 'max'}, 'adam_epsilon': 1e-06, 'weight_decay': 0.01, 'proportion_warmup': 0.06, 'precision': 16, 'max_batch_size_per_gpu': 16, 'num_workers': 2, 'direction': 'min', 'batch_size_dataloader': 16}, 'freeze_layers': [], 'freeze_representation_layer': False, 'partial_gradient_wordsembeddings': False}
+Max batch size per gpu is 16
+Effective batch size is 32, batch size per gpu is 16
+Effective batch size: 32
+Dataloader batch size: 16
+{'tied': False}
+Custom name: unruffled_jones
+Absa model is spc
+Starting training
+Creating checkpoint callback
+Creating checkpoint callback for metric  validation_loss_sg min
+Creating checkpoint callback for metric  validation_f1score_sg max
+Creating early stopping callback
+Loading pl configuration flags
+Max epochs  40
+Starting training
+  0%|          | 0/3810 [00:00<?, ?it/s] 10%|█         | 384/3810 [00:00<00:00, 3835.72it/s] 21%|██        | 807/3810 [00:00<00:00, 4065.30it/s] 33%|███▎      | 1239/3810 [00:00<00:00, 4177.71it/s] 44%|████▍     | 1668/3810 [00:00<00:00, 4220.97it/s] 55%|█████▌    | 2113/3810 [00:00<00:00, 4303.18it/s] 67%|██████▋   | 2552/3810 [00:00<00:00, 4329.64it/s] 79%|███████▉  | 3001/3810 [00:00<00:00, 4379.81it/s] 90%|█████████ | 3442/3810 [00:00<00:00, 4386.62it/s]100%|██████████| 3810/3810 [00:00<00:00, 4323.34it/s]
+  0%|          | 0/1000 [00:00<?, ?it/s] 42%|████▏     | 424/1000 [00:00<00:00, 4231.99it/s] 86%|████████▌ | 858/1000 [00:00<00:00, 4290.24it/s]100%|██████████| 1000/1000 [00:00<00:00, 4277.24it/s]
+  0%|          | 0/300 [00:00<?, ?it/s]100%|██████████| 300/300 [00:00<00:00, 4269.49it/s]
+WARNING:root:0 over 5110 entries were filtered
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+
+  | Name                        | Type               | Params | Mode 
+---------------------------------------------------------------------------
+0 | model_mlm                   | RobertaForMaskedLM | 124 M  | eval 
+1 | model                       | SpcModel           | 124 M  | train
+2 | validation_tracking_metrics | ModuleDict         | 0      | train
+---------------------------------------------------------------------------
+125 M     Trainable params
+0         Non-trainable params
+125 M     Total params
+501.152   Total estimated model params size (MB)
+14        Modules in train mode
+230       Modules in eval mode
+/scratch/user/ps41/ws/nlp/nlpvenv/lib/python3.10/site-packages/torch/utils/data/dataloader.py:624: UserWarning: This DataLoader will create 2 worker processes in total. Our suggested max number of worker in current system is 1, which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  warnings.warn(
+dataset sg train has 3810 examples
+dataset sg validation has 1000 examples
+dataset sg test has 300 examples
+/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/src/tscbench/finetuning/plightning/plfinetuneabsa.py:555: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/src/tscbench/finetuning/plightning/plfinetuneabsa.py:535: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+Metric validation_f1score_sg improved. New best score: 0.191
+Epoch 0, global step 39: 'validation_loss_sg' reached 1.08873 (best 1.08873), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_loss_sg/unruffled_jones#validation_loss_sg=1.0887.ckpt' as top 1
+Epoch 0, global step 39: 'validation_f1score_sg' reached 0.19082 (best 0.19082), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/unruffled_jones#validation_f1score_sg=0.1908.ckpt' as top 1
+Metric validation_f1score_sg improved by 0.009 >= min_delta = 0.0. New best score: 0.199
+Epoch 0, global step 78: 'validation_loss_sg' reached 1.06722 (best 1.06722), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_loss_sg/unruffled_jones#validation_loss_sg=1.0672.ckpt' as top 1
+Epoch 0, global step 78: 'validation_f1score_sg' reached 0.19944 (best 0.19944), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/unruffled_jones#validation_f1score_sg=0.1994.ckpt' as top 1
+Metric validation_f1score_sg improved by 0.109 >= min_delta = 0.0. New best score: 0.309
+Epoch 0, global step 117: 'validation_loss_sg' reached 1.05675 (best 1.05675), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_loss_sg/unruffled_jones#validation_loss_sg=1.0567.ckpt' as top 1
+Epoch 0, global step 117: 'validation_f1score_sg' reached 0.30869 (best 0.30869), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/unruffled_jones#validation_f1score_sg=0.3087.ckpt' as top 1
+Metric train_loss improved. New best score: 1.086
+Metric validation_f1score_sg improved by 0.131 >= min_delta = 0.0. New best score: 0.439
+Epoch 1, global step 158: 'validation_loss_sg' reached 0.95094 (best 0.95094), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_loss_sg/unruffled_jones#validation_loss_sg=0.9509.ckpt' as top 1
+Epoch 1, global step 158: 'validation_f1score_sg' reached 0.43936 (best 0.43936), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/unruffled_jones#validation_f1score_sg=0.4394.ckpt' as top 1
+Epoch 1, global step 197: 'validation_loss_sg' was not in top 1
+Epoch 1, global step 197: 'validation_f1score_sg' was not in top 1
+Metric validation_f1score_sg improved by 0.042 >= min_delta = 0.0. New best score: 0.482
+Epoch 1, global step 236: 'validation_loss_sg' reached 0.87440 (best 0.87440), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_loss_sg/unruffled_jones#validation_loss_sg=0.8744.ckpt' as top 1
+Epoch 1, global step 236: 'validation_f1score_sg' reached 0.48168 (best 0.48168), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/unruffled_jones#validation_f1score_sg=0.4817.ckpt' as top 1
+Metric train_loss improved by 0.103 >= min_delta = 0.0. New best score: 0.983
+Metric validation_f1score_sg improved by 0.108 >= min_delta = 0.0. New best score: 0.590
+Epoch 2, global step 277: 'validation_loss_sg' reached 0.81251 (best 0.81251), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_loss_sg/unruffled_jones#validation_loss_sg=0.8125.ckpt' as top 1
+Epoch 2, global step 277: 'validation_f1score_sg' reached 0.59015 (best 0.59015), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/unruffled_jones#validation_f1score_sg=0.5902.ckpt' as top 1
+Metric validation_f1score_sg improved by 0.014 >= min_delta = 0.0. New best score: 0.604
+Epoch 2, global step 316: 'validation_loss_sg' reached 0.80923 (best 0.80923), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_loss_sg/unruffled_jones#validation_loss_sg=0.8092.ckpt' as top 1
+Epoch 2, global step 316: 'validation_f1score_sg' reached 0.60440 (best 0.60440), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/unruffled_jones#validation_f1score_sg=0.6044.ckpt' as top 1
+Metric validation_f1score_sg improved by 0.038 >= min_delta = 0.0. New best score: 0.643
+Epoch 2, global step 355: 'validation_loss_sg' was not in top 1
+Epoch 2, global step 355: 'validation_f1score_sg' reached 0.64254 (best 0.64254), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/unruffled_jones#validation_f1score_sg=0.6425.ckpt' as top 1
+Metric train_loss improved by 0.216 >= min_delta = 0.0. New best score: 0.767
+Metric validation_f1score_sg improved by 0.009 >= min_delta = 0.0. New best score: 0.652
+Epoch 3, global step 396: 'validation_loss_sg' was not in top 1
+Epoch 3, global step 396: 'validation_f1score_sg' reached 0.65156 (best 0.65156), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/unruffled_jones#validation_f1score_sg=0.6516.ckpt' as top 1
+Epoch 3, global step 435: 'validation_loss_sg' was not in top 1
+Epoch 3, global step 435: 'validation_f1score_sg' was not in top 1
+Metric validation_f1score_sg improved by 0.005 >= min_delta = 0.0. New best score: 0.657
+Epoch 3, global step 474: 'validation_loss_sg' was not in top 1
+Epoch 3, global step 474: 'validation_f1score_sg' reached 0.65655 (best 0.65655), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/unruffled_jones#validation_f1score_sg=0.6566.ckpt' as top 1
+Metric train_loss improved by 0.284 >= min_delta = 0.0. New best score: 0.483
+Epoch 4, global step 515: 'validation_loss_sg' was not in top 1
+Epoch 4, global step 515: 'validation_f1score_sg' was not in top 1
+Epoch 4, global step 554: 'validation_loss_sg' was not in top 1
+Epoch 4, global step 554: 'validation_f1score_sg' was not in top 1
+Epoch 4, global step 593: 'validation_loss_sg' was not in top 1
+Epoch 4, global step 593: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.239 >= min_delta = 0.0. New best score: 0.244
+Metric validation_f1score_sg improved by 0.010 >= min_delta = 0.0. New best score: 0.667
+Epoch 5, global step 634: 'validation_loss_sg' was not in top 1
+Epoch 5, global step 634: 'validation_f1score_sg' reached 0.66689 (best 0.66689), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/unruffled_jones#validation_f1score_sg=0.6669.ckpt' as top 1
+Epoch 5, global step 673: 'validation_loss_sg' was not in top 1
+Epoch 5, global step 673: 'validation_f1score_sg' was not in top 1
+Epoch 5, global step 712: 'validation_loss_sg' was not in top 1
+Epoch 5, global step 712: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.111 >= min_delta = 0.0. New best score: 0.134
+Epoch 6, global step 753: 'validation_loss_sg' was not in top 1
+Epoch 6, global step 753: 'validation_f1score_sg' was not in top 1
+Epoch 6, global step 792: 'validation_loss_sg' was not in top 1
+Epoch 6, global step 792: 'validation_f1score_sg' was not in top 1
+Epoch 6, global step 831: 'validation_loss_sg' was not in top 1
+Epoch 6, global step 831: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.062 >= min_delta = 0.0. New best score: 0.071
+Epoch 7, global step 872: 'validation_loss_sg' was not in top 1
+Epoch 7, global step 872: 'validation_f1score_sg' was not in top 1
+Epoch 7, global step 911: 'validation_loss_sg' was not in top 1
+Epoch 7, global step 911: 'validation_f1score_sg' was not in top 1
+Epoch 7, global step 950: 'validation_loss_sg' was not in top 1
+Epoch 7, global step 950: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.021 >= min_delta = 0.0. New best score: 0.050
+Epoch 8, global step 991: 'validation_loss_sg' was not in top 1
+Epoch 8, global step 991: 'validation_f1score_sg' was not in top 1
+Epoch 8, global step 1030: 'validation_loss_sg' was not in top 1
+Epoch 8, global step 1030: 'validation_f1score_sg' was not in top 1
+Epoch 8, global step 1069: 'validation_loss_sg' was not in top 1
+Epoch 8, global step 1069: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.015 >= min_delta = 0.0. New best score: 0.035
+Epoch 9, global step 1110: 'validation_loss_sg' was not in top 1
+Epoch 9, global step 1110: 'validation_f1score_sg' was not in top 1
+Epoch 9, global step 1149: 'validation_loss_sg' was not in top 1
+Epoch 9, global step 1149: 'validation_f1score_sg' was not in top 1
+Epoch 9, global step 1188: 'validation_loss_sg' was not in top 1
+Epoch 9, global step 1188: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.019 >= min_delta = 0.0. New best score: 0.017
+Epoch 10, global step 1229: 'validation_loss_sg' was not in top 1
+Epoch 10, global step 1229: 'validation_f1score_sg' was not in top 1
+Epoch 10, global step 1268: 'validation_loss_sg' was not in top 1
+Epoch 10, global step 1268: 'validation_f1score_sg' was not in top 1
+Epoch 10, global step 1307: 'validation_loss_sg' was not in top 1
+Epoch 10, global step 1307: 'validation_f1score_sg' was not in top 1
+Epoch 11, global step 1348: 'validation_loss_sg' was not in top 1
+Epoch 11, global step 1348: 'validation_f1score_sg' was not in top 1
+Epoch 11, global step 1387: 'validation_loss_sg' was not in top 1
+Epoch 11, global step 1387: 'validation_f1score_sg' was not in top 1
+Epoch 11, global step 1426: 'validation_loss_sg' was not in top 1
+Epoch 11, global step 1426: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.000 >= min_delta = 0.0. New best score: 0.017
+Epoch 12, global step 1467: 'validation_loss_sg' was not in top 1
+Epoch 12, global step 1467: 'validation_f1score_sg' was not in top 1
+Epoch 12, global step 1506: 'validation_loss_sg' was not in top 1
+Epoch 12, global step 1506: 'validation_f1score_sg' was not in top 1
+Epoch 12, global step 1545: 'validation_loss_sg' was not in top 1
+Epoch 12, global step 1545: 'validation_f1score_sg' was not in top 1
+Epoch 13, global step 1586: 'validation_loss_sg' was not in top 1
+Epoch 13, global step 1586: 'validation_f1score_sg' was not in top 1
+Epoch 13, global step 1625: 'validation_loss_sg' was not in top 1
+Epoch 13, global step 1625: 'validation_f1score_sg' was not in top 1
+Epoch 13, global step 1664: 'validation_loss_sg' was not in top 1
+Epoch 13, global step 1664: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.007 >= min_delta = 0.0. New best score: 0.010
+Epoch 14, global step 1705: 'validation_loss_sg' was not in top 1
+Epoch 14, global step 1705: 'validation_f1score_sg' was not in top 1
+Epoch 14, global step 1744: 'validation_loss_sg' was not in top 1
+Epoch 14, global step 1744: 'validation_f1score_sg' was not in top 1
+Epoch 14, global step 1783: 'validation_loss_sg' was not in top 1
+Epoch 14, global step 1783: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.003 >= min_delta = 0.0. New best score: 0.006
+Monitored metric validation_f1score_sg did not improve in the last 30 records. Best score: 0.667. Signaling Trainer to stop.
+Epoch 15, global step 1824: 'validation_loss_sg' was not in top 1
+Epoch 15, global step 1824: 'validation_f1score_sg' was not in top 1
+CRITICAL:root:layers frozen
+Training finished
+Retrieving best models checkpoints
+Copying best models checkpoints to final folder
+['fervent_hugle_0.8009420037269592.json', 'upbeat_feistel_0.8071475625038147.json']
+/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/experiments/run_outputs/deepl_from_en_to_es_es_spc/validation_loss_sg
+['fervent_hugle_0.6569268107414246.json', 'upbeat_feistel_0.6444121599197388.json']
+/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/experiments/run_outputs/deepl_from_en_to_es_es_spc/validation_f1score_sg
+Computing test and validation sets metrics
+test
+sg
+###
+validation_loss_sg
+###
+{'tied': False}
+  0%|          | 0/3810 [00:00<?, ?it/s] 11%|█         | 402/3810 [00:00<00:00, 4018.87it/s] 22%|██▏       | 839/3810 [00:00<00:00, 4225.01it/s] 34%|███▍      | 1291/3810 [00:00<00:00, 4357.58it/s] 46%|████▌     | 1742/3810 [00:00<00:00, 4413.71it/s] 58%|█████▊    | 2206/3810 [00:00<00:00, 4492.46it/s] 70%|███████   | 2668/3810 [00:00<00:00, 4533.33it/s] 82%|████████▏ | 3133/3810 [00:00<00:00, 4569.57it/s] 94%|█████████▍| 3598/3810 [00:00<00:00, 4593.17it/s]100%|██████████| 3810/3810 [00:00<00:00, 4504.72it/s]
+  0%|          | 0/1000 [00:00<?, ?it/s] 44%|████▍     | 443/1000 [00:00<00:00, 4419.05it/s] 88%|████████▊ | 885/1000 [00:00<00:00, 1368.93it/s]100%|██████████| 1000/1000 [00:00<00:00, 1644.58it/s]
+  0%|          | 0/300 [00:00<?, ?it/s]100%|██████████| 300/300 [00:00<00:00, 4145.52it/s]
+WARNING:root:0 over 5110 entries were filtered
+dataset sg train has 3810 examples
+dataset sg validation has 1000 examples
+dataset sg test has 300 examples
+loading test dataloader
+start predictions for test
+  0%|          | 0/10 [00:00<?, ?it/s] 10%|█         | 1/10 [00:00<00:02,  3.81it/s] 20%|██        | 2/10 [00:00<00:01,  4.49it/s] 30%|███       | 3/10 [00:00<00:01,  4.86it/s] 40%|████      | 4/10 [00:00<00:01,  5.06it/s] 50%|█████     | 5/10 [00:01<00:00,  5.18it/s] 60%|██████    | 6/10 [00:01<00:00,  5.26it/s] 70%|███████   | 7/10 [00:01<00:00,  5.30it/s] 80%|████████  | 8/10 [00:01<00:00,  5.34it/s] 90%|█████████ | 9/10 [00:01<00:00,  5.36it/s]100%|██████████| 10/10 [00:01<00:00,  5.47it/s]
+CRITICAL:root:layers frozen
+predictions done
+300
+computing metrics predictions...
+CrossEntropyLoss()
+True
+['T_destination', '__annotations__', '__call__', '__class__', '__constants__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattr__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__setstate__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', '_apply', '_backward_hooks', '_backward_pre_hooks', '_buffers', '_call_impl', '_compiled_call_impl', '_forward_hooks', '_forward_hooks_always_called', '_forward_hooks_with_kwargs', '_forward_pre_hooks', '_forward_pre_hooks_with_kwargs', '_get_backward_hooks', '_get_backward_pre_hooks', '_get_name', '_is_full_backward_hook', '_load_from_state_dict', '_load_state_dict_post_hooks', '_load_state_dict_pre_hooks', '_maybe_warn_non_full_backward_hook', '_modules', '_named_members', '_non_persistent_buffers_set', '_parameters', '_register_load_state_dict_pre_hook', '_register_state_dict_hook', '_replicate_for_data_parallel', '_save_to_state_dict', '_slow_forward', '_state_dict_hooks', '_state_dict_pre_hooks', '_version', '_wrapped_call_impl', 'add_module', 'apply', 'bfloat16', 'buffers', 'call_super_init', 'children', 'compile', 'cpu', 'cuda', 'double', 'dump_patches', 'eval', 'extra_repr', 'float', 'forward', 'get_buffer', 'get_extra_state', 'get_parameter', 'get_submodule', 'half', 'ignore_index', 'ipu', 'label_smoothing', 'load_state_dict', 'modules', 'mtia', 'named_buffers', 'named_children', 'named_modules', 'named_parameters', 'parameters', 'reduction', 'register_backward_hook', 'register_buffer', 'register_forward_hook', 'register_forward_pre_hook', 'register_full_backward_hook', 'register_full_backward_pre_hook', 'register_load_state_dict_post_hook', 'register_load_state_dict_pre_hook', 'register_module', 'register_parameter', 'register_state_dict_post_hook', 'register_state_dict_pre_hook', 'requires_grad_', 'set_extra_state', 'set_submodule', 'share_memory', 'state_dict', 'to', 'to_empty', 'train', 'training', 'type', 'weight', 'xpu', 'zero_grad']
+computing metrics predictions done
+###
+validation_f1score_sg
+###
+{'tied': False}
+  0%|          | 0/3810 [00:00<?, ?it/s] 10%|█         | 386/3810 [00:00<00:00, 3856.79it/s] 21%|██        | 807/3810 [00:00<00:00, 4059.51it/s] 33%|███▎      | 1243/3810 [00:00<00:00, 4192.63it/s] 44%|████▍     | 1677/3810 [00:00<00:00, 4247.45it/s] 56%|█████▌    | 2125/3810 [00:00<00:00, 4328.54it/s] 67%|██████▋   | 2564/3810 [00:00<00:00, 4345.90it/s] 79%|███████▉  | 3014/3810 [00:00<00:00, 4395.05it/s] 91%|█████████ | 3454/3810 [00:00<00:00, 4366.99it/s]100%|██████████| 3810/3810 [00:00<00:00, 4317.83it/s]
+  0%|          | 0/1000 [00:00<?, ?it/s] 42%|████▏     | 418/1000 [00:00<00:00, 4169.98it/s] 84%|████████▎ | 835/1000 [00:00<00:00, 4106.28it/s]100%|██████████| 1000/1000 [00:00<00:00, 4127.14it/s]
+  0%|          | 0/300 [00:00<?, ?it/s]100%|██████████| 300/300 [00:00<00:00, 4199.43it/s]
+WARNING:root:0 over 5110 entries were filtered
+dataset sg train has 3810 examples
+dataset sg validation has 1000 examples
+dataset sg test has 300 examples
+loading test dataloader
+start predictions for test
+  0%|          | 0/10 [00:00<?, ?it/s] 10%|█         | 1/10 [00:00<00:02,  3.77it/s] 20%|██        | 2/10 [00:00<00:01,  4.61it/s] 30%|███       | 3/10 [00:00<00:01,  4.96it/s] 40%|████      | 4/10 [00:00<00:01,  5.13it/s] 50%|█████     | 5/10 [00:01<00:00,  5.24it/s] 60%|██████    | 6/10 [00:01<00:00,  5.29it/s] 70%|███████   | 7/10 [00:01<00:00,  5.33it/s] 80%|████████  | 8/10 [00:01<00:00,  5.35it/s] 90%|█████████ | 9/10 [00:01<00:00,  5.38it/s]100%|██████████| 10/10 [00:01<00:00,  5.51it/s]
+CRITICAL:root:layers frozen
+predictions done
+300
+computing metrics predictions...
+CrossEntropyLoss()
+True
+['T_destination', '__annotations__', '__call__', '__class__', '__constants__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattr__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__setstate__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', '_apply', '_backward_hooks', '_backward_pre_hooks', '_buffers', '_call_impl', '_compiled_call_impl', '_forward_hooks', '_forward_hooks_always_called', '_forward_hooks_with_kwargs', '_forward_pre_hooks', '_forward_pre_hooks_with_kwargs', '_get_backward_hooks', '_get_backward_pre_hooks', '_get_name', '_is_full_backward_hook', '_load_from_state_dict', '_load_state_dict_post_hooks', '_load_state_dict_pre_hooks', '_maybe_warn_non_full_backward_hook', '_modules', '_named_members', '_non_persistent_buffers_set', '_parameters', '_register_load_state_dict_pre_hook', '_register_state_dict_hook', '_replicate_for_data_parallel', '_save_to_state_dict', '_slow_forward', '_state_dict_hooks', '_state_dict_pre_hooks', '_version', '_wrapped_call_impl', 'add_module', 'apply', 'bfloat16', 'buffers', 'call_super_init', 'children', 'compile', 'cpu', 'cuda', 'double', 'dump_patches', 'eval', 'extra_repr', 'float', 'forward', 'get_buffer', 'get_extra_state', 'get_parameter', 'get_submodule', 'half', 'ignore_index', 'ipu', 'label_smoothing', 'load_state_dict', 'modules', 'mtia', 'named_buffers', 'named_children', 'named_modules', 'named_parameters', 'parameters', 'reduction', 'register_backward_hook', 'register_buffer', 'register_forward_hook', 'register_forward_pre_hook', 'register_full_backward_hook', 'register_full_backward_pre_hook', 'register_load_state_dict_post_hook', 'register_load_state_dict_pre_hook', 'register_module', 'register_parameter', 'register_state_dict_post_hook', 'register_state_dict_pre_hook', 'requires_grad_', 'set_extra_state', 'set_submodule', 'share_memory', 'state_dict', 'to', 'to_empty', 'train', 'training', 'type', 'weight', 'xpu', 'zero_grad']
+computing metrics predictions done
+validation
+sg
+###
+validation_loss_sg
+###
+{'tied': False}
+  0%|          | 0/3810 [00:00<?, ?it/s] 10%|█         | 382/3810 [00:00<00:00, 3815.61it/s] 21%|██        | 793/3810 [00:00<00:00, 3988.35it/s] 32%|███▏      | 1225/3810 [00:00<00:00, 4138.42it/s] 43%|████▎     | 1651/3810 [00:00<00:00, 4183.21it/s] 55%|█████▍    | 2092/3810 [00:00<00:00, 4260.56it/s] 66%|██████▋   | 2527/3810 [00:00<00:00, 4290.13it/s] 78%|███████▊  | 2963/3810 [00:00<00:00, 4312.16it/s] 89%|████████▉ | 3402/3810 [00:00<00:00, 4335.59it/s]100%|██████████| 3810/3810 [00:00<00:00, 4273.75it/s]
+  0%|          | 0/1000 [00:00<?, ?it/s] 42%|████▏     | 418/1000 [00:00<00:00, 4171.04it/s] 84%|████████▍ | 843/1000 [00:00<00:00, 4216.94it/s]100%|██████████| 1000/1000 [00:00<00:00, 4187.17it/s]
+  0%|          | 0/300 [00:00<?, ?it/s]100%|██████████| 300/300 [00:00<00:00, 4192.79it/s]
+WARNING:root:0 over 5110 entries were filtered
+dataset sg train has 3810 examples
+dataset sg validation has 1000 examples
+dataset sg test has 300 examples
+loading val dataloader
+start predictions for validation
+  0%|          | 0/32 [00:00<?, ?it/s]  3%|▎         | 1/32 [00:00<00:09,  3.32it/s]  6%|▋         | 2/32 [00:00<00:06,  4.31it/s]  9%|▉         | 3/32 [00:00<00:06,  4.76it/s] 12%|█▎        | 4/32 [00:00<00:05,  5.00it/s] 16%|█▌        | 5/32 [00:01<00:05,  5.16it/s] 19%|█▉        | 6/32 [00:01<00:04,  5.25it/s] 22%|██▏       | 7/32 [00:01<00:04,  5.30it/s] 25%|██▌       | 8/32 [00:01<00:04,  5.34it/s] 28%|██▊       | 9/32 [00:01<00:04,  5.37it/s] 31%|███▏      | 10/32 [00:01<00:04,  5.39it/s] 34%|███▍      | 11/32 [00:02<00:03,  5.40it/s] 38%|███▊      | 12/32 [00:02<00:03,  5.40it/s] 41%|████      | 13/32 [00:02<00:03,  5.41it/s] 44%|████▍     | 14/32 [00:02<00:03,  5.41it/s] 47%|████▋     | 15/32 [00:02<00:03,  5.41it/s] 50%|█████     | 16/32 [00:03<00:02,  5.42it/s] 53%|█████▎    | 17/32 [00:03<00:02,  5.42it/s] 56%|█████▋    | 18/32 [00:03<00:02,  5.42it/s] 59%|█████▉    | 19/32 [00:03<00:02,  5.42it/s] 62%|██████▎   | 20/32 [00:03<00:02,  5.41it/s] 66%|██████▌   | 21/32 [00:03<00:02,  5.41it/s] 69%|██████▉   | 22/32 [00:04<00:01,  5.41it/s] 72%|███████▏  | 23/32 [00:04<00:01,  5.42it/s] 75%|███████▌  | 24/32 [00:04<00:01,  5.42it/s] 78%|███████▊  | 25/32 [00:04<00:01,  5.42it/s] 81%|████████▏ | 26/32 [00:04<00:01,  5.41it/s] 84%|████████▍ | 27/32 [00:05<00:00,  5.41it/s] 88%|████████▊ | 28/32 [00:05<00:00,  5.41it/s] 91%|█████████ | 29/32 [00:05<00:00,  5.41it/s] 94%|█████████▍| 30/32 [00:05<00:00,  5.41it/s] 97%|█████████▋| 31/32 [00:05<00:00,  5.41it/s]100%|██████████| 32/32 [00:05<00:00,  5.44it/s]
+CRITICAL:root:layers frozen
+predictions done
+1000
+computing metrics predictions...
+CrossEntropyLoss()
+True
+['T_destination', '__annotations__', '__call__', '__class__', '__constants__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattr__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__setstate__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', '_apply', '_backward_hooks', '_backward_pre_hooks', '_buffers', '_call_impl', '_compiled_call_impl', '_forward_hooks', '_forward_hooks_always_called', '_forward_hooks_with_kwargs', '_forward_pre_hooks', '_forward_pre_hooks_with_kwargs', '_get_backward_hooks', '_get_backward_pre_hooks', '_get_name', '_is_full_backward_hook', '_load_from_state_dict', '_load_state_dict_post_hooks', '_load_state_dict_pre_hooks', '_maybe_warn_non_full_backward_hook', '_modules', '_named_members', '_non_persistent_buffers_set', '_parameters', '_register_load_state_dict_pre_hook', '_register_state_dict_hook', '_replicate_for_data_parallel', '_save_to_state_dict', '_slow_forward', '_state_dict_hooks', '_state_dict_pre_hooks', '_version', '_wrapped_call_impl', 'add_module', 'apply', 'bfloat16', 'buffers', 'call_super_init', 'children', 'compile', 'cpu', 'cuda', 'double', 'dump_patches', 'eval', 'extra_repr', 'float', 'forward', 'get_buffer', 'get_extra_state', 'get_parameter', 'get_submodule', 'half', 'ignore_index', 'ipu', 'label_smoothing', 'load_state_dict', 'modules', 'mtia', 'named_buffers', 'named_children', 'named_modules', 'named_parameters', 'parameters', 'reduction', 'register_backward_hook', 'register_buffer', 'register_forward_hook', 'register_forward_pre_hook', 'register_full_backward_hook', 'register_full_backward_pre_hook', 'register_load_state_dict_post_hook', 'register_load_state_dict_pre_hook', 'register_module', 'register_parameter', 'register_state_dict_post_hook', 'register_state_dict_pre_hook', 'requires_grad_', 'set_extra_state', 'set_submodule', 'share_memory', 'state_dict', 'to', 'to_empty', 'train', 'training', 'type', 'weight', 'xpu', 'zero_grad']
+computing metrics predictions done
+###
+validation_f1score_sg
+###
+{'tied': False}
+  0%|          | 0/3810 [00:00<?, ?it/s] 10%|█         | 386/3810 [00:00<00:00, 3851.54it/s] 21%|██        | 804/3810 [00:00<00:00, 4040.97it/s] 32%|███▏      | 1234/3810 [00:00<00:00, 4156.43it/s] 44%|████▎     | 1665/3810 [00:00<00:00, 4214.08it/s] 55%|█████▌    | 2109/3810 [00:00<00:00, 4292.96it/s] 67%|██████▋   | 2545/3810 [00:00<00:00, 4315.01it/s] 78%|███████▊  | 2987/3810 [00:00<00:00, 4347.99it/s] 90%|████████▉ | 3428/3810 [00:00<00:00, 4364.12it/s]100%|██████████| 3810/3810 [00:00<00:00, 4304.31it/s]
+  0%|          | 0/1000 [00:00<?, ?it/s] 42%|████▏     | 419/1000 [00:00<00:00, 4180.04it/s] 85%|████████▍ | 846/1000 [00:00<00:00, 4228.81it/s]100%|██████████| 1000/1000 [00:00<00:00, 4211.67it/s]
+  0%|          | 0/300 [00:00<?, ?it/s]100%|██████████| 300/300 [00:00<00:00, 4201.31it/s]
+WARNING:root:0 over 5110 entries were filtered
+dataset sg train has 3810 examples
+dataset sg validation has 1000 examples
+dataset sg test has 300 examples
+loading val dataloader
+start predictions for validation
+  0%|          | 0/32 [00:00<?, ?it/s]  3%|▎         | 1/32 [00:00<00:08,  3.57it/s]  6%|▋         | 2/32 [00:00<00:06,  4.43it/s]  9%|▉         | 3/32 [00:00<00:05,  4.85it/s] 12%|█▎        | 4/32 [00:00<00:05,  5.07it/s] 16%|█▌        | 5/32 [00:01<00:05,  5.19it/s] 19%|█▉        | 6/32 [00:01<00:04,  5.27it/s] 22%|██▏       | 7/32 [00:01<00:04,  5.31it/s] 25%|██▌       | 8/32 [00:01<00:04,  5.35it/s] 28%|██▊       | 9/32 [00:01<00:04,  5.37it/s] 31%|███▏      | 10/32 [00:01<00:04,  5.39it/s] 34%|███▍      | 11/32 [00:02<00:03,  5.40it/s] 38%|███▊      | 12/32 [00:02<00:03,  5.41it/s] 41%|████      | 13/32 [00:02<00:03,  5.41it/s] 44%|████▍     | 14/32 [00:02<00:03,  5.41it/s] 47%|████▋     | 15/32 [00:02<00:03,  5.42it/s] 50%|█████     | 16/32 [00:03<00:02,  5.42it/s] 53%|█████▎    | 17/32 [00:03<00:02,  5.42it/s] 56%|█████▋    | 18/32 [00:03<00:02,  5.42it/s] 59%|█████▉    | 19/32 [00:03<00:02,  5.42it/s] 62%|██████▎   | 20/32 [00:03<00:02,  5.42it/s] 66%|██████▌   | 21/32 [00:03<00:02,  5.42it/s] 69%|██████▉   | 22/32 [00:04<00:01,  5.42it/s] 72%|███████▏  | 23/32 [00:04<00:01,  5.41it/s] 75%|███████▌  | 24/32 [00:04<00:01,  5.41it/s] 78%|███████▊  | 25/32 [00:04<00:01,  5.41it/s] 81%|████████▏ | 26/32 [00:04<00:01,  5.42it/s] 84%|████████▍ | 27/32 [00:05<00:00,  5.42it/s] 88%|████████▊ | 28/32 [00:05<00:00,  5.43it/s] 91%|█████████ | 29/32 [00:05<00:00,  5.42it/s] 94%|█████████▍| 30/32 [00:05<00:00,  5.42it/s] 97%|█████████▋| 31/32 [00:05<00:00,  5.41it/s]100%|██████████| 32/32 [00:05<00:00,  5.45it/s]
+CRITICAL:root:rsync -avh --progress /scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch/ /scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/experiments/run_outputs/deepl_from_en_to_es_es_spc/
+sending incremental file list
+./
+spc_deepl_from_en_to_es_es_exp/
+spc_deepl_from_en_to_es_es_exp/logs/
+spc_deepl_from_en_to_es_es_exp/logs/unruffled_jones_trial_4/
+spc_deepl_from_en_to_es_es_exp/logs/unruffled_jones_trial_4/version_0/
+spc_deepl_from_en_to_es_es_exp/logs/unruffled_jones_trial_4/version_0/events.out.tfevents.1745770300.g015.3435352.2
+         32.77K  95%    0.00kB/s    0:00:00           34.14K 100%    1.31MB/s    0:00:00 (xfr#1, to-chk=4/15)
+spc_deepl_from_en_to_es_es_exp/logs/unruffled_jones_trial_4/version_0/hparams.yaml
+          1.99K 100%  162.27kB/s    0:00:00            1.99K 100%  162.27kB/s    0:00:00 (xfr#2, to-chk=3/15)
+
+sent 36.87K bytes  received 81 bytes  73.89K bytes/sec
+total size is 108.09K  speedup is 2.93
+[I 2025-04-27 11:37:13,740] Trial 4 finished with values: [0.0, 0.0] and parameters: {'batch_size': 32, 'lr': 2e-05, 'epochs': 40, 'seeds': 745}.
+[rank: 0] Seed set to 668
+CRITICAL:root:['fervent_hugle_trial_3', 'unruffled_jones_trial_4', 'upbeat_feistel_trial_2', 'nervous_grothendieck_trial_5']
+CRITICAL:root:True
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+/scratch/user/ps41/ws/nlp/nlpvenv/lib/python3.10/site-packages/pytorch_lightning/callbacks/model_checkpoint.py:654: Checkpoint directory /scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_loss_sg exists and is not empty.
+/scratch/user/ps41/ws/nlp/nlpvenv/lib/python3.10/site-packages/pytorch_lightning/callbacks/model_checkpoint.py:654: Checkpoint directory /scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg exists and is not empty.
+CRITICAL:root:layers frozen
+predictions done
+1000
+computing metrics predictions...
+CrossEntropyLoss()
+True
+['T_destination', '__annotations__', '__call__', '__class__', '__constants__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattr__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__setstate__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', '_apply', '_backward_hooks', '_backward_pre_hooks', '_buffers', '_call_impl', '_compiled_call_impl', '_forward_hooks', '_forward_hooks_always_called', '_forward_hooks_with_kwargs', '_forward_pre_hooks', '_forward_pre_hooks_with_kwargs', '_get_backward_hooks', '_get_backward_pre_hooks', '_get_name', '_is_full_backward_hook', '_load_from_state_dict', '_load_state_dict_post_hooks', '_load_state_dict_pre_hooks', '_maybe_warn_non_full_backward_hook', '_modules', '_named_members', '_non_persistent_buffers_set', '_parameters', '_register_load_state_dict_pre_hook', '_register_state_dict_hook', '_replicate_for_data_parallel', '_save_to_state_dict', '_slow_forward', '_state_dict_hooks', '_state_dict_pre_hooks', '_version', '_wrapped_call_impl', 'add_module', 'apply', 'bfloat16', 'buffers', 'call_super_init', 'children', 'compile', 'cpu', 'cuda', 'double', 'dump_patches', 'eval', 'extra_repr', 'float', 'forward', 'get_buffer', 'get_extra_state', 'get_parameter', 'get_submodule', 'half', 'ignore_index', 'ipu', 'label_smoothing', 'load_state_dict', 'modules', 'mtia', 'named_buffers', 'named_children', 'named_modules', 'named_parameters', 'parameters', 'reduction', 'register_backward_hook', 'register_buffer', 'register_forward_hook', 'register_forward_pre_hook', 'register_full_backward_hook', 'register_full_backward_pre_hook', 'register_load_state_dict_post_hook', 'register_load_state_dict_pre_hook', 'register_module', 'register_parameter', 'register_state_dict_post_hook', 'register_state_dict_pre_hook', 'requires_grad_', 'set_extra_state', 'set_submodule', 'share_memory', 'state_dict', 'to', 'to_empty', 'train', 'training', 'type', 'weight', 'xpu', 'zero_grad']
+computing metrics predictions done
+Registering configuration in results json
+Save json
+dict_keys(['validation_loss_sg_epoch', 'validation_loss_sg_global_step', 'sg_validation_loss_sg_test_predictions', 'sg_validation_loss_sg_test_true_labels', 'sg_validation_loss_sg_test_loss', 'sg_validation_loss_sg_test_f1score', 'sg_validation_loss_sg_test_acc', 'sg_validation_loss_sg_test_all_f1score', 'sg_validation_loss_sg_test_pn_acc', 'validation_f1score_sg_epoch', 'validation_f1score_sg_global_step', 'sg_validation_f1score_sg_test_predictions', 'sg_validation_f1score_sg_test_true_labels', 'sg_validation_f1score_sg_test_loss', 'sg_validation_f1score_sg_test_f1score', 'sg_validation_f1score_sg_test_acc', 'sg_validation_f1score_sg_test_all_f1score', 'sg_validation_f1score_sg_test_pn_acc', 'sg_validation_loss_sg_validation_predictions', 'sg_validation_loss_sg_validation_true_labels', 'sg_validation_loss_sg_validation_loss', 'sg_validation_loss_sg_validation_f1score', 'sg_validation_loss_sg_validation_acc', 'sg_validation_loss_sg_validation_all_f1score', 'sg_validation_loss_sg_validation_pn_acc', 'sg_validation_f1score_sg_validation_predictions', 'sg_validation_f1score_sg_validation_true_labels', 'sg_validation_f1score_sg_validation_loss', 'sg_validation_f1score_sg_validation_f1score', 'sg_validation_f1score_sg_validation_acc', 'sg_validation_f1score_sg_validation_all_f1score', 'sg_validation_f1score_sg_validation_pn_acc', 'seed', 'sample_config', 'optimizer_config', 'model_config', 'gpu_pl_config', 'node', 'job_id', 'model_identification', 'model_hyper_identifier'])
+Transfer data to final folder
+Gather metrics to return to optuna
+End of trial
+Check type of computing device
+Found g015 as computing device
+job id is 13461055
+Sampled config: {'batch_size': 32, 'lr': 2e-05, 'epochs': 40, 'seeds': 668}
+Setting seed to 668
+{'optimizer': {'scheduler': 'warmup_linear', 'hyperparameters': {'batch_size': [32], 'lr': [2e-05], 'epochs': [40], 'seeds': [42, 302, 668, 745, 343]}, 'checkpoint_metrics': {'validation_loss': 'min', 'validation_f1score': 'max'}, 'optuna_metrics': {'test_loss': 'min', 'test_f1score': 'max'}, 'adam_epsilon': 1e-06, 'weight_decay': 0.01, 'proportion_warmup': 0.06, 'precision': 16, 'max_batch_size_per_gpu': 16, 'num_workers': 2, 'direction': 'min', 'batch_size_dataloader': 16}, 'freeze_layers': [], 'freeze_representation_layer': False, 'partial_gradient_wordsembeddings': False}
+Max batch size per gpu is 16
+Effective batch size is 32, batch size per gpu is 16
+Effective batch size: 32
+Dataloader batch size: 16
+{'tied': False}
+Custom name: nervous_grothendieck
+Absa model is spc
+Starting training
+Creating checkpoint callback
+Creating checkpoint callback for metric  validation_loss_sg min
+Creating checkpoint callback for metric  validation_f1score_sg max
+Creating early stopping callback
+Loading pl configuration flags
+Max epochs  40
+Starting training
+  0%|          | 0/3810 [00:00<?, ?it/s] 10%|▉         | 380/3810 [00:00<00:00, 3793.92it/s] 21%|██        | 785/3810 [00:00<00:00, 3941.17it/s] 32%|███▏      | 1216/3810 [00:00<00:00, 4106.25it/s] 43%|████▎     | 1656/3810 [00:00<00:00, 4217.87it/s] 55%|█████▍    | 2084/3810 [00:00<00:00, 4238.61it/s] 66%|██████▌   | 2517/3810 [00:00<00:00, 4268.07it/s] 78%|███████▊  | 2957/3810 [00:00<00:00, 4308.82it/s] 89%|████████▉ | 3388/3810 [00:00<00:00, 4307.87it/s]100%|██████████| 3810/3810 [00:00<00:00, 4242.55it/s]
+  0%|          | 0/1000 [00:00<?, ?it/s] 42%|████▏     | 422/1000 [00:00<00:00, 4218.01it/s] 84%|████████▍ | 844/1000 [00:00<00:00, 4202.76it/s]100%|██████████| 1000/1000 [00:00<00:00, 4208.20it/s]
+  0%|          | 0/300 [00:00<?, ?it/s]100%|██████████| 300/300 [00:00<00:00, 4218.16it/s]
+WARNING:root:0 over 5110 entries were filtered
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+
+  | Name                        | Type               | Params | Mode 
+---------------------------------------------------------------------------
+0 | model_mlm                   | RobertaForMaskedLM | 124 M  | eval 
+1 | model                       | SpcModel           | 124 M  | train
+2 | validation_tracking_metrics | ModuleDict         | 0      | train
+---------------------------------------------------------------------------
+125 M     Trainable params
+0         Non-trainable params
+125 M     Total params
+501.152   Total estimated model params size (MB)
+14        Modules in train mode
+230       Modules in eval mode
+/scratch/user/ps41/ws/nlp/nlpvenv/lib/python3.10/site-packages/torch/utils/data/dataloader.py:624: UserWarning: This DataLoader will create 2 worker processes in total. Our suggested max number of worker in current system is 1, which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  warnings.warn(
+dataset sg train has 3810 examples
+dataset sg validation has 1000 examples
+dataset sg test has 300 examples
+/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/src/tscbench/finetuning/plightning/plfinetuneabsa.py:555: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/src/tscbench/finetuning/plightning/plfinetuneabsa.py:535: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+Metric validation_f1score_sg improved. New best score: 0.191
+Epoch 0, global step 39: 'validation_loss_sg' reached 1.08760 (best 1.08760), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_loss_sg/nervous_grothendieck#validation_loss_sg=1.0876.ckpt' as top 1
+Epoch 0, global step 39: 'validation_f1score_sg' reached 0.19082 (best 0.19082), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/nervous_grothendieck#validation_f1score_sg=0.1908.ckpt' as top 1
+Epoch 0, global step 78: 'validation_loss_sg' reached 1.06886 (best 1.06886), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_loss_sg/nervous_grothendieck#validation_loss_sg=1.0689.ckpt' as top 1
+Epoch 0, global step 78: 'validation_f1score_sg' was not in top 1
+Metric validation_f1score_sg improved by 0.150 >= min_delta = 0.0. New best score: 0.341
+Epoch 0, global step 117: 'validation_loss_sg' reached 1.04378 (best 1.04378), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_loss_sg/nervous_grothendieck#validation_loss_sg=1.0438.ckpt' as top 1
+Epoch 0, global step 117: 'validation_f1score_sg' reached 0.34117 (best 0.34117), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/nervous_grothendieck#validation_f1score_sg=0.3412.ckpt' as top 1
+Metric train_loss improved. New best score: 1.081
+Metric validation_f1score_sg improved by 0.079 >= min_delta = 0.0. New best score: 0.420
+Epoch 1, global step 158: 'validation_loss_sg' reached 0.91481 (best 0.91481), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_loss_sg/nervous_grothendieck#validation_loss_sg=0.9148.ckpt' as top 1
+Epoch 1, global step 158: 'validation_f1score_sg' reached 0.42027 (best 0.42027), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/nervous_grothendieck#validation_f1score_sg=0.4203.ckpt' as top 1
+Metric validation_f1score_sg improved by 0.144 >= min_delta = 0.0. New best score: 0.564
+Epoch 1, global step 197: 'validation_loss_sg' reached 0.83899 (best 0.83899), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_loss_sg/nervous_grothendieck#validation_loss_sg=0.8390.ckpt' as top 1
+Epoch 1, global step 197: 'validation_f1score_sg' reached 0.56401 (best 0.56401), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/nervous_grothendieck#validation_f1score_sg=0.5640.ckpt' as top 1
+Epoch 1, global step 236: 'validation_loss_sg' was not in top 1
+Epoch 1, global step 236: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.137 >= min_delta = 0.0. New best score: 0.944
+Metric validation_f1score_sg improved by 0.055 >= min_delta = 0.0. New best score: 0.619
+Epoch 2, global step 277: 'validation_loss_sg' was not in top 1
+Epoch 2, global step 277: 'validation_f1score_sg' reached 0.61859 (best 0.61859), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/nervous_grothendieck#validation_f1score_sg=0.6186.ckpt' as top 1
+Epoch 2, global step 316: 'validation_loss_sg' was not in top 1
+Epoch 2, global step 316: 'validation_f1score_sg' was not in top 1
+Metric validation_f1score_sg improved by 0.030 >= min_delta = 0.0. New best score: 0.649
+Epoch 2, global step 355: 'validation_loss_sg' reached 0.80888 (best 0.80888), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_loss_sg/nervous_grothendieck#validation_loss_sg=0.8089.ckpt' as top 1
+Epoch 2, global step 355: 'validation_f1score_sg' reached 0.64865 (best 0.64865), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/nervous_grothendieck#validation_f1score_sg=0.6487.ckpt' as top 1
+Metric train_loss improved by 0.233 >= min_delta = 0.0. New best score: 0.710
+Epoch 3, global step 396: 'validation_loss_sg' was not in top 1
+Epoch 3, global step 396: 'validation_f1score_sg' was not in top 1
+Epoch 3, global step 435: 'validation_loss_sg' was not in top 1
+Epoch 3, global step 435: 'validation_f1score_sg' was not in top 1
+Epoch 3, global step 474: 'validation_loss_sg' was not in top 1
+Epoch 3, global step 474: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.336 >= min_delta = 0.0. New best score: 0.374
+Epoch 4, global step 515: 'validation_loss_sg' was not in top 1
+Epoch 4, global step 515: 'validation_f1score_sg' was not in top 1
+Epoch 4, global step 554: 'validation_loss_sg' was not in top 1
+Epoch 4, global step 554: 'validation_f1score_sg' was not in top 1
+Metric validation_f1score_sg improved by 0.007 >= min_delta = 0.0. New best score: 0.656
+Epoch 4, global step 593: 'validation_loss_sg' was not in top 1
+Epoch 4, global step 593: 'validation_f1score_sg' reached 0.65599 (best 0.65599), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/nervous_grothendieck#validation_f1score_sg=0.6560.ckpt' as top 1
+Metric train_loss improved by 0.211 >= min_delta = 0.0. New best score: 0.164
+Epoch 5, global step 634: 'validation_loss_sg' was not in top 1
+Epoch 5, global step 634: 'validation_f1score_sg' was not in top 1
+Epoch 5, global step 673: 'validation_loss_sg' was not in top 1
+Epoch 5, global step 673: 'validation_f1score_sg' was not in top 1
+Epoch 5, global step 712: 'validation_loss_sg' was not in top 1
+Epoch 5, global step 712: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.060 >= min_delta = 0.0. New best score: 0.104
+Epoch 6, global step 753: 'validation_loss_sg' was not in top 1
+Epoch 6, global step 753: 'validation_f1score_sg' was not in top 1
+Epoch 6, global step 792: 'validation_loss_sg' was not in top 1
+Epoch 6, global step 792: 'validation_f1score_sg' was not in top 1
+Epoch 6, global step 831: 'validation_loss_sg' was not in top 1
+Epoch 6, global step 831: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.037 >= min_delta = 0.0. New best score: 0.067
+Epoch 7, global step 872: 'validation_loss_sg' was not in top 1
+Epoch 7, global step 872: 'validation_f1score_sg' was not in top 1
+Metric validation_f1score_sg improved by 0.000 >= min_delta = 0.0. New best score: 0.656
+Epoch 7, global step 911: 'validation_loss_sg' was not in top 1
+Epoch 7, global step 911: 'validation_f1score_sg' reached 0.65648 (best 0.65648), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/nervous_grothendieck#validation_f1score_sg=0.6565.ckpt' as top 1
+Epoch 7, global step 950: 'validation_loss_sg' was not in top 1
+Epoch 7, global step 950: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.008 >= min_delta = 0.0. New best score: 0.059
+Epoch 8, global step 991: 'validation_loss_sg' was not in top 1
+Epoch 8, global step 991: 'validation_f1score_sg' was not in top 1
+Epoch 8, global step 1030: 'validation_loss_sg' was not in top 1
+Epoch 8, global step 1030: 'validation_f1score_sg' was not in top 1
+Epoch 8, global step 1069: 'validation_loss_sg' was not in top 1
+Epoch 8, global step 1069: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.012 >= min_delta = 0.0. New best score: 0.047
+Epoch 9, global step 1110: 'validation_loss_sg' was not in top 1
+Epoch 9, global step 1110: 'validation_f1score_sg' was not in top 1
+Epoch 9, global step 1149: 'validation_loss_sg' was not in top 1
+Epoch 9, global step 1149: 'validation_f1score_sg' was not in top 1
+Epoch 9, global step 1188: 'validation_loss_sg' was not in top 1
+Epoch 9, global step 1188: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.018 >= min_delta = 0.0. New best score: 0.028
+Epoch 10, global step 1229: 'validation_loss_sg' was not in top 1
+Epoch 10, global step 1229: 'validation_f1score_sg' was not in top 1
+Epoch 10, global step 1268: 'validation_loss_sg' was not in top 1
+Epoch 10, global step 1268: 'validation_f1score_sg' was not in top 1
+Epoch 10, global step 1307: 'validation_loss_sg' was not in top 1
+Epoch 10, global step 1307: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.004 >= min_delta = 0.0. New best score: 0.025
+Epoch 11, global step 1348: 'validation_loss_sg' was not in top 1
+Epoch 11, global step 1348: 'validation_f1score_sg' was not in top 1
+Epoch 11, global step 1387: 'validation_loss_sg' was not in top 1
+Epoch 11, global step 1387: 'validation_f1score_sg' was not in top 1
+Epoch 11, global step 1426: 'validation_loss_sg' was not in top 1
+Epoch 11, global step 1426: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.008 >= min_delta = 0.0. New best score: 0.017
+Epoch 12, global step 1467: 'validation_loss_sg' was not in top 1
+Epoch 12, global step 1467: 'validation_f1score_sg' was not in top 1
+Epoch 12, global step 1506: 'validation_loss_sg' was not in top 1
+Epoch 12, global step 1506: 'validation_f1score_sg' was not in top 1
+Epoch 12, global step 1545: 'validation_loss_sg' was not in top 1
+Epoch 12, global step 1545: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.008 >= min_delta = 0.0. New best score: 0.009
+Epoch 13, global step 1586: 'validation_loss_sg' was not in top 1
+Epoch 13, global step 1586: 'validation_f1score_sg' was not in top 1
+Epoch 13, global step 1625: 'validation_loss_sg' was not in top 1
+Epoch 13, global step 1625: 'validation_f1score_sg' was not in top 1
+Epoch 13, global step 1664: 'validation_loss_sg' was not in top 1
+Epoch 13, global step 1664: 'validation_f1score_sg' was not in top 1
+Epoch 14, global step 1705: 'validation_loss_sg' was not in top 1
+Epoch 14, global step 1705: 'validation_f1score_sg' was not in top 1
+Epoch 14, global step 1744: 'validation_loss_sg' was not in top 1
+Epoch 14, global step 1744: 'validation_f1score_sg' was not in top 1
+Epoch 14, global step 1783: 'validation_loss_sg' was not in top 1
+Epoch 14, global step 1783: 'validation_f1score_sg' was not in top 1
+Epoch 15, global step 1824: 'validation_loss_sg' was not in top 1
+Epoch 15, global step 1824: 'validation_f1score_sg' was not in top 1
+Epoch 15, global step 1863: 'validation_loss_sg' was not in top 1
+Epoch 15, global step 1863: 'validation_f1score_sg' was not in top 1
+Epoch 15, global step 1902: 'validation_loss_sg' was not in top 1
+Epoch 15, global step 1902: 'validation_f1score_sg' was not in top 1
+Epoch 16, global step 1943: 'validation_loss_sg' was not in top 1
+Epoch 16, global step 1943: 'validation_f1score_sg' was not in top 1
+Epoch 16, global step 1982: 'validation_loss_sg' was not in top 1
+Epoch 16, global step 1982: 'validation_f1score_sg' was not in top 1
+Epoch 16, global step 2021: 'validation_loss_sg' was not in top 1
+Epoch 16, global step 2021: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.005 >= min_delta = 0.0. New best score: 0.004
+Epoch 17, global step 2062: 'validation_loss_sg' was not in top 1
+Epoch 17, global step 2062: 'validation_f1score_sg' was not in top 1
+Monitored metric validation_f1score_sg did not improve in the last 30 records. Best score: 0.656. Signaling Trainer to stop.
+Epoch 17, global step 2101: 'validation_loss_sg' was not in top 1
+Epoch 17, global step 2101: 'validation_f1score_sg' was not in top 1
+CRITICAL:root:layers frozen
+Training finished
+Retrieving best models checkpoints
+Copying best models checkpoints to final folder
+['unruffled_jones_0.8092322945594788.json', 'fervent_hugle_0.8009420037269592.json', 'upbeat_feistel_0.8071475625038147.json']
+/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/experiments/run_outputs/deepl_from_en_to_es_es_spc/validation_loss_sg
+['unruffled_jones_0.666889488697052.json', 'fervent_hugle_0.6569268107414246.json', 'upbeat_feistel_0.6444121599197388.json']
+/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/experiments/run_outputs/deepl_from_en_to_es_es_spc/validation_f1score_sg
+Computing test and validation sets metrics
+test
+sg
+###
+validation_loss_sg
+###
+{'tied': False}
+  0%|          | 0/3810 [00:00<?, ?it/s] 10%|█         | 395/3810 [00:00<00:00, 3945.70it/s] 22%|██▏       | 828/3810 [00:00<00:00, 4170.84it/s] 33%|███▎      | 1276/3810 [00:00<00:00, 4308.97it/s] 45%|████▌     | 1733/3810 [00:00<00:00, 4408.32it/s] 57%|█████▋    | 2186/3810 [00:00<00:00, 4449.65it/s] 69%|██████▉   | 2645/3810 [00:00<00:00, 4496.04it/s] 82%|████████▏ | 3108/3810 [00:00<00:00, 4537.94it/s] 93%|█████████▎| 3562/3810 [00:00<00:00, 4516.00it/s]100%|██████████| 3810/3810 [00:00<00:00, 4451.09it/s]
+  0%|          | 0/1000 [00:00<?, ?it/s] 44%|████▍     | 445/1000 [00:00<00:00, 4444.35it/s] 89%|████████▉ | 890/1000 [00:00<00:00, 4391.98it/s]100%|██████████| 1000/1000 [00:00<00:00, 4403.88it/s]
+  0%|          | 0/300 [00:00<?, ?it/s]100%|██████████| 300/300 [00:00<00:00, 4427.73it/s]
+WARNING:root:0 over 5110 entries were filtered
+dataset sg train has 3810 examples
+dataset sg validation has 1000 examples
+dataset sg test has 300 examples
+loading test dataloader
+start predictions for test
+  0%|          | 0/10 [00:00<?, ?it/s] 10%|█         | 1/10 [00:00<00:02,  4.03it/s] 20%|██        | 2/10 [00:00<00:01,  4.74it/s] 30%|███       | 3/10 [00:00<00:01,  5.02it/s] 40%|████      | 4/10 [00:00<00:01,  5.16it/s] 50%|█████     | 5/10 [00:00<00:00,  5.25it/s] 60%|██████    | 6/10 [00:01<00:00,  5.30it/s] 70%|███████   | 7/10 [00:01<00:00,  5.34it/s] 80%|████████  | 8/10 [00:01<00:00,  5.35it/s] 90%|█████████ | 9/10 [00:01<00:00,  5.36it/s]100%|██████████| 10/10 [00:01<00:00,  5.54it/s]
+CRITICAL:root:layers frozen
+predictions done
+300
+computing metrics predictions...
+CrossEntropyLoss()
+True
+['T_destination', '__annotations__', '__call__', '__class__', '__constants__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattr__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__setstate__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', '_apply', '_backward_hooks', '_backward_pre_hooks', '_buffers', '_call_impl', '_compiled_call_impl', '_forward_hooks', '_forward_hooks_always_called', '_forward_hooks_with_kwargs', '_forward_pre_hooks', '_forward_pre_hooks_with_kwargs', '_get_backward_hooks', '_get_backward_pre_hooks', '_get_name', '_is_full_backward_hook', '_load_from_state_dict', '_load_state_dict_post_hooks', '_load_state_dict_pre_hooks', '_maybe_warn_non_full_backward_hook', '_modules', '_named_members', '_non_persistent_buffers_set', '_parameters', '_register_load_state_dict_pre_hook', '_register_state_dict_hook', '_replicate_for_data_parallel', '_save_to_state_dict', '_slow_forward', '_state_dict_hooks', '_state_dict_pre_hooks', '_version', '_wrapped_call_impl', 'add_module', 'apply', 'bfloat16', 'buffers', 'call_super_init', 'children', 'compile', 'cpu', 'cuda', 'double', 'dump_patches', 'eval', 'extra_repr', 'float', 'forward', 'get_buffer', 'get_extra_state', 'get_parameter', 'get_submodule', 'half', 'ignore_index', 'ipu', 'label_smoothing', 'load_state_dict', 'modules', 'mtia', 'named_buffers', 'named_children', 'named_modules', 'named_parameters', 'parameters', 'reduction', 'register_backward_hook', 'register_buffer', 'register_forward_hook', 'register_forward_pre_hook', 'register_full_backward_hook', 'register_full_backward_pre_hook', 'register_load_state_dict_post_hook', 'register_load_state_dict_pre_hook', 'register_module', 'register_parameter', 'register_state_dict_post_hook', 'register_state_dict_pre_hook', 'requires_grad_', 'set_extra_state', 'set_submodule', 'share_memory', 'state_dict', 'to', 'to_empty', 'train', 'training', 'type', 'weight', 'xpu', 'zero_grad']
+computing metrics predictions done
+###
+validation_f1score_sg
+###
+{'tied': False}
+  0%|          | 0/3810 [00:00<?, ?it/s] 10%|█         | 397/3810 [00:00<00:00, 3963.65it/s] 22%|██▏       | 830/3810 [00:00<00:00, 4174.91it/s] 33%|███▎      | 1271/3810 [00:00<00:00, 4281.22it/s] 45%|████▌     | 1716/3810 [00:00<00:00, 4344.29it/s] 56%|█████▋    | 2151/3810 [00:00<00:00, 4318.77it/s] 68%|██████▊   | 2597/3810 [00:00<00:00, 4365.37it/s] 80%|████████  | 3049/3810 [00:00<00:00, 4413.03it/s] 92%|█████████▏| 3491/3810 [00:00<00:00, 4415.06it/s]100%|██████████| 3810/3810 [00:00<00:00, 4360.28it/s]
+  0%|          | 0/1000 [00:00<?, ?it/s] 43%|████▎     | 434/1000 [00:00<00:00, 4331.67it/s] 87%|████████▋ | 868/1000 [00:00<00:00, 4291.83it/s]100%|██████████| 1000/1000 [00:00<00:00, 4304.01it/s]
+  0%|          | 0/300 [00:00<?, ?it/s] 98%|█████████▊| 294/300 [00:00<00:00, 625.36it/s]100%|██████████| 300/300 [00:00<00:00, 631.73it/s]
+WARNING:root:0 over 5110 entries were filtered
+dataset sg train has 3810 examples
+dataset sg validation has 1000 examples
+dataset sg test has 300 examples
+loading test dataloader
+start predictions for test
+  0%|          | 0/10 [00:00<?, ?it/s] 10%|█         | 1/10 [00:00<00:02,  3.52it/s] 20%|██        | 2/10 [00:00<00:01,  4.43it/s] 30%|███       | 3/10 [00:00<00:01,  4.83it/s] 40%|████      | 4/10 [00:00<00:01,  5.05it/s] 50%|█████     | 5/10 [00:01<00:00,  5.18it/s] 60%|██████    | 6/10 [00:01<00:00,  5.26it/s] 70%|███████   | 7/10 [00:01<00:00,  5.31it/s] 80%|████████  | 8/10 [00:01<00:00,  5.34it/s] 90%|█████████ | 9/10 [00:01<00:00,  5.36it/s]100%|██████████| 10/10 [00:01<00:00,  5.45it/s]
+CRITICAL:root:layers frozen
+predictions done
+300
+computing metrics predictions...
+CrossEntropyLoss()
+True
+['T_destination', '__annotations__', '__call__', '__class__', '__constants__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattr__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__setstate__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', '_apply', '_backward_hooks', '_backward_pre_hooks', '_buffers', '_call_impl', '_compiled_call_impl', '_forward_hooks', '_forward_hooks_always_called', '_forward_hooks_with_kwargs', '_forward_pre_hooks', '_forward_pre_hooks_with_kwargs', '_get_backward_hooks', '_get_backward_pre_hooks', '_get_name', '_is_full_backward_hook', '_load_from_state_dict', '_load_state_dict_post_hooks', '_load_state_dict_pre_hooks', '_maybe_warn_non_full_backward_hook', '_modules', '_named_members', '_non_persistent_buffers_set', '_parameters', '_register_load_state_dict_pre_hook', '_register_state_dict_hook', '_replicate_for_data_parallel', '_save_to_state_dict', '_slow_forward', '_state_dict_hooks', '_state_dict_pre_hooks', '_version', '_wrapped_call_impl', 'add_module', 'apply', 'bfloat16', 'buffers', 'call_super_init', 'children', 'compile', 'cpu', 'cuda', 'double', 'dump_patches', 'eval', 'extra_repr', 'float', 'forward', 'get_buffer', 'get_extra_state', 'get_parameter', 'get_submodule', 'half', 'ignore_index', 'ipu', 'label_smoothing', 'load_state_dict', 'modules', 'mtia', 'named_buffers', 'named_children', 'named_modules', 'named_parameters', 'parameters', 'reduction', 'register_backward_hook', 'register_buffer', 'register_forward_hook', 'register_forward_pre_hook', 'register_full_backward_hook', 'register_full_backward_pre_hook', 'register_load_state_dict_post_hook', 'register_load_state_dict_pre_hook', 'register_module', 'register_parameter', 'register_state_dict_post_hook', 'register_state_dict_pre_hook', 'requires_grad_', 'set_extra_state', 'set_submodule', 'share_memory', 'state_dict', 'to', 'to_empty', 'train', 'training', 'type', 'weight', 'xpu', 'zero_grad']
+computing metrics predictions done
+validation
+sg
+###
+validation_loss_sg
+###
+{'tied': False}
+  0%|          | 0/3810 [00:00<?, ?it/s] 10%|▉         | 376/3810 [00:00<00:00, 3757.54it/s] 21%|██        | 790/3810 [00:00<00:00, 3978.12it/s] 32%|███▏      | 1219/3810 [00:00<00:00, 4119.60it/s] 44%|████▎     | 1659/3810 [00:00<00:00, 4230.11it/s] 55%|█████▍    | 2084/3810 [00:00<00:00, 4234.23it/s] 66%|██████▌   | 2519/3810 [00:00<00:00, 4272.06it/s] 78%|███████▊  | 2960/3810 [00:00<00:00, 4315.35it/s] 89%|████████▉ | 3392/3810 [00:00<00:00, 4303.47it/s]100%|██████████| 3810/3810 [00:00<00:00, 4244.78it/s]
+  0%|          | 0/1000 [00:00<?, ?it/s] 42%|████▏     | 420/1000 [00:00<00:00, 4192.69it/s] 84%|████████▍ | 840/1000 [00:00<00:00, 4174.28it/s]100%|██████████| 1000/1000 [00:00<00:00, 4191.25it/s]
+  0%|          | 0/300 [00:00<?, ?it/s]100%|██████████| 300/300 [00:00<00:00, 4186.93it/s]
+WARNING:root:0 over 5110 entries were filtered
+dataset sg train has 3810 examples
+dataset sg validation has 1000 examples
+dataset sg test has 300 examples
+loading val dataloader
+start predictions for validation
+  0%|          | 0/32 [00:00<?, ?it/s]  3%|▎         | 1/32 [00:00<00:09,  3.42it/s]  6%|▋         | 2/32 [00:00<00:06,  4.37it/s]  9%|▉         | 3/32 [00:00<00:06,  4.80it/s] 12%|█▎        | 4/32 [00:00<00:05,  5.03it/s] 16%|█▌        | 5/32 [00:01<00:05,  5.16it/s] 19%|█▉        | 6/32 [00:01<00:04,  5.25it/s] 22%|██▏       | 7/32 [00:01<00:04,  5.30it/s] 25%|██▌       | 8/32 [00:01<00:04,  5.34it/s] 28%|██▊       | 9/32 [00:01<00:04,  5.37it/s] 31%|███▏      | 10/32 [00:01<00:04,  5.38it/s] 34%|███▍      | 11/32 [00:02<00:03,  5.39it/s] 38%|███▊      | 12/32 [00:02<00:03,  5.39it/s] 41%|████      | 13/32 [00:02<00:03,  5.40it/s] 44%|████▍     | 14/32 [00:02<00:03,  5.40it/s] 47%|████▋     | 15/32 [00:02<00:03,  5.41it/s] 50%|█████     | 16/32 [00:03<00:02,  5.41it/s] 53%|█████▎    | 17/32 [00:03<00:02,  5.41it/s] 56%|█████▋    | 18/32 [00:03<00:02,  5.41it/s] 59%|█████▉    | 19/32 [00:03<00:02,  5.41it/s] 62%|██████▎   | 20/32 [00:03<00:02,  5.41it/s] 66%|██████▌   | 21/32 [00:03<00:02,  5.42it/s] 69%|██████▉   | 22/32 [00:04<00:01,  5.42it/s] 72%|███████▏  | 23/32 [00:04<00:01,  5.42it/s] 75%|███████▌  | 24/32 [00:04<00:01,  5.42it/s] 78%|███████▊  | 25/32 [00:04<00:01,  5.41it/s] 81%|████████▏ | 26/32 [00:04<00:01,  5.41it/s] 84%|████████▍ | 27/32 [00:05<00:00,  5.41it/s] 88%|████████▊ | 28/32 [00:05<00:00,  5.41it/s] 91%|█████████ | 29/32 [00:05<00:00,  5.41it/s] 94%|█████████▍| 30/32 [00:05<00:00,  5.42it/s] 97%|█████████▋| 31/32 [00:05<00:00,  5.42it/s]100%|██████████| 32/32 [00:05<00:00,  5.44it/s]
+CRITICAL:root:layers frozen
+predictions done
+1000
+computing metrics predictions...
+CrossEntropyLoss()
+True
+['T_destination', '__annotations__', '__call__', '__class__', '__constants__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattr__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__setstate__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', '_apply', '_backward_hooks', '_backward_pre_hooks', '_buffers', '_call_impl', '_compiled_call_impl', '_forward_hooks', '_forward_hooks_always_called', '_forward_hooks_with_kwargs', '_forward_pre_hooks', '_forward_pre_hooks_with_kwargs', '_get_backward_hooks', '_get_backward_pre_hooks', '_get_name', '_is_full_backward_hook', '_load_from_state_dict', '_load_state_dict_post_hooks', '_load_state_dict_pre_hooks', '_maybe_warn_non_full_backward_hook', '_modules', '_named_members', '_non_persistent_buffers_set', '_parameters', '_register_load_state_dict_pre_hook', '_register_state_dict_hook', '_replicate_for_data_parallel', '_save_to_state_dict', '_slow_forward', '_state_dict_hooks', '_state_dict_pre_hooks', '_version', '_wrapped_call_impl', 'add_module', 'apply', 'bfloat16', 'buffers', 'call_super_init', 'children', 'compile', 'cpu', 'cuda', 'double', 'dump_patches', 'eval', 'extra_repr', 'float', 'forward', 'get_buffer', 'get_extra_state', 'get_parameter', 'get_submodule', 'half', 'ignore_index', 'ipu', 'label_smoothing', 'load_state_dict', 'modules', 'mtia', 'named_buffers', 'named_children', 'named_modules', 'named_parameters', 'parameters', 'reduction', 'register_backward_hook', 'register_buffer', 'register_forward_hook', 'register_forward_pre_hook', 'register_full_backward_hook', 'register_full_backward_pre_hook', 'register_load_state_dict_post_hook', 'register_load_state_dict_pre_hook', 'register_module', 'register_parameter', 'register_state_dict_post_hook', 'register_state_dict_pre_hook', 'requires_grad_', 'set_extra_state', 'set_submodule', 'share_memory', 'state_dict', 'to', 'to_empty', 'train', 'training', 'type', 'weight', 'xpu', 'zero_grad']
+computing metrics predictions done
+###
+validation_f1score_sg
+###
+{'tied': False}
+  0%|          | 0/3810 [00:00<?, ?it/s] 10%|▉         | 374/3810 [00:00<00:00, 3730.66it/s] 21%|██        | 788/3810 [00:00<00:00, 3967.93it/s] 32%|███▏      | 1219/3810 [00:00<00:00, 4120.20it/s] 44%|████▎     | 1658/3810 [00:00<00:00, 4223.30it/s] 55%|█████▍    | 2081/3810 [00:00<00:00, 4224.90it/s] 66%|██████▌   | 2508/3810 [00:00<00:00, 4238.51it/s] 77%|███████▋  | 2946/3810 [00:00<00:00, 4284.44it/s] 89%|████████▊ | 3375/3810 [00:00<00:00, 4265.14it/s]100%|█████████▉| 3804/3810 [00:00<00:00, 4271.39it/s]100%|██████████| 3810/3810 [00:00<00:00, 4213.58it/s]
+  0%|          | 0/1000 [00:00<?, ?it/s] 41%|████      | 408/1000 [00:00<00:00, 4079.78it/s] 82%|████████▏ | 816/1000 [00:00<00:00, 4073.30it/s]100%|██████████| 1000/1000 [00:00<00:00, 4089.51it/s]
+  0%|          | 0/300 [00:00<?, ?it/s]100%|██████████| 300/300 [00:00<00:00, 4159.71it/s]
+WARNING:root:0 over 5110 entries were filtered
+dataset sg train has 3810 examples
+dataset sg validation has 1000 examples
+dataset sg test has 300 examples
+loading val dataloader
+start predictions for validation
+  0%|          | 0/32 [00:00<?, ?it/s]  3%|▎         | 1/32 [00:00<00:07,  3.98it/s]  6%|▋         | 2/32 [00:00<00:06,  4.64it/s]  9%|▉         | 3/32 [00:00<00:05,  4.98it/s] 12%|█▎        | 4/32 [00:00<00:05,  5.14it/s] 16%|█▌        | 5/32 [00:00<00:05,  5.24it/s] 19%|█▉        | 6/32 [00:01<00:04,  5.30it/s] 22%|██▏       | 7/32 [00:01<00:04,  5.34it/s] 25%|██▌       | 8/32 [00:01<00:04,  5.37it/s] 28%|██▊       | 9/32 [00:01<00:04,  5.39it/s] 31%|███▏      | 10/32 [00:01<00:04,  5.39it/s] 34%|███▍      | 11/32 [00:02<00:03,  5.40it/s] 38%|███▊      | 12/32 [00:02<00:03,  5.40it/s] 41%|████      | 13/32 [00:02<00:03,  5.41it/s] 44%|████▍     | 14/32 [00:02<00:03,  5.41it/s] 47%|████▋     | 15/32 [00:02<00:03,  5.42it/s] 50%|█████     | 16/32 [00:03<00:02,  5.41it/s] 53%|█████▎    | 17/32 [00:03<00:02,  5.41it/s] 56%|█████▋    | 18/32 [00:03<00:02,  5.41it/s] 59%|█████▉    | 19/32 [00:03<00:02,  5.41it/s] 62%|██████▎   | 20/32 [00:03<00:02,  5.41it/s] 66%|██████▌   | 21/32 [00:03<00:02,  5.42it/s] 69%|██████▉   | 22/32 [00:04<00:01,  5.42it/s] 72%|███████▏  | 23/32 [00:04<00:01,  5.41it/s] 75%|███████▌  | 24/32 [00:04<00:01,  5.41it/s] 78%|███████▊  | 25/32 [00:04<00:01,  5.41it/s] 81%|████████▏ | 26/32 [00:04<00:01,  5.41it/s] 84%|████████▍ | 27/32 [00:05<00:00,  5.41it/s] 88%|████████▊ | 28/32 [00:05<00:00,  5.41it/s] 91%|█████████ | 29/32 [00:05<00:00,  5.41it/s] 94%|█████████▍| 30/32 [00:05<00:00,  5.41it/s] 97%|█████████▋| 31/32 [00:05<00:00,  5.41it/s]100%|██████████| 32/32 [00:05<00:00,  5.47it/s]
+CRITICAL:root:rsync -avh --progress /scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch/ /scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/experiments/run_outputs/deepl_from_en_to_es_es_spc/
+sending incremental file list
+./
+spc_deepl_from_en_to_es_es_exp/
+spc_deepl_from_en_to_es_es_exp/logs/
+spc_deepl_from_en_to_es_es_exp/logs/nervous_grothendieck_trial_5/
+spc_deepl_from_en_to_es_es_exp/logs/nervous_grothendieck_trial_5/version_0/
+spc_deepl_from_en_to_es_es_exp/logs/nervous_grothendieck_trial_5/version_0/events.out.tfevents.1745771835.g015.3435352.3
+         32.77K  85%    0.00kB/s    0:00:00           38.52K 100%    5.49MB/s    0:00:00 (xfr#1, to-chk=7/19)
+spc_deepl_from_en_to_es_es_exp/logs/nervous_grothendieck_trial_5/version_0/hparams.yaml
+          1.99K 100%   84.66kB/s    0:00:00            1.99K 100%   84.66kB/s    0:00:00 (xfr#2, to-chk=6/19)
+
+sent 41.43K bytes  received 83 bytes  83.03K bytes/sec
+total size is 148.61K  speedup is 3.58
+[I 2025-04-27 12:05:54,051] Trial 5 finished with values: [0.0, 0.0] and parameters: {'batch_size': 32, 'lr': 2e-05, 'epochs': 40, 'seeds': 668}.
+[rank: 0] Seed set to 302
+CRITICAL:root:['fervent_hugle_trial_3', 'unruffled_jones_trial_4', 'upbeat_feistel_trial_2', 'nervous_grothendieck_trial_5', 'determined_carver_trial_6']
+CRITICAL:root:True
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+/scratch/user/ps41/ws/nlp/nlpvenv/lib/python3.10/site-packages/pytorch_lightning/callbacks/model_checkpoint.py:654: Checkpoint directory /scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_loss_sg exists and is not empty.
+/scratch/user/ps41/ws/nlp/nlpvenv/lib/python3.10/site-packages/pytorch_lightning/callbacks/model_checkpoint.py:654: Checkpoint directory /scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg exists and is not empty.
+CRITICAL:root:layers frozen
+predictions done
+1000
+computing metrics predictions...
+CrossEntropyLoss()
+True
+['T_destination', '__annotations__', '__call__', '__class__', '__constants__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattr__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__setstate__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', '_apply', '_backward_hooks', '_backward_pre_hooks', '_buffers', '_call_impl', '_compiled_call_impl', '_forward_hooks', '_forward_hooks_always_called', '_forward_hooks_with_kwargs', '_forward_pre_hooks', '_forward_pre_hooks_with_kwargs', '_get_backward_hooks', '_get_backward_pre_hooks', '_get_name', '_is_full_backward_hook', '_load_from_state_dict', '_load_state_dict_post_hooks', '_load_state_dict_pre_hooks', '_maybe_warn_non_full_backward_hook', '_modules', '_named_members', '_non_persistent_buffers_set', '_parameters', '_register_load_state_dict_pre_hook', '_register_state_dict_hook', '_replicate_for_data_parallel', '_save_to_state_dict', '_slow_forward', '_state_dict_hooks', '_state_dict_pre_hooks', '_version', '_wrapped_call_impl', 'add_module', 'apply', 'bfloat16', 'buffers', 'call_super_init', 'children', 'compile', 'cpu', 'cuda', 'double', 'dump_patches', 'eval', 'extra_repr', 'float', 'forward', 'get_buffer', 'get_extra_state', 'get_parameter', 'get_submodule', 'half', 'ignore_index', 'ipu', 'label_smoothing', 'load_state_dict', 'modules', 'mtia', 'named_buffers', 'named_children', 'named_modules', 'named_parameters', 'parameters', 'reduction', 'register_backward_hook', 'register_buffer', 'register_forward_hook', 'register_forward_pre_hook', 'register_full_backward_hook', 'register_full_backward_pre_hook', 'register_load_state_dict_post_hook', 'register_load_state_dict_pre_hook', 'register_module', 'register_parameter', 'register_state_dict_post_hook', 'register_state_dict_pre_hook', 'requires_grad_', 'set_extra_state', 'set_submodule', 'share_memory', 'state_dict', 'to', 'to_empty', 'train', 'training', 'type', 'weight', 'xpu', 'zero_grad']
+computing metrics predictions done
+Registering configuration in results json
+Save json
+dict_keys(['validation_loss_sg_epoch', 'validation_loss_sg_global_step', 'sg_validation_loss_sg_test_predictions', 'sg_validation_loss_sg_test_true_labels', 'sg_validation_loss_sg_test_loss', 'sg_validation_loss_sg_test_f1score', 'sg_validation_loss_sg_test_acc', 'sg_validation_loss_sg_test_all_f1score', 'sg_validation_loss_sg_test_pn_acc', 'validation_f1score_sg_epoch', 'validation_f1score_sg_global_step', 'sg_validation_f1score_sg_test_predictions', 'sg_validation_f1score_sg_test_true_labels', 'sg_validation_f1score_sg_test_loss', 'sg_validation_f1score_sg_test_f1score', 'sg_validation_f1score_sg_test_acc', 'sg_validation_f1score_sg_test_all_f1score', 'sg_validation_f1score_sg_test_pn_acc', 'sg_validation_loss_sg_validation_predictions', 'sg_validation_loss_sg_validation_true_labels', 'sg_validation_loss_sg_validation_loss', 'sg_validation_loss_sg_validation_f1score', 'sg_validation_loss_sg_validation_acc', 'sg_validation_loss_sg_validation_all_f1score', 'sg_validation_loss_sg_validation_pn_acc', 'sg_validation_f1score_sg_validation_predictions', 'sg_validation_f1score_sg_validation_true_labels', 'sg_validation_f1score_sg_validation_loss', 'sg_validation_f1score_sg_validation_f1score', 'sg_validation_f1score_sg_validation_acc', 'sg_validation_f1score_sg_validation_all_f1score', 'sg_validation_f1score_sg_validation_pn_acc', 'seed', 'sample_config', 'optimizer_config', 'model_config', 'gpu_pl_config', 'node', 'job_id', 'model_identification', 'model_hyper_identifier'])
+Transfer data to final folder
+Gather metrics to return to optuna
+End of trial
+Check type of computing device
+Found g015 as computing device
+job id is 13461055
+Sampled config: {'batch_size': 32, 'lr': 2e-05, 'epochs': 40, 'seeds': 302}
+Setting seed to 302
+{'optimizer': {'scheduler': 'warmup_linear', 'hyperparameters': {'batch_size': [32], 'lr': [2e-05], 'epochs': [40], 'seeds': [42, 302, 668, 745, 343]}, 'checkpoint_metrics': {'validation_loss': 'min', 'validation_f1score': 'max'}, 'optuna_metrics': {'test_loss': 'min', 'test_f1score': 'max'}, 'adam_epsilon': 1e-06, 'weight_decay': 0.01, 'proportion_warmup': 0.06, 'precision': 16, 'max_batch_size_per_gpu': 16, 'num_workers': 2, 'direction': 'min', 'batch_size_dataloader': 16}, 'freeze_layers': [], 'freeze_representation_layer': False, 'partial_gradient_wordsembeddings': False}
+Max batch size per gpu is 16
+Effective batch size is 32, batch size per gpu is 16
+Effective batch size: 32
+Dataloader batch size: 16
+{'tied': False}
+Custom name: determined_carver
+Absa model is spc
+Starting training
+Creating checkpoint callback
+Creating checkpoint callback for metric  validation_loss_sg min
+Creating checkpoint callback for metric  validation_f1score_sg max
+Creating early stopping callback
+Loading pl configuration flags
+Max epochs  40
+Starting training
+  0%|          | 0/3810 [00:00<?, ?it/s] 10%|▉         | 378/3810 [00:00<00:00, 3777.40it/s] 21%|██        | 788/3810 [00:00<00:00, 3963.31it/s] 32%|███▏      | 1216/3810 [00:00<00:00, 4102.95it/s] 43%|████▎     | 1649/3810 [00:00<00:00, 4189.68it/s] 55%|█████▍    | 2084/3810 [00:00<00:00, 4244.50it/s] 66%|██████▋   | 2531/3810 [00:00<00:00, 4319.50it/s] 78%|███████▊  | 2974/3810 [00:00<00:00, 4352.92it/s] 90%|████████▉ | 3410/3810 [00:00<00:00, 4340.54it/s]100%|██████████| 3810/3810 [00:00<00:00, 4260.25it/s]
+  0%|          | 0/1000 [00:00<?, ?it/s] 42%|████▏     | 415/1000 [00:00<00:00, 4141.45it/s] 84%|████████▎ | 836/1000 [00:00<00:00, 4174.68it/s]100%|██████████| 1000/1000 [00:00<00:00, 4187.62it/s]
+  0%|          | 0/300 [00:00<?, ?it/s]100%|██████████| 300/300 [00:00<00:00, 4202.34it/s]
+WARNING:root:0 over 5110 entries were filtered
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+
+  | Name                        | Type               | Params | Mode 
+---------------------------------------------------------------------------
+0 | model_mlm                   | RobertaForMaskedLM | 124 M  | eval 
+1 | model                       | SpcModel           | 124 M  | train
+2 | validation_tracking_metrics | ModuleDict         | 0      | train
+---------------------------------------------------------------------------
+125 M     Trainable params
+0         Non-trainable params
+125 M     Total params
+501.152   Total estimated model params size (MB)
+14        Modules in train mode
+230       Modules in eval mode
+/scratch/user/ps41/ws/nlp/nlpvenv/lib/python3.10/site-packages/torch/utils/data/dataloader.py:624: UserWarning: This DataLoader will create 2 worker processes in total. Our suggested max number of worker in current system is 1, which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  warnings.warn(
+dataset sg train has 3810 examples
+dataset sg validation has 1000 examples
+dataset sg test has 300 examples
+/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/src/tscbench/finetuning/plightning/plfinetuneabsa.py:555: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/src/tscbench/finetuning/plightning/plfinetuneabsa.py:535: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+Metric validation_f1score_sg improved. New best score: 0.190
+Epoch 0, global step 39: 'validation_loss_sg' reached 1.08628 (best 1.08628), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_loss_sg/determined_carver#validation_loss_sg=1.0863.ckpt' as top 1
+Epoch 0, global step 39: 'validation_f1score_sg' reached 0.19027 (best 0.19027), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/determined_carver#validation_f1score_sg=0.1903.ckpt' as top 1
+Metric validation_f1score_sg improved by 0.063 >= min_delta = 0.0. New best score: 0.253
+Epoch 0, global step 78: 'validation_loss_sg' reached 1.07360 (best 1.07360), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_loss_sg/determined_carver#validation_loss_sg=1.0736.ckpt' as top 1
+Epoch 0, global step 78: 'validation_f1score_sg' reached 0.25334 (best 0.25334), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/determined_carver#validation_f1score_sg=0.2533.ckpt' as top 1
+Metric validation_f1score_sg improved by 0.117 >= min_delta = 0.0. New best score: 0.371
+Epoch 0, global step 117: 'validation_loss_sg' was not in top 1
+Epoch 0, global step 117: 'validation_f1score_sg' reached 0.37081 (best 0.37081), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/determined_carver#validation_f1score_sg=0.3708.ckpt' as top 1
+Metric train_loss improved. New best score: 1.085
+Metric validation_f1score_sg improved by 0.027 >= min_delta = 0.0. New best score: 0.398
+Epoch 1, global step 158: 'validation_loss_sg' reached 0.99203 (best 0.99203), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_loss_sg/determined_carver#validation_loss_sg=0.9920.ckpt' as top 1
+Epoch 1, global step 158: 'validation_f1score_sg' reached 0.39780 (best 0.39780), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/determined_carver#validation_f1score_sg=0.3978.ckpt' as top 1
+Metric validation_f1score_sg improved by 0.121 >= min_delta = 0.0. New best score: 0.519
+Epoch 1, global step 197: 'validation_loss_sg' reached 0.92582 (best 0.92582), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_loss_sg/determined_carver#validation_loss_sg=0.9258.ckpt' as top 1
+Epoch 1, global step 197: 'validation_f1score_sg' reached 0.51863 (best 0.51863), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/determined_carver#validation_f1score_sg=0.5186.ckpt' as top 1
+Epoch 1, global step 236: 'validation_loss_sg' reached 0.83644 (best 0.83644), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_loss_sg/determined_carver#validation_loss_sg=0.8364.ckpt' as top 1
+Epoch 1, global step 236: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.093 >= min_delta = 0.0. New best score: 0.992
+Metric validation_f1score_sg improved by 0.129 >= min_delta = 0.0. New best score: 0.648
+Epoch 2, global step 277: 'validation_loss_sg' reached 0.79005 (best 0.79005), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_loss_sg/determined_carver#validation_loss_sg=0.7900.ckpt' as top 1
+Epoch 2, global step 277: 'validation_f1score_sg' reached 0.64798 (best 0.64798), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/determined_carver#validation_f1score_sg=0.6480.ckpt' as top 1
+Epoch 2, global step 316: 'validation_loss_sg' was not in top 1
+Epoch 2, global step 316: 'validation_f1score_sg' was not in top 1
+Metric validation_f1score_sg improved by 0.024 >= min_delta = 0.0. New best score: 0.672
+Epoch 2, global step 355: 'validation_loss_sg' reached 0.73733 (best 0.73733), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_loss_sg/determined_carver#validation_loss_sg=0.7373.ckpt' as top 1
+Epoch 2, global step 355: 'validation_f1score_sg' reached 0.67208 (best 0.67208), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/determined_carver#validation_f1score_sg=0.6721.ckpt' as top 1
+Metric train_loss improved by 0.233 >= min_delta = 0.0. New best score: 0.760
+Epoch 3, global step 396: 'validation_loss_sg' was not in top 1
+Epoch 3, global step 396: 'validation_f1score_sg' was not in top 1
+Epoch 3, global step 435: 'validation_loss_sg' was not in top 1
+Epoch 3, global step 435: 'validation_f1score_sg' was not in top 1
+Epoch 3, global step 474: 'validation_loss_sg' was not in top 1
+Epoch 3, global step 474: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.332 >= min_delta = 0.0. New best score: 0.427
+Epoch 4, global step 515: 'validation_loss_sg' was not in top 1
+Epoch 4, global step 515: 'validation_f1score_sg' was not in top 1
+Epoch 4, global step 554: 'validation_loss_sg' was not in top 1
+Epoch 4, global step 554: 'validation_f1score_sg' was not in top 1
+Epoch 4, global step 593: 'validation_loss_sg' was not in top 1
+Epoch 4, global step 593: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.262 >= min_delta = 0.0. New best score: 0.165
+Metric validation_f1score_sg improved by 0.018 >= min_delta = 0.0. New best score: 0.690
+Epoch 5, global step 634: 'validation_loss_sg' was not in top 1
+Epoch 5, global step 634: 'validation_f1score_sg' reached 0.68984 (best 0.68984), saving model to '/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch_temp/checkpoints/validation_f1score_sg/determined_carver#validation_f1score_sg=0.6898.ckpt' as top 1
+Epoch 5, global step 673: 'validation_loss_sg' was not in top 1
+Epoch 5, global step 673: 'validation_f1score_sg' was not in top 1
+Epoch 5, global step 712: 'validation_loss_sg' was not in top 1
+Epoch 5, global step 712: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.072 >= min_delta = 0.0. New best score: 0.093
+Epoch 6, global step 753: 'validation_loss_sg' was not in top 1
+Epoch 6, global step 753: 'validation_f1score_sg' was not in top 1
+Epoch 6, global step 792: 'validation_loss_sg' was not in top 1
+Epoch 6, global step 792: 'validation_f1score_sg' was not in top 1
+Epoch 6, global step 831: 'validation_loss_sg' was not in top 1
+Epoch 6, global step 831: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.044 >= min_delta = 0.0. New best score: 0.049
+Epoch 7, global step 872: 'validation_loss_sg' was not in top 1
+Epoch 7, global step 872: 'validation_f1score_sg' was not in top 1
+Epoch 7, global step 911: 'validation_loss_sg' was not in top 1
+Epoch 7, global step 911: 'validation_f1score_sg' was not in top 1
+Epoch 7, global step 950: 'validation_loss_sg' was not in top 1
+Epoch 7, global step 950: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.003 >= min_delta = 0.0. New best score: 0.047
+Epoch 8, global step 991: 'validation_loss_sg' was not in top 1
+Epoch 8, global step 991: 'validation_f1score_sg' was not in top 1
+Epoch 8, global step 1030: 'validation_loss_sg' was not in top 1
+Epoch 8, global step 1030: 'validation_f1score_sg' was not in top 1
+Epoch 8, global step 1069: 'validation_loss_sg' was not in top 1
+Epoch 8, global step 1069: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.026 >= min_delta = 0.0. New best score: 0.021
+Epoch 9, global step 1110: 'validation_loss_sg' was not in top 1
+Epoch 9, global step 1110: 'validation_f1score_sg' was not in top 1
+Epoch 9, global step 1149: 'validation_loss_sg' was not in top 1
+Epoch 9, global step 1149: 'validation_f1score_sg' was not in top 1
+Epoch 9, global step 1188: 'validation_loss_sg' was not in top 1
+Epoch 9, global step 1188: 'validation_f1score_sg' was not in top 1
+Epoch 10, global step 1229: 'validation_loss_sg' was not in top 1
+Epoch 10, global step 1229: 'validation_f1score_sg' was not in top 1
+Epoch 10, global step 1268: 'validation_loss_sg' was not in top 1
+Epoch 10, global step 1268: 'validation_f1score_sg' was not in top 1
+Epoch 10, global step 1307: 'validation_loss_sg' was not in top 1
+Epoch 10, global step 1307: 'validation_f1score_sg' was not in top 1
+Epoch 11, global step 1348: 'validation_loss_sg' was not in top 1
+Epoch 11, global step 1348: 'validation_f1score_sg' was not in top 1
+Epoch 11, global step 1387: 'validation_loss_sg' was not in top 1
+Epoch 11, global step 1387: 'validation_f1score_sg' was not in top 1
+Epoch 11, global step 1426: 'validation_loss_sg' was not in top 1
+Epoch 11, global step 1426: 'validation_f1score_sg' was not in top 1
+Epoch 12, global step 1467: 'validation_loss_sg' was not in top 1
+Epoch 12, global step 1467: 'validation_f1score_sg' was not in top 1
+Epoch 12, global step 1506: 'validation_loss_sg' was not in top 1
+Epoch 12, global step 1506: 'validation_f1score_sg' was not in top 1
+Epoch 12, global step 1545: 'validation_loss_sg' was not in top 1
+Epoch 12, global step 1545: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.010 >= min_delta = 0.0. New best score: 0.011
+Epoch 13, global step 1586: 'validation_loss_sg' was not in top 1
+Epoch 13, global step 1586: 'validation_f1score_sg' was not in top 1
+Epoch 13, global step 1625: 'validation_loss_sg' was not in top 1
+Epoch 13, global step 1625: 'validation_f1score_sg' was not in top 1
+Epoch 13, global step 1664: 'validation_loss_sg' was not in top 1
+Epoch 13, global step 1664: 'validation_f1score_sg' was not in top 1
+Epoch 14, global step 1705: 'validation_loss_sg' was not in top 1
+Epoch 14, global step 1705: 'validation_f1score_sg' was not in top 1
+Epoch 14, global step 1744: 'validation_loss_sg' was not in top 1
+Epoch 14, global step 1744: 'validation_f1score_sg' was not in top 1
+Epoch 14, global step 1783: 'validation_loss_sg' was not in top 1
+Epoch 14, global step 1783: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.006 >= min_delta = 0.0. New best score: 0.006
+Monitored metric validation_f1score_sg did not improve in the last 30 records. Best score: 0.690. Signaling Trainer to stop.
+Epoch 15, global step 1824: 'validation_loss_sg' was not in top 1
+Epoch 15, global step 1824: 'validation_f1score_sg' was not in top 1
+Metric train_loss improved by 0.001 >= min_delta = 0.0. New best score: 0.005
+CRITICAL:root:layers frozen
+Training finished
+Retrieving best models checkpoints
+Copying best models checkpoints to final folder
+['unruffled_jones_0.8092322945594788.json', 'fervent_hugle_0.8009420037269592.json', 'upbeat_feistel_0.8071475625038147.json', 'nervous_grothendieck_0.8088770508766174.json']
+/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/experiments/run_outputs/deepl_from_en_to_es_es_spc/validation_loss_sg
+['unruffled_jones_0.666889488697052.json', 'fervent_hugle_0.6569268107414246.json', 'nervous_grothendieck_0.6564821600914001.json', 'upbeat_feistel_0.6444121599197388.json']
+/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/experiments/run_outputs/deepl_from_en_to_es_es_spc/validation_f1score_sg
+Computing test and validation sets metrics
+test
+sg
+###
+validation_loss_sg
+###
+{'tied': False}
+  0%|          | 0/3810 [00:00<?, ?it/s]  0%|          | 1/3810 [00:00<09:05,  6.99it/s] 10%|▉         | 377/3810 [00:00<00:01, 1874.35it/s] 21%|██        | 791/3810 [00:00<00:01, 2814.37it/s] 32%|███▏      | 1223/3810 [00:00<00:00, 3373.16it/s] 44%|████▎     | 1660/3810 [00:00<00:00, 3719.07it/s] 55%|█████▌    | 2101/3810 [00:00<00:00, 3948.05it/s] 66%|██████▋   | 2529/3810 [00:00<00:00, 4051.22it/s] 78%|███████▊  | 2966/3810 [00:00<00:00, 4149.38it/s] 89%|████████▉ | 3397/3810 [00:00<00:00, 4196.88it/s]100%|██████████| 3810/3810 [00:01<00:00, 3644.21it/s]
+  0%|          | 0/1000 [00:00<?, ?it/s] 42%|████▏     | 415/1000 [00:00<00:00, 4145.60it/s] 83%|████████▎ | 831/1000 [00:00<00:00, 4153.68it/s]100%|██████████| 1000/1000 [00:00<00:00, 4169.57it/s]
+  0%|          | 0/300 [00:00<?, ?it/s]100%|██████████| 300/300 [00:00<00:00, 4202.96it/s]
+WARNING:root:0 over 5110 entries were filtered
+dataset sg train has 3810 examples
+dataset sg validation has 1000 examples
+dataset sg test has 300 examples
+loading test dataloader
+start predictions for test
+  0%|          | 0/10 [00:00<?, ?it/s] 10%|█         | 1/10 [00:00<00:02,  3.47it/s] 20%|██        | 2/10 [00:00<00:01,  4.40it/s] 30%|███       | 3/10 [00:00<00:01,  4.81it/s] 40%|████      | 4/10 [00:00<00:01,  5.04it/s] 50%|█████     | 5/10 [00:01<00:00,  5.17it/s] 60%|██████    | 6/10 [00:01<00:00,  5.25it/s] 70%|███████   | 7/10 [00:01<00:00,  5.30it/s] 80%|████████  | 8/10 [00:01<00:00,  5.33it/s] 90%|█████████ | 9/10 [00:01<00:00,  5.36it/s]100%|██████████| 10/10 [00:01<00:00,  5.44it/s]
+CRITICAL:root:layers frozen
+predictions done
+300
+computing metrics predictions...
+CrossEntropyLoss()
+True
+['T_destination', '__annotations__', '__call__', '__class__', '__constants__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattr__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__setstate__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', '_apply', '_backward_hooks', '_backward_pre_hooks', '_buffers', '_call_impl', '_compiled_call_impl', '_forward_hooks', '_forward_hooks_always_called', '_forward_hooks_with_kwargs', '_forward_pre_hooks', '_forward_pre_hooks_with_kwargs', '_get_backward_hooks', '_get_backward_pre_hooks', '_get_name', '_is_full_backward_hook', '_load_from_state_dict', '_load_state_dict_post_hooks', '_load_state_dict_pre_hooks', '_maybe_warn_non_full_backward_hook', '_modules', '_named_members', '_non_persistent_buffers_set', '_parameters', '_register_load_state_dict_pre_hook', '_register_state_dict_hook', '_replicate_for_data_parallel', '_save_to_state_dict', '_slow_forward', '_state_dict_hooks', '_state_dict_pre_hooks', '_version', '_wrapped_call_impl', 'add_module', 'apply', 'bfloat16', 'buffers', 'call_super_init', 'children', 'compile', 'cpu', 'cuda', 'double', 'dump_patches', 'eval', 'extra_repr', 'float', 'forward', 'get_buffer', 'get_extra_state', 'get_parameter', 'get_submodule', 'half', 'ignore_index', 'ipu', 'label_smoothing', 'load_state_dict', 'modules', 'mtia', 'named_buffers', 'named_children', 'named_modules', 'named_parameters', 'parameters', 'reduction', 'register_backward_hook', 'register_buffer', 'register_forward_hook', 'register_forward_pre_hook', 'register_full_backward_hook', 'register_full_backward_pre_hook', 'register_load_state_dict_post_hook', 'register_load_state_dict_pre_hook', 'register_module', 'register_parameter', 'register_state_dict_post_hook', 'register_state_dict_pre_hook', 'requires_grad_', 'set_extra_state', 'set_submodule', 'share_memory', 'state_dict', 'to', 'to_empty', 'train', 'training', 'type', 'weight', 'xpu', 'zero_grad']
+computing metrics predictions done
+###
+validation_f1score_sg
+###
+{'tied': False}
+  0%|          | 0/3810 [00:00<?, ?it/s] 10%|█         | 383/3810 [00:00<00:00, 3818.61it/s] 21%|██        | 794/3810 [00:00<00:00, 3988.56it/s] 32%|███▏      | 1227/3810 [00:00<00:00, 4142.36it/s] 44%|████▎     | 1663/3810 [00:00<00:00, 4224.91it/s] 55%|█████▌    | 2099/3810 [00:00<00:00, 4269.03it/s] 67%|██████▋   | 2546/3810 [00:00<00:00, 4336.04it/s] 78%|███████▊  | 2988/3810 [00:00<00:00, 4361.60it/s] 90%|████████▉ | 3425/3810 [00:00<00:00, 4338.17it/s]100%|██████████| 3810/3810 [00:00<00:00, 4275.20it/s]
+  0%|          | 0/1000 [00:00<?, ?it/s] 42%|████▏     | 420/1000 [00:00<00:00, 4193.39it/s] 84%|████████▍ | 841/1000 [00:00<00:00, 4202.25it/s]100%|██████████| 1000/1000 [00:00<00:00, 4206.67it/s]
+  0%|          | 0/300 [00:00<?, ?it/s]100%|██████████| 300/300 [00:00<00:00, 4218.77it/s]
+WARNING:root:0 over 5110 entries were filtered
+dataset sg train has 3810 examples
+dataset sg validation has 1000 examples
+dataset sg test has 300 examples
+loading test dataloader
+start predictions for test
+  0%|          | 0/10 [00:00<?, ?it/s] 10%|█         | 1/10 [00:00<00:02,  3.38it/s] 20%|██        | 2/10 [00:00<00:01,  4.36it/s] 30%|███       | 3/10 [00:00<00:01,  4.79it/s] 40%|████      | 4/10 [00:00<00:01,  5.03it/s] 50%|█████     | 5/10 [00:01<00:00,  5.16it/s] 60%|██████    | 6/10 [00:01<00:00,  5.24it/s] 70%|███████   | 7/10 [00:01<00:00,  5.29it/s] 80%|████████  | 8/10 [00:01<00:00,  5.33it/s] 90%|█████████ | 9/10 [00:01<00:00,  5.36it/s]100%|██████████| 10/10 [00:01<00:00,  5.42it/s]
+CRITICAL:root:layers frozen
+predictions done
+300
+computing metrics predictions...
+CrossEntropyLoss()
+True
+['T_destination', '__annotations__', '__call__', '__class__', '__constants__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattr__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__setstate__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', '_apply', '_backward_hooks', '_backward_pre_hooks', '_buffers', '_call_impl', '_compiled_call_impl', '_forward_hooks', '_forward_hooks_always_called', '_forward_hooks_with_kwargs', '_forward_pre_hooks', '_forward_pre_hooks_with_kwargs', '_get_backward_hooks', '_get_backward_pre_hooks', '_get_name', '_is_full_backward_hook', '_load_from_state_dict', '_load_state_dict_post_hooks', '_load_state_dict_pre_hooks', '_maybe_warn_non_full_backward_hook', '_modules', '_named_members', '_non_persistent_buffers_set', '_parameters', '_register_load_state_dict_pre_hook', '_register_state_dict_hook', '_replicate_for_data_parallel', '_save_to_state_dict', '_slow_forward', '_state_dict_hooks', '_state_dict_pre_hooks', '_version', '_wrapped_call_impl', 'add_module', 'apply', 'bfloat16', 'buffers', 'call_super_init', 'children', 'compile', 'cpu', 'cuda', 'double', 'dump_patches', 'eval', 'extra_repr', 'float', 'forward', 'get_buffer', 'get_extra_state', 'get_parameter', 'get_submodule', 'half', 'ignore_index', 'ipu', 'label_smoothing', 'load_state_dict', 'modules', 'mtia', 'named_buffers', 'named_children', 'named_modules', 'named_parameters', 'parameters', 'reduction', 'register_backward_hook', 'register_buffer', 'register_forward_hook', 'register_forward_pre_hook', 'register_full_backward_hook', 'register_full_backward_pre_hook', 'register_load_state_dict_post_hook', 'register_load_state_dict_pre_hook', 'register_module', 'register_parameter', 'register_state_dict_post_hook', 'register_state_dict_pre_hook', 'requires_grad_', 'set_extra_state', 'set_submodule', 'share_memory', 'state_dict', 'to', 'to_empty', 'train', 'training', 'type', 'weight', 'xpu', 'zero_grad']
+computing metrics predictions done
+validation
+sg
+###
+validation_loss_sg
+###
+{'tied': False}
+  0%|          | 0/3810 [00:00<?, ?it/s] 10%|▉         | 378/3810 [00:00<00:00, 3773.32it/s] 21%|██        | 790/3810 [00:00<00:00, 3974.21it/s] 32%|███▏      | 1212/3810 [00:00<00:00, 4085.50it/s] 43%|████▎     | 1642/3810 [00:00<00:00, 4169.76it/s] 54%|█████▍    | 2066/3810 [00:00<00:00, 4190.02it/s] 66%|██████▌   | 2497/3810 [00:00<00:00, 4229.31it/s] 77%|███████▋  | 2926/3810 [00:00<00:00, 4247.28it/s] 88%|████████▊ | 3351/3810 [00:04<00:01, 337.84it/s]  99%|█████████▊| 3760/3810 [00:04<00:00, 468.67it/s]100%|██████████| 3810/3810 [00:04<00:00, 836.93it/s]
+  0%|          | 0/1000 [00:00<?, ?it/s] 41%|████      | 408/1000 [00:00<00:00, 4079.61it/s] 82%|████████▏ | 819/1000 [00:00<00:00, 4096.28it/s]100%|██████████| 1000/1000 [00:00<00:00, 4114.00it/s]
+  0%|          | 0/300 [00:00<?, ?it/s]100%|██████████| 300/300 [00:00<00:00, 4152.91it/s]
+WARNING:root:0 over 5110 entries were filtered
+dataset sg train has 3810 examples
+dataset sg validation has 1000 examples
+dataset sg test has 300 examples
+loading val dataloader
+start predictions for validation
+  0%|          | 0/32 [00:00<?, ?it/s]  3%|▎         | 1/32 [00:00<00:09,  3.35it/s]  6%|▋         | 2/32 [00:00<00:06,  4.34it/s]  9%|▉         | 3/32 [00:00<00:06,  4.79it/s] 12%|█▎        | 4/32 [00:00<00:05,  5.02it/s] 16%|█▌        | 5/32 [00:01<00:05,  5.17it/s] 19%|█▉        | 6/32 [00:01<00:04,  5.26it/s] 22%|██▏       | 7/32 [00:01<00:04,  5.31it/s] 25%|██▌       | 8/32 [00:01<00:04,  5.35it/s] 28%|██▊       | 9/32 [00:01<00:04,  5.37it/s] 31%|███▏      | 10/32 [00:01<00:04,  5.39it/s] 34%|███▍      | 11/32 [00:02<00:03,  5.40it/s] 38%|███▊      | 12/32 [00:02<00:03,  5.41it/s] 41%|████      | 13/32 [00:02<00:03,  5.41it/s] 44%|████▍     | 14/32 [00:02<00:03,  5.41it/s] 47%|████▋     | 15/32 [00:02<00:03,  5.42it/s] 50%|█████     | 16/32 [00:03<00:02,  5.42it/s] 53%|█████▎    | 17/32 [00:03<00:02,  5.42it/s] 56%|█████▋    | 18/32 [00:03<00:02,  5.43it/s] 59%|█████▉    | 19/32 [00:03<00:02,  5.43it/s] 62%|██████▎   | 20/32 [00:03<00:02,  5.42it/s] 66%|██████▌   | 21/32 [00:03<00:02,  5.42it/s] 69%|██████▉   | 22/32 [00:04<00:01,  5.42it/s] 72%|███████▏  | 23/32 [00:04<00:01,  5.41it/s] 75%|███████▌  | 24/32 [00:04<00:01,  5.42it/s] 78%|███████▊  | 25/32 [00:04<00:01,  5.41it/s] 81%|████████▏ | 26/32 [00:04<00:01,  5.42it/s] 84%|████████▍ | 27/32 [00:05<00:00,  5.42it/s] 88%|████████▊ | 28/32 [00:05<00:00,  5.42it/s] 91%|█████████ | 29/32 [00:05<00:00,  5.42it/s] 94%|█████████▍| 30/32 [00:05<00:00,  5.42it/s] 97%|█████████▋| 31/32 [00:05<00:00,  5.42it/s]100%|██████████| 32/32 [00:05<00:00,  5.44it/s]
+CRITICAL:root:layers frozen
+predictions done
+1000
+computing metrics predictions...
+CrossEntropyLoss()
+True
+['T_destination', '__annotations__', '__call__', '__class__', '__constants__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattr__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__setstate__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', '_apply', '_backward_hooks', '_backward_pre_hooks', '_buffers', '_call_impl', '_compiled_call_impl', '_forward_hooks', '_forward_hooks_always_called', '_forward_hooks_with_kwargs', '_forward_pre_hooks', '_forward_pre_hooks_with_kwargs', '_get_backward_hooks', '_get_backward_pre_hooks', '_get_name', '_is_full_backward_hook', '_load_from_state_dict', '_load_state_dict_post_hooks', '_load_state_dict_pre_hooks', '_maybe_warn_non_full_backward_hook', '_modules', '_named_members', '_non_persistent_buffers_set', '_parameters', '_register_load_state_dict_pre_hook', '_register_state_dict_hook', '_replicate_for_data_parallel', '_save_to_state_dict', '_slow_forward', '_state_dict_hooks', '_state_dict_pre_hooks', '_version', '_wrapped_call_impl', 'add_module', 'apply', 'bfloat16', 'buffers', 'call_super_init', 'children', 'compile', 'cpu', 'cuda', 'double', 'dump_patches', 'eval', 'extra_repr', 'float', 'forward', 'get_buffer', 'get_extra_state', 'get_parameter', 'get_submodule', 'half', 'ignore_index', 'ipu', 'label_smoothing', 'load_state_dict', 'modules', 'mtia', 'named_buffers', 'named_children', 'named_modules', 'named_parameters', 'parameters', 'reduction', 'register_backward_hook', 'register_buffer', 'register_forward_hook', 'register_forward_pre_hook', 'register_full_backward_hook', 'register_full_backward_pre_hook', 'register_load_state_dict_post_hook', 'register_load_state_dict_pre_hook', 'register_module', 'register_parameter', 'register_state_dict_post_hook', 'register_state_dict_pre_hook', 'requires_grad_', 'set_extra_state', 'set_submodule', 'share_memory', 'state_dict', 'to', 'to_empty', 'train', 'training', 'type', 'weight', 'xpu', 'zero_grad']
+computing metrics predictions done
+###
+validation_f1score_sg
+###
+{'tied': False}
+  0%|          | 0/3810 [00:00<?, ?it/s] 10%|█         | 381/3810 [00:00<00:00, 3808.25it/s] 21%|██        | 795/3810 [00:00<00:00, 4000.64it/s] 32%|███▏      | 1221/3810 [00:00<00:00, 4118.94it/s] 43%|████▎     | 1655/3810 [00:00<00:00, 4202.94it/s] 55%|█████▍    | 2087/3810 [00:00<00:00, 4241.58it/s] 66%|██████▋   | 2526/3810 [00:00<00:00, 4291.34it/s] 78%|███████▊  | 2965/3810 [00:00<00:00, 4321.76it/s] 89%|████████▉ | 3398/3810 [00:00<00:00, 4298.69it/s]100%|██████████| 3810/3810 [00:00<00:00, 4220.13it/s]
+  0%|          | 0/1000 [00:00<?, ?it/s] 41%|████      | 411/1000 [00:00<00:00, 4107.30it/s] 82%|████████▎ | 825/1000 [00:00<00:00, 4123.13it/s]100%|██████████| 1000/1000 [00:00<00:00, 4135.13it/s]
+  0%|          | 0/300 [00:00<?, ?it/s]100%|██████████| 300/300 [00:00<00:00, 4140.08it/s]
+WARNING:root:0 over 5110 entries were filtered
+dataset sg train has 3810 examples
+dataset sg validation has 1000 examples
+dataset sg test has 300 examples
+loading val dataloader
+start predictions for validation
+  0%|          | 0/32 [00:00<?, ?it/s]  3%|▎         | 1/32 [00:00<00:08,  3.75it/s]  6%|▋         | 2/32 [00:00<00:06,  4.59it/s]  9%|▉         | 3/32 [00:00<00:05,  4.95it/s] 12%|█▎        | 4/32 [00:00<00:05,  5.13it/s] 16%|█▌        | 5/32 [00:01<00:05,  5.23it/s] 19%|█▉        | 6/32 [00:01<00:04,  5.30it/s] 22%|██▏       | 7/32 [00:01<00:04,  5.34it/s] 25%|██▌       | 8/32 [00:01<00:04,  5.37it/s] 28%|██▊       | 9/32 [00:01<00:04,  5.39it/s] 31%|███▏      | 10/32 [00:01<00:04,  5.40it/s] 34%|███▍      | 11/32 [00:02<00:03,  5.41it/s] 38%|███▊      | 12/32 [00:02<00:03,  5.42it/s] 41%|████      | 13/32 [00:02<00:03,  5.42it/s] 44%|████▍     | 14/32 [00:02<00:03,  5.42it/s] 47%|████▋     | 15/32 [00:02<00:03,  5.42it/s] 50%|█████     | 16/32 [00:03<00:02,  5.41it/s] 53%|█████▎    | 17/32 [00:03<00:02,  5.42it/s] 56%|█████▋    | 18/32 [00:03<00:02,  5.42it/s] 59%|█████▉    | 19/32 [00:03<00:02,  5.43it/s] 62%|██████▎   | 20/32 [00:03<00:02,  5.43it/s] 66%|██████▌   | 21/32 [00:03<00:02,  5.42it/s] 69%|██████▉   | 22/32 [00:04<00:01,  5.42it/s] 72%|███████▏  | 23/32 [00:04<00:01,  5.42it/s] 75%|███████▌  | 24/32 [00:04<00:01,  5.42it/s] 78%|███████▊  | 25/32 [00:04<00:01,  5.42it/s] 81%|████████▏ | 26/32 [00:04<00:01,  5.41it/s] 84%|████████▍ | 27/32 [00:05<00:00,  5.41it/s] 88%|████████▊ | 28/32 [00:05<00:00,  5.42it/s] 91%|█████████ | 29/32 [00:05<00:00,  5.42it/s] 94%|█████████▍| 30/32 [00:05<00:00,  5.42it/s] 97%|█████████▋| 31/32 [00:05<00:00,  5.42it/s]100%|██████████| 32/32 [00:05<00:00,  5.47it/s]
+CRITICAL:root:rsync -avh --progress /scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/io/32069/32069/scratch/ /scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/experiments/run_outputs/deepl_from_en_to_es_es_spc/
+sending incremental file list
+./
+spc_deepl_from_en_to_es_es_exp/
+spc_deepl_from_en_to_es_es_exp/logs/
+spc_deepl_from_en_to_es_es_exp/logs/determined_carver_trial_6/
+spc_deepl_from_en_to_es_es_exp/logs/determined_carver_trial_6/version_0/
+spc_deepl_from_en_to_es_es_exp/logs/determined_carver_trial_6/version_0/events.out.tfevents.1745773554.g015.3435352.4
+         32.77K  95%    0.00kB/s    0:00:00           34.14K 100%    1.31MB/s    0:00:00 (xfr#1, to-chk=13/23)
+spc_deepl_from_en_to_es_es_exp/logs/determined_carver_trial_6/version_0/hparams.yaml
+          1.99K 100%  108.18kB/s    0:00:00            1.99K 100%  108.18kB/s    0:00:00 (xfr#2, to-chk=12/23)
+
+sent 37.20K bytes  received 85 bytes  74.58K bytes/sec
+total size is 184.75K  speedup is 4.95
+[I 2025-04-27 12:32:00,307] Trial 6 finished with values: [0.0, 0.0] and parameters: {'batch_size': 32, 'lr': 2e-05, 'epochs': 40, 'seeds': 302}.
+predictions done
+1000
+computing metrics predictions...
+CrossEntropyLoss()
+True
+['T_destination', '__annotations__', '__call__', '__class__', '__constants__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattr__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__setstate__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', '_apply', '_backward_hooks', '_backward_pre_hooks', '_buffers', '_call_impl', '_compiled_call_impl', '_forward_hooks', '_forward_hooks_always_called', '_forward_hooks_with_kwargs', '_forward_pre_hooks', '_forward_pre_hooks_with_kwargs', '_get_backward_hooks', '_get_backward_pre_hooks', '_get_name', '_is_full_backward_hook', '_load_from_state_dict', '_load_state_dict_post_hooks', '_load_state_dict_pre_hooks', '_maybe_warn_non_full_backward_hook', '_modules', '_named_members', '_non_persistent_buffers_set', '_parameters', '_register_load_state_dict_pre_hook', '_register_state_dict_hook', '_replicate_for_data_parallel', '_save_to_state_dict', '_slow_forward', '_state_dict_hooks', '_state_dict_pre_hooks', '_version', '_wrapped_call_impl', 'add_module', 'apply', 'bfloat16', 'buffers', 'call_super_init', 'children', 'compile', 'cpu', 'cuda', 'double', 'dump_patches', 'eval', 'extra_repr', 'float', 'forward', 'get_buffer', 'get_extra_state', 'get_parameter', 'get_submodule', 'half', 'ignore_index', 'ipu', 'label_smoothing', 'load_state_dict', 'modules', 'mtia', 'named_buffers', 'named_children', 'named_modules', 'named_parameters', 'parameters', 'reduction', 'register_backward_hook', 'register_buffer', 'register_forward_hook', 'register_forward_pre_hook', 'register_full_backward_hook', 'register_full_backward_pre_hook', 'register_load_state_dict_post_hook', 'register_load_state_dict_pre_hook', 'register_module', 'register_parameter', 'register_state_dict_post_hook', 'register_state_dict_pre_hook', 'requires_grad_', 'set_extra_state', 'set_submodule', 'share_memory', 'state_dict', 'to', 'to_empty', 'train', 'training', 'type', 'weight', 'xpu', 'zero_grad']
+computing metrics predictions done
+Registering configuration in results json
+Save json
+dict_keys(['validation_loss_sg_epoch', 'validation_loss_sg_global_step', 'sg_validation_loss_sg_test_predictions', 'sg_validation_loss_sg_test_true_labels', 'sg_validation_loss_sg_test_loss', 'sg_validation_loss_sg_test_f1score', 'sg_validation_loss_sg_test_acc', 'sg_validation_loss_sg_test_all_f1score', 'sg_validation_loss_sg_test_pn_acc', 'validation_f1score_sg_epoch', 'validation_f1score_sg_global_step', 'sg_validation_f1score_sg_test_predictions', 'sg_validation_f1score_sg_test_true_labels', 'sg_validation_f1score_sg_test_loss', 'sg_validation_f1score_sg_test_f1score', 'sg_validation_f1score_sg_test_acc', 'sg_validation_f1score_sg_test_all_f1score', 'sg_validation_f1score_sg_test_pn_acc', 'sg_validation_loss_sg_validation_predictions', 'sg_validation_loss_sg_validation_true_labels', 'sg_validation_loss_sg_validation_loss', 'sg_validation_loss_sg_validation_f1score', 'sg_validation_loss_sg_validation_acc', 'sg_validation_loss_sg_validation_all_f1score', 'sg_validation_loss_sg_validation_pn_acc', 'sg_validation_f1score_sg_validation_predictions', 'sg_validation_f1score_sg_validation_true_labels', 'sg_validation_f1score_sg_validation_loss', 'sg_validation_f1score_sg_validation_f1score', 'sg_validation_f1score_sg_validation_acc', 'sg_validation_f1score_sg_validation_all_f1score', 'sg_validation_f1score_sg_validation_pn_acc', 'seed', 'sample_config', 'optimizer_config', 'model_config', 'gpu_pl_config', 'node', 'job_id', 'model_identification', 'model_hyper_identifier'])
+Transfer data to final folder
+Gather metrics to return to optuna
+End of trial
+[Sun Apr 27 12:32:30 CDT 2025] Duration: 02:19:18 (Exit code: 0)
+

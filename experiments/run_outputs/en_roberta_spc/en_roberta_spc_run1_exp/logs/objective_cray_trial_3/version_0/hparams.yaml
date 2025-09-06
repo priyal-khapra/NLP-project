@@ -1,0 +1,97 @@
+dataset_config:
+  dataset_temp_root_folder: /scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/scratch/data/24932/
+  filenames:
+    test: test.jsonl
+    train: train.jsonl
+    validation: validation.jsonl
+  folder_dataset: MAD_TSC_en
+  format: newsmtsc
+  name_dataset: MAD_TSC_en
+  splitting_strategy:
+    test:
+    - 0
+    - 1
+    - 0
+    train:
+    - 1
+    - 0
+    - 0
+    validation:
+    - 0
+    - 0
+    - 1
+gpu_pl_config:
+  pytorch_lightning_flags:
+    accelerator: gpu
+    accumulate_grad_batches: 2
+    benchmark: true
+    devices: 1
+    log_every_n_steps: 50
+    max_epochs: 40
+    val_check_interval: 0.33
+  pytorch_lightning_params:
+    checkpoints_topk: 1
+    log_dir: logs/
+    lr_monitor: true
+    path_checkpoints: checkpoints/
+model_config:
+  absa_model: spc
+  classification_layer:
+    kwargs:
+      tied: false
+    type: categorical
+  fusion_layer:
+    kwargs: {}
+    type: cls
+  loss_layer:
+    kwargs:
+      weighted: false
+    type: CE
+  other_args:
+    replace_by_main_mention: false
+    replace_by_special_token: null
+  representation_layer:
+    kwargs: {}
+    type: cls_pooler
+model_path: roberta-base
+optimizer_config:
+  freeze_layers: []
+  freeze_representation_layer: false
+  optimizer:
+    adam_epsilon: 1.0e-06
+    batch_size_dataloader: 16
+    checkpoint_metrics:
+      validation_f1score: max
+      validation_loss: min
+    direction: min
+    hyperparameters:
+      batch_size:
+      - 32
+      epochs:
+      - 40
+      lr:
+      - 2.0e-05
+      seeds:
+      - 42
+      - 302
+      - 668
+      - 745
+      - 343
+    max_batch_size_per_gpu: 16
+    num_workers: 2
+    optuna_metrics:
+      test_f1score: max
+      test_loss: min
+    precision: 16
+    proportion_warmup: 0.06
+    scheduler: warmup_linear
+    weight_decay: 0.01
+  partial_gradient_wordsembeddings: false
+other_args: {}
+path_ckpt: null
+sampled_config:
+  batch_size: 32
+  epochs: 40
+  lr: 2.0e-05
+  seeds: 343
+tokenizer_path: roberta-base

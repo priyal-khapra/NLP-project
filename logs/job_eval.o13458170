@@ -1,0 +1,138 @@
+Starting test.py at Sat Apr 26 21:00:54 CDT 2025...
+2025-04-26 21:05:28.867417: I tensorflow/core/platform/cpu_feature_guard.cc:193] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX2 AVX512F AVX512_VNNI FMA
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2025-04-26 21:05:53.110590: I tensorflow/core/util/port.cc:104] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2025-04-26 21:05:59.000400: W tensorflow/compiler/xla/stream_executor/platform/default/dso_loader.cc:64] Could not load dynamic library 'libcudart.so.11.0'; dlerror: libcudart.so.11.0: cannot open shared object file: No such file or directory; LD_LIBRARY_PATH: /sw/eb/sw/CUDA/12.4.1/nvvm/lib64:/sw/eb/sw/CUDA/12.4.1/extras/CUPTI/lib64:/sw/eb/sw/CUDA/12.4.1/lib:/sw/eb/sw/Python/3.10.8-GCCcore-12.2.0/lib:/sw/eb/sw/libffi/3.4.4-GCCcore-12.2.0/lib64:/sw/eb/sw/GMP/6.2.1-GCCcore-12.2.0/lib:/sw/eb/sw/XZ/5.2.7-GCCcore-12.2.0/lib:/sw/eb/sw/SQLite/3.39.4-GCCcore-12.2.0/lib:/sw/eb/sw/Tcl/8.6.12-GCCcore-12.2.0/lib:/sw/eb/sw/libreadline/8.2-GCCcore-12.2.0/lib:/sw/eb/sw/bzip2/1.0.8-GCCcore-12.2.0/lib:/sw/eb/sw/ncurses/6.3-GCCcore-12.2.0/lib:/sw/eb/sw/binutils/2.39-GCCcore-12.2.0/lib:/sw/eb/sw/zlib/1.2.12-GCCcore-12.2.0/lib:/sw/eb/sw/GCCcore/12.2.0/lib64:/sw/eb/sw/OpenSSL/1.1/lib64:/usr/local/cuda/lib64::
+2025-04-26 21:05:59.002347: I tensorflow/compiler/xla/stream_executor/cuda/cudart_stub.cc:29] Ignore above cudart dlerror if you do not have a GPU set up on your machine.
+2025-04-26 21:06:47.436351: W tensorflow/compiler/xla/stream_executor/platform/default/dso_loader.cc:64] Could not load dynamic library 'libnvinfer.so.7'; dlerror: libnvinfer.so.7: cannot open shared object file: No such file or directory; LD_LIBRARY_PATH: /sw/eb/sw/CUDA/12.4.1/nvvm/lib64:/sw/eb/sw/CUDA/12.4.1/extras/CUPTI/lib64:/sw/eb/sw/CUDA/12.4.1/lib:/sw/eb/sw/Python/3.10.8-GCCcore-12.2.0/lib:/sw/eb/sw/libffi/3.4.4-GCCcore-12.2.0/lib64:/sw/eb/sw/GMP/6.2.1-GCCcore-12.2.0/lib:/sw/eb/sw/XZ/5.2.7-GCCcore-12.2.0/lib:/sw/eb/sw/SQLite/3.39.4-GCCcore-12.2.0/lib:/sw/eb/sw/Tcl/8.6.12-GCCcore-12.2.0/lib:/sw/eb/sw/libreadline/8.2-GCCcore-12.2.0/lib:/sw/eb/sw/bzip2/1.0.8-GCCcore-12.2.0/lib:/sw/eb/sw/ncurses/6.3-GCCcore-12.2.0/lib:/sw/eb/sw/binutils/2.39-GCCcore-12.2.0/lib:/sw/eb/sw/zlib/1.2.12-GCCcore-12.2.0/lib:/sw/eb/sw/GCCcore/12.2.0/lib64:/sw/eb/sw/OpenSSL/1.1/lib64:/usr/local/cuda/lib64::
+2025-04-26 21:06:47.453392: W tensorflow/compiler/xla/stream_executor/platform/default/dso_loader.cc:64] Could not load dynamic library 'libnvinfer_plugin.so.7'; dlerror: libnvinfer_plugin.so.7: cannot open shared object file: No such file or directory; LD_LIBRARY_PATH: /sw/eb/sw/CUDA/12.4.1/nvvm/lib64:/sw/eb/sw/CUDA/12.4.1/extras/CUPTI/lib64:/sw/eb/sw/CUDA/12.4.1/lib:/sw/eb/sw/Python/3.10.8-GCCcore-12.2.0/lib:/sw/eb/sw/libffi/3.4.4-GCCcore-12.2.0/lib64:/sw/eb/sw/GMP/6.2.1-GCCcore-12.2.0/lib:/sw/eb/sw/XZ/5.2.7-GCCcore-12.2.0/lib:/sw/eb/sw/SQLite/3.39.4-GCCcore-12.2.0/lib:/sw/eb/sw/Tcl/8.6.12-GCCcore-12.2.0/lib:/sw/eb/sw/libreadline/8.2-GCCcore-12.2.0/lib:/sw/eb/sw/bzip2/1.0.8-GCCcore-12.2.0/lib:/sw/eb/sw/ncurses/6.3-GCCcore-12.2.0/lib:/sw/eb/sw/binutils/2.39-GCCcore-12.2.0/lib:/sw/eb/sw/zlib/1.2.12-GCCcore-12.2.0/lib:/sw/eb/sw/GCCcore/12.2.0/lib64:/sw/eb/sw/OpenSSL/1.1/lib64:/usr/local/cuda/lib64::
+2025-04-26 21:06:47.453421: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Cannot dlopen some TensorRT libraries. If you would like to use Nvidia GPU with TensorRT, please make sure the missing libraries mentioned above are installed properly.
+================================================================================
+[INFO] Evaluating: de_bert_german_run1_exp
+================================================================================
+[INFO] Loading model from checkpoint...
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+WARNING:huggingface_hub.file_download:Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Some weights of the model checkpoint at bert-base-german-cased were not used when initializing BertForMaskedLM: ['bert.pooler.dense.bias', 'bert.pooler.dense.weight', 'cls.seq_relationship.bias', 'cls.seq_relationship.weight']
+- This IS expected if you are initializing BertForMaskedLM from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing BertForMaskedLM from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+{'tied': False}
+[INFO] Loading validation dataset manually...
+Tokenizing examples:   0%|          | 0/1000 [00:00<?, ?it/s]Tokenizing examples:  15%|█▌        | 152/1000 [00:00<00:00, 1517.01it/s]Tokenizing examples:  38%|███▊      | 383/1000 [00:00<00:00, 1982.29it/s]Tokenizing examples:  61%|██████    | 611/1000 [00:00<00:00, 2115.69it/s]Tokenizing examples:  84%|████████▍ | 840/1000 [00:00<00:00, 2181.13it/s]Tokenizing examples: 100%|██████████| 1000/1000 [00:00<00:00, 2123.51it/s]
+[INFO] Starting evaluation...
+  0%|          | 0/32 [00:00<?, ?it/s]  3%|▎         | 1/32 [00:10<05:39, 10.94s/it]  6%|▋         | 2/32 [00:11<02:18,  4.62s/it]  9%|▉         | 3/32 [00:11<01:15,  2.61s/it] 12%|█▎        | 4/32 [00:11<00:46,  1.66s/it] 16%|█▌        | 5/32 [00:11<00:30,  1.13s/it] 19%|█▉        | 6/32 [00:11<00:21,  1.23it/s] 22%|██▏       | 7/32 [00:12<00:15,  1.64it/s] 25%|██▌       | 8/32 [00:12<00:11,  2.09it/s] 28%|██▊       | 9/32 [00:12<00:08,  2.56it/s] 31%|███▏      | 10/32 [00:12<00:07,  3.03it/s] 34%|███▍      | 11/32 [00:12<00:06,  3.47it/s] 38%|███▊      | 12/32 [00:13<00:05,  3.85it/s] 41%|████      | 13/32 [00:13<00:04,  4.16it/s] 44%|████▍     | 14/32 [00:13<00:04,  4.41it/s] 47%|████▋     | 15/32 [00:13<00:03,  4.61it/s] 50%|█████     | 16/32 [00:13<00:03,  4.75it/s] 53%|█████▎    | 17/32 [00:14<00:03,  4.86it/s] 56%|█████▋    | 18/32 [00:14<00:02,  4.93it/s] 59%|█████▉    | 19/32 [00:14<00:02,  4.98it/s] 62%|██████▎   | 20/32 [00:14<00:02,  5.02it/s] 66%|██████▌   | 21/32 [00:14<00:02,  5.05it/s] 69%|██████▉   | 22/32 [00:15<00:01,  5.08it/s] 72%|███████▏  | 23/32 [00:15<00:01,  5.09it/s] 75%|███████▌  | 24/32 [00:15<00:01,  5.10it/s] 78%|███████▊  | 25/32 [00:15<00:01,  5.10it/s] 81%|████████▏ | 26/32 [00:15<00:01,  5.10it/s] 84%|████████▍ | 27/32 [00:16<00:00,  5.11it/s] 88%|████████▊ | 28/32 [00:16<00:00,  5.11it/s] 91%|█████████ | 29/32 [00:16<00:00,  5.11it/s] 94%|█████████▍| 30/32 [00:16<00:00,  5.11it/s] 97%|█████████▋| 31/32 [00:16<00:00,  5.12it/s]100%|██████████| 32/32 [00:16<00:00,  1.89it/s]
+[INFO] Computing metrics...
+/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/src/tscbench/evaluation/eval_all.py:190: UserWarning: Creating a tensor from a list of numpy.ndarrays is extremely slow. Please consider converting the list to a single numpy.ndarray with numpy.array() before converting to a tensor. (Triggered internally at /pytorch/torch/csrc/utils/tensor_new.cpp:254.)
+  preds_tensor = torch.FloatTensor(all_preds)
+[RESULT] Validation Macro F1 Score: 0.6429
+[RESULT] Validation Accuracy: 0.6690
+[INFO] Results saved at experiments/eval_collated_results/de_bert_german_run1_exp_validation_eval_results.json
+================================================================================
+[INFO] Evaluating: en_roberta_spc_run1_exp
+================================================================================
+[INFO] Loading model from checkpoint...
+{'tied': False}
+[INFO] Loading validation dataset manually...
+Tokenizing examples:   0%|          | 0/1000 [00:00<?, ?it/s]Tokenizing examples:   0%|          | 1/1000 [00:00<03:39,  4.55it/s]Tokenizing examples:  25%|██▌       | 253/1000 [00:00<00:00, 994.69it/s]Tokenizing examples:  52%|█████▏    | 517/1000 [00:00<00:00, 1586.49it/s]Tokenizing examples:  78%|███████▊  | 782/1000 [00:00<00:00, 1945.48it/s]Tokenizing examples: 100%|██████████| 1000/1000 [00:00<00:00, 1662.11it/s]
+[INFO] Starting evaluation...
+  0%|          | 0/32 [00:00<?, ?it/s]  3%|▎         | 1/32 [00:00<00:26,  1.15it/s]  6%|▋         | 2/32 [00:01<00:14,  2.14it/s]  9%|▉         | 3/32 [00:01<00:09,  2.95it/s] 12%|█▎        | 4/32 [00:01<00:07,  3.59it/s] 16%|█▌        | 5/32 [00:01<00:06,  4.08it/s] 19%|█▉        | 6/32 [00:01<00:05,  4.44it/s] 22%|██▏       | 7/32 [00:01<00:05,  4.70it/s] 25%|██▌       | 8/32 [00:02<00:04,  4.89it/s] 28%|██▊       | 9/32 [00:02<00:04,  5.03it/s] 31%|███▏      | 10/32 [00:02<00:04,  5.13it/s] 34%|███▍      | 11/32 [00:02<00:04,  5.20it/s] 38%|███▊      | 12/32 [00:02<00:03,  5.25it/s] 41%|████      | 13/32 [00:03<00:03,  5.28it/s] 44%|████▍     | 14/32 [00:03<00:03,  5.30it/s] 47%|████▋     | 15/32 [00:03<00:03,  5.32it/s] 50%|█████     | 16/32 [00:03<00:03,  5.33it/s] 53%|█████▎    | 17/32 [00:03<00:02,  5.34it/s] 56%|█████▋    | 18/32 [00:04<00:02,  5.34it/s] 59%|█████▉    | 19/32 [00:04<00:02,  5.34it/s] 62%|██████▎   | 20/32 [00:04<00:02,  5.35it/s] 66%|██████▌   | 21/32 [00:04<00:02,  5.34it/s] 69%|██████▉   | 22/32 [00:04<00:01,  5.35it/s] 72%|███████▏  | 23/32 [00:04<00:01,  5.35it/s] 75%|███████▌  | 24/32 [00:05<00:01,  5.34it/s] 78%|███████▊  | 25/32 [00:05<00:01,  5.35it/s] 81%|████████▏ | 26/32 [00:05<00:01,  5.35it/s] 84%|████████▍ | 27/32 [00:05<00:00,  5.35it/s] 88%|████████▊ | 28/32 [00:05<00:00,  5.35it/s] 91%|█████████ | 29/32 [00:06<00:00,  5.35it/s] 94%|█████████▍| 30/32 [00:06<00:00,  5.35it/s] 97%|█████████▋| 31/32 [00:06<00:00,  5.35it/s]100%|██████████| 32/32 [00:06<00:00,  4.91it/s]
+[INFO] Computing metrics...
+[RESULT] Validation Macro F1 Score: 0.7395
+[RESULT] Validation Accuracy: 0.7530
+[INFO] Results saved at experiments/eval_collated_results/en_roberta_spc_run1_exp_validation_eval_results.json
+================================================================================
+[INFO] Evaluating: es_bertin_roberta_spanish_run1_exp
+================================================================================
+[INFO] Loading model from checkpoint...
+{'tied': False}
+[INFO] Loading validation dataset manually...
+Tokenizing examples:   0%|          | 0/1000 [00:00<?, ?it/s]Tokenizing examples:  24%|██▍       | 244/1000 [00:00<00:00, 2437.16it/s]Tokenizing examples:  50%|████▉     | 499/1000 [00:00<00:00, 2497.99it/s]Tokenizing examples:  76%|███████▌  | 758/1000 [00:00<00:00, 2537.18it/s]Tokenizing examples: 100%|██████████| 1000/1000 [00:00<00:00, 2547.55it/s]
+[INFO] Starting evaluation...
+  0%|          | 0/32 [00:00<?, ?it/s]  3%|▎         | 1/32 [00:00<00:08,  3.58it/s]  6%|▋         | 2/32 [00:00<00:06,  4.46it/s]  9%|▉         | 3/32 [00:00<00:06,  4.83it/s] 12%|█▎        | 4/32 [00:00<00:05,  5.02it/s] 16%|█▌        | 5/32 [00:01<00:05,  5.13it/s] 19%|█▉        | 6/32 [00:01<00:04,  5.21it/s] 22%|██▏       | 7/32 [00:01<00:04,  5.25it/s] 25%|██▌       | 8/32 [00:01<00:04,  5.28it/s] 28%|██▊       | 9/32 [00:01<00:04,  5.30it/s] 31%|███▏      | 10/32 [00:01<00:04,  5.32it/s] 34%|███▍      | 11/32 [00:02<00:03,  5.33it/s] 38%|███▊      | 12/32 [00:02<00:03,  5.34it/s] 41%|████      | 13/32 [00:02<00:03,  5.34it/s] 44%|████▍     | 14/32 [00:02<00:03,  5.33it/s] 47%|████▋     | 15/32 [00:02<00:03,  5.34it/s] 50%|█████     | 16/32 [00:03<00:02,  5.34it/s] 53%|█████▎    | 17/32 [00:03<00:02,  5.34it/s] 56%|█████▋    | 18/32 [00:03<00:02,  5.34it/s] 59%|█████▉    | 19/32 [00:03<00:02,  5.35it/s] 62%|██████▎   | 20/32 [00:03<00:02,  5.36it/s] 66%|██████▌   | 21/32 [00:04<00:02,  5.37it/s] 69%|██████▉   | 22/32 [00:04<00:01,  5.38it/s] 72%|███████▏  | 23/32 [00:04<00:01,  5.38it/s] 75%|███████▌  | 24/32 [00:04<00:01,  5.38it/s] 78%|███████▊  | 25/32 [00:04<00:01,  5.38it/s] 81%|████████▏ | 26/32 [00:04<00:01,  5.39it/s] 84%|████████▍ | 27/32 [00:05<00:00,  5.39it/s] 88%|████████▊ | 28/32 [00:05<00:00,  5.39it/s] 91%|█████████ | 29/32 [00:05<00:00,  5.38it/s] 94%|█████████▍| 30/32 [00:05<00:00,  5.39it/s] 97%|█████████▋| 31/32 [00:05<00:00,  5.38it/s]100%|██████████| 32/32 [00:05<00:00,  5.40it/s]
+[INFO] Computing metrics...
+[RESULT] Validation Macro F1 Score: 0.5621
+[RESULT] Validation Accuracy: 0.6360
+[INFO] Results saved at experiments/eval_collated_results/es_bertin_roberta_spanish_run1_exp_validation_eval_results.json
+================================================================================
+[INFO] Evaluating: fr_camembert_french_run1_exp
+================================================================================
+[INFO] Loading model from checkpoint...
+Some weights of the model checkpoint at camembert-base were not used when initializing CamembertForMaskedLM: ['roberta.pooler.dense.bias', 'roberta.pooler.dense.weight']
+- This IS expected if you are initializing CamembertForMaskedLM from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing CamembertForMaskedLM from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+{'tied': False}
+[INFO] Loading validation dataset manually...
+Tokenizing examples:   0%|          | 0/1000 [00:00<?, ?it/s]Tokenizing examples:  22%|██▏       | 222/1000 [00:00<00:00, 2214.96it/s]Tokenizing examples:  46%|████▌     | 460/1000 [00:00<00:00, 2306.33it/s]Tokenizing examples:  71%|███████   | 708/1000 [00:00<00:00, 2384.65it/s]Tokenizing examples:  96%|█████████▌| 955/1000 [00:00<00:00, 2416.62it/s]Tokenizing examples: 100%|██████████| 1000/1000 [00:00<00:00, 2386.84it/s]
+[INFO] Starting evaluation...
+  0%|          | 0/32 [00:00<?, ?it/s]  3%|▎         | 1/32 [00:00<00:08,  3.77it/s]  6%|▋         | 2/32 [00:00<00:06,  4.57it/s]  9%|▉         | 3/32 [00:00<00:05,  4.89it/s] 12%|█▎        | 4/32 [00:00<00:05,  5.06it/s] 16%|█▌        | 5/32 [00:01<00:05,  5.17it/s] 19%|█▉        | 6/32 [00:01<00:04,  5.24it/s] 22%|██▏       | 7/32 [00:01<00:04,  5.29it/s] 25%|██▌       | 8/32 [00:01<00:04,  5.32it/s] 28%|██▊       | 9/32 [00:01<00:04,  5.34it/s] 31%|███▏      | 10/32 [00:01<00:04,  5.35it/s] 34%|███▍      | 11/32 [00:02<00:03,  5.36it/s] 38%|███▊      | 12/32 [00:02<00:03,  5.37it/s] 41%|████      | 13/32 [00:02<00:03,  5.38it/s] 44%|████▍     | 14/32 [00:02<00:03,  5.37it/s] 47%|████▋     | 15/32 [00:02<00:03,  5.37it/s] 50%|█████     | 16/32 [00:03<00:02,  5.37it/s] 53%|█████▎    | 17/32 [00:03<00:02,  5.38it/s] 56%|█████▋    | 18/32 [00:03<00:02,  5.38it/s] 59%|█████▉    | 19/32 [00:03<00:02,  5.38it/s] 62%|██████▎   | 20/32 [00:03<00:02,  5.38it/s] 66%|██████▌   | 21/32 [00:03<00:02,  5.38it/s] 69%|██████▉   | 22/32 [00:04<00:01,  5.38it/s] 72%|███████▏  | 23/32 [00:04<00:01,  5.38it/s] 75%|███████▌  | 24/32 [00:04<00:01,  5.38it/s] 78%|███████▊  | 25/32 [00:04<00:01,  5.38it/s] 81%|████████▏ | 26/32 [00:04<00:01,  5.38it/s] 84%|████████▍ | 27/32 [00:05<00:00,  5.36it/s] 88%|████████▊ | 28/32 [00:05<00:00,  5.37it/s] 91%|█████████ | 29/32 [00:05<00:00,  5.37it/s] 94%|█████████▍| 30/32 [00:05<00:00,  5.38it/s] 97%|█████████▋| 31/32 [00:05<00:00,  5.38it/s]100%|██████████| 32/32 [00:05<00:00,  5.43it/s]
+[INFO] Computing metrics...
+[RESULT] Validation Macro F1 Score: 0.7054
+[RESULT] Validation Accuracy: 0.7250
+[INFO] Results saved at experiments/eval_collated_results/fr_camembert_french_run1_exp_validation_eval_results.json
+================================================================================
+[INFO] Evaluating: it_bert_italian_run1_exp
+================================================================================
+[INFO] Loading model from checkpoint...
+Some weights of the model checkpoint at dbmdz/bert-base-italian-uncased were not used when initializing BertForMaskedLM: ['bert.pooler.dense.bias', 'bert.pooler.dense.weight', 'cls.seq_relationship.bias', 'cls.seq_relationship.weight']
+- This IS expected if you are initializing BertForMaskedLM from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing BertForMaskedLM from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+{'tied': False}
+[INFO] Loading validation dataset manually...
+Tokenizing examples:   0%|          | 0/1000 [00:00<?, ?it/s]Tokenizing examples:  22%|██▏       | 223/1000 [00:00<00:00, 2223.22it/s]Tokenizing examples:  45%|████▍     | 447/1000 [00:00<00:00, 2232.52it/s]Tokenizing examples:  67%|██████▋   | 671/1000 [00:00<00:00, 2209.13it/s]Tokenizing examples:  89%|████████▉ | 892/1000 [00:00<00:00, 2192.66it/s]Tokenizing examples: 100%|██████████| 1000/1000 [00:00<00:00, 2199.64it/s]
+[INFO] Starting evaluation...
+  0%|          | 0/32 [00:00<?, ?it/s]  3%|▎         | 1/32 [00:00<00:10,  3.08it/s]  6%|▋         | 2/32 [00:00<00:07,  4.01it/s]  9%|▉         | 3/32 [00:00<00:06,  4.47it/s] 12%|█▎        | 4/32 [00:00<00:05,  4.70it/s] 16%|█▌        | 5/32 [00:01<00:05,  4.85it/s] 19%|█▉        | 6/32 [00:01<00:05,  4.93it/s] 22%|██▏       | 7/32 [00:01<00:05,  4.99it/s] 25%|██▌       | 8/32 [00:01<00:04,  5.04it/s] 28%|██▊       | 9/32 [00:01<00:04,  5.05it/s] 31%|███▏      | 10/32 [00:02<00:04,  5.08it/s] 34%|███▍      | 11/32 [00:02<00:04,  5.09it/s] 38%|███▊      | 12/32 [00:02<00:03,  5.09it/s] 41%|████      | 13/32 [00:02<00:03,  5.10it/s] 44%|████▍     | 14/32 [00:02<00:03,  5.11it/s] 47%|████▋     | 15/32 [00:03<00:03,  5.11it/s] 50%|█████     | 16/32 [00:03<00:03,  5.11it/s] 53%|█████▎    | 17/32 [00:03<00:02,  5.10it/s] 56%|█████▋    | 18/32 [00:03<00:02,  5.10it/s] 59%|█████▉    | 19/32 [00:03<00:02,  5.11it/s] 62%|██████▎   | 20/32 [00:04<00:02,  5.11it/s] 66%|██████▌   | 21/32 [00:04<00:02,  5.10it/s] 69%|██████▉   | 22/32 [00:04<00:01,  5.11it/s] 72%|███████▏  | 23/32 [00:04<00:01,  5.11it/s] 75%|███████▌  | 24/32 [00:04<00:01,  5.11it/s] 78%|███████▊  | 25/32 [00:05<00:01,  5.11it/s] 81%|████████▏ | 26/32 [00:05<00:01,  5.10it/s] 84%|████████▍ | 27/32 [00:05<00:00,  5.10it/s] 88%|████████▊ | 28/32 [00:05<00:00,  5.11it/s] 91%|█████████ | 29/32 [00:05<00:00,  5.11it/s] 94%|█████████▍| 30/32 [00:05<00:00,  5.11it/s] 97%|█████████▋| 31/32 [00:06<00:00,  5.11it/s]100%|██████████| 32/32 [00:06<00:00,  5.12it/s]
+[INFO] Computing metrics...
+[RESULT] Validation Macro F1 Score: 0.6775
+[RESULT] Validation Accuracy: 0.6930
+[INFO] Results saved at experiments/eval_collated_results/it_bert_italian_run1_exp_validation_eval_results.json
+================================================================================
+[INFO] Evaluating: nl-robberta-base-dutch_run1_exp
+================================================================================
+[INFO] Loading model from checkpoint...
+{'tied': False}
+[INFO] Loading validation dataset manually...
+Tokenizing examples:   0%|          | 0/1000 [00:00<?, ?it/s]Tokenizing examples:  24%|██▍       | 243/1000 [00:00<00:00, 2419.31it/s]Tokenizing examples:  50%|█████     | 500/1000 [00:00<00:00, 2504.30it/s]Tokenizing examples:  76%|███████▌  | 760/1000 [00:00<00:00, 2547.15it/s]Tokenizing examples: 100%|██████████| 1000/1000 [00:00<00:00, 2550.82it/s]
+[INFO] Starting evaluation...
+  0%|          | 0/32 [00:00<?, ?it/s]  3%|▎         | 1/32 [00:00<00:09,  3.41it/s]  6%|▋         | 2/32 [00:00<00:06,  4.32it/s]  9%|▉         | 3/32 [00:00<00:06,  4.74it/s] 12%|█▎        | 4/32 [00:00<00:05,  4.99it/s] 16%|█▌        | 5/32 [00:01<00:05,  5.12it/s] 19%|█▉        | 6/32 [00:01<00:04,  5.21it/s] 22%|██▏       | 7/32 [00:01<00:04,  5.25it/s] 25%|██▌       | 8/32 [00:01<00:04,  5.28it/s] 28%|██▊       | 9/32 [00:01<00:04,  5.31it/s] 31%|███▏      | 10/32 [00:01<00:04,  5.33it/s] 34%|███▍      | 11/32 [00:02<00:03,  5.35it/s] 38%|███▊      | 12/32 [00:02<00:03,  5.35it/s] 41%|████      | 13/32 [00:02<00:03,  5.35it/s] 44%|████▍     | 14/32 [00:02<00:03,  5.36it/s] 47%|████▋     | 15/32 [00:02<00:03,  5.36it/s] 50%|█████     | 16/32 [00:03<00:02,  5.36it/s] 53%|█████▎    | 17/32 [00:03<00:02,  5.36it/s] 56%|█████▋    | 18/32 [00:03<00:02,  5.37it/s] 59%|█████▉    | 19/32 [00:03<00:02,  5.36it/s] 62%|██████▎   | 20/32 [00:03<00:02,  5.35it/s] 66%|██████▌   | 21/32 [00:04<00:02,  5.36it/s] 69%|██████▉   | 22/32 [00:04<00:01,  5.37it/s] 72%|███████▏  | 23/32 [00:04<00:01,  5.36it/s] 75%|███████▌  | 24/32 [00:04<00:01,  5.36it/s] 78%|███████▊  | 25/32 [00:04<00:01,  5.36it/s] 81%|████████▏ | 26/32 [00:04<00:01,  5.36it/s] 84%|████████▍ | 27/32 [00:05<00:00,  5.36it/s] 88%|████████▊ | 28/32 [00:05<00:00,  5.36it/s] 91%|█████████ | 29/32 [00:05<00:00,  5.36it/s] 94%|█████████▍| 30/32 [00:05<00:00,  5.36it/s] 97%|█████████▋| 31/32 [00:05<00:00,  5.36it/s]100%|██████████| 32/32 [00:05<00:00,  5.39it/s]
+[INFO] Computing metrics...
+[RESULT] Validation Macro F1 Score: 0.6315
+[RESULT] Validation Accuracy: 0.6630
+[INFO] Results saved at experiments/eval_collated_results/nl-robberta-base-dutch_run1_exp_validation_eval_results.json
+================================================================================
+[INFO] Evaluating: pt_bert_portuguese_run1_exp
+================================================================================
+[INFO] Loading model from checkpoint...
+Some weights of the model checkpoint at neuralmind/bert-base-portuguese-cased were not used when initializing BertForMaskedLM: ['bert.pooler.dense.bias', 'bert.pooler.dense.weight', 'cls.seq_relationship.bias', 'cls.seq_relationship.weight']
+- This IS expected if you are initializing BertForMaskedLM from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing BertForMaskedLM from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+{'tied': False}
+[INFO] Loading validation dataset manually...
+Tokenizing examples:   0%|          | 0/1000 [00:00<?, ?it/s]Asking to pad to max_length but no maximum length is provided and the model has no predefined maximum length. Default to no padding.
+Tokenizing examples:  48%|████▊     | 484/1000 [00:00<00:00, 4829.85it/s]Tokenizing examples:  98%|█████████▊| 976/1000 [00:00<00:00, 4877.37it/s]Tokenizing examples: 100%|██████████| 1000/1000 [00:00<00:00, 4861.46it/s]
+[INFO] Starting evaluation...
+  0%|          | 0/32 [00:00<?, ?it/s]  3%|▎         | 1/32 [00:00<00:04,  6.34it/s]  9%|▉         | 3/32 [00:00<00:02, 12.44it/s] 16%|█▌        | 5/32 [00:00<00:01, 14.81it/s] 25%|██▌       | 8/32 [00:00<00:01, 18.00it/s] 34%|███▍      | 11/32 [00:00<00:01, 20.84it/s] 44%|████▍     | 14/32 [00:00<00:00, 21.65it/s] 53%|█████▎    | 17/32 [00:00<00:00, 22.84it/s] 62%|██████▎   | 20/32 [00:01<00:00, 22.41it/s] 75%|███████▌  | 24/32 [00:01<00:00, 24.15it/s] 84%|████████▍ | 27/32 [00:01<00:00, 24.57it/s] 94%|█████████▍| 30/32 [00:01<00:00, 23.89it/s]100%|██████████| 32/32 [00:01<00:00, 21.83it/s]
+[INFO] Computing metrics...
+[RESULT] Validation Macro F1 Score: 0.6931
+[RESULT] Validation Accuracy: 0.7100
+[INFO] Results saved at experiments/eval_collated_results/pt_bert_portuguese_run1_exp_validation_eval_results.json
+================================================================================
+[INFO] Evaluating: ro_bert_roman_run1_exp
+================================================================================
+[INFO] Loading model from checkpoint...
+[WARN] Missing 'architectures' in model config — falling back to BERT.
+{'tied': False}
+[INFO] Loading validation dataset manually...
+Tokenizing examples:   0%|          | 0/1000 [00:00<?, ?it/s]Asking to pad to max_length but no maximum length is provided and the model has no predefined maximum length. Default to no padding.
+Tokenizing examples:  48%|████▊     | 479/1000 [00:00<00:00, 4783.06it/s]Tokenizing examples:  97%|█████████▋| 973/1000 [00:00<00:00, 4874.51it/s]Tokenizing examples: 100%|██████████| 1000/1000 [00:00<00:00, 4853.24it/s]
+[INFO] Starting evaluation...
+  0%|          | 0/32 [00:00<?, ?it/s]  6%|▋         | 2/32 [00:00<00:01, 17.61it/s] 12%|█▎        | 4/32 [00:00<00:01, 17.76it/s] 22%|██▏       | 7/32 [00:00<00:01, 21.60it/s] 31%|███▏      | 10/32 [00:00<00:00, 23.92it/s] 41%|████      | 13/32 [00:00<00:00, 25.08it/s] 50%|█████     | 16/32 [00:00<00:00, 25.85it/s] 59%|█████▉    | 19/32 [00:00<00:00, 26.75it/s] 69%|██████▉   | 22/32 [00:00<00:00, 27.38it/s] 78%|███████▊  | 25/32 [00:00<00:00, 26.99it/s] 88%|████████▊ | 28/32 [00:01<00:00, 26.59it/s] 97%|█████████▋| 31/32 [00:01<00:00, 26.88it/s]100%|██████████| 32/32 [00:01<00:00, 26.07it/s]
+[INFO] Computing metrics...
+[RESULT] Validation Macro F1 Score: 0.6644
+[RESULT] Validation Accuracy: 0.6880
+[INFO] Results saved at experiments/eval_collated_results/ro_bert_roman_run1_exp_validation_eval_results.json
+Traceback (most recent call last):
+  File "/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/src/tscbench/evaluation/eval_all.py", line 218, in <module>
+    df = pd.DataFrame(all_experiment_results)
+NameError: name 'pd' is not defined. Did you mean: 'id'?
+[Sat Apr 26 21:09:29 CDT 2025] Duration: 00:08:35 (Exit code: 1)
+

@@ -1,0 +1,89 @@
+Starting test.py at Sat Apr 26 15:59:39 CDT 2025...
+2025-04-26 16:04:15.551163: I tensorflow/core/platform/cpu_feature_guard.cc:193] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX2 AVX512F AVX512_VNNI FMA
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2025-04-26 16:04:39.823387: I tensorflow/core/util/port.cc:104] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2025-04-26 16:04:44.193140: W tensorflow/compiler/xla/stream_executor/platform/default/dso_loader.cc:64] Could not load dynamic library 'libcudart.so.11.0'; dlerror: libcudart.so.11.0: cannot open shared object file: No such file or directory; LD_LIBRARY_PATH: /sw/eb/sw/CUDA/12.4.1/nvvm/lib64:/sw/eb/sw/CUDA/12.4.1/extras/CUPTI/lib64:/sw/eb/sw/CUDA/12.4.1/lib:/sw/eb/sw/Python/3.10.8-GCCcore-12.2.0/lib:/sw/eb/sw/libffi/3.4.4-GCCcore-12.2.0/lib64:/sw/eb/sw/GMP/6.2.1-GCCcore-12.2.0/lib:/sw/eb/sw/XZ/5.2.7-GCCcore-12.2.0/lib:/sw/eb/sw/SQLite/3.39.4-GCCcore-12.2.0/lib:/sw/eb/sw/Tcl/8.6.12-GCCcore-12.2.0/lib:/sw/eb/sw/libreadline/8.2-GCCcore-12.2.0/lib:/sw/eb/sw/bzip2/1.0.8-GCCcore-12.2.0/lib:/sw/eb/sw/ncurses/6.3-GCCcore-12.2.0/lib:/sw/eb/sw/binutils/2.39-GCCcore-12.2.0/lib:/sw/eb/sw/zlib/1.2.12-GCCcore-12.2.0/lib:/sw/eb/sw/GCCcore/12.2.0/lib64:/sw/eb/sw/OpenSSL/1.1/lib64:/usr/local/cuda/lib64::
+2025-04-26 16:04:44.194031: I tensorflow/compiler/xla/stream_executor/cuda/cudart_stub.cc:29] Ignore above cudart dlerror if you do not have a GPU set up on your machine.
+2025-04-26 16:05:30.375427: W tensorflow/compiler/xla/stream_executor/platform/default/dso_loader.cc:64] Could not load dynamic library 'libnvinfer.so.7'; dlerror: libnvinfer.so.7: cannot open shared object file: No such file or directory; LD_LIBRARY_PATH: /sw/eb/sw/CUDA/12.4.1/nvvm/lib64:/sw/eb/sw/CUDA/12.4.1/extras/CUPTI/lib64:/sw/eb/sw/CUDA/12.4.1/lib:/sw/eb/sw/Python/3.10.8-GCCcore-12.2.0/lib:/sw/eb/sw/libffi/3.4.4-GCCcore-12.2.0/lib64:/sw/eb/sw/GMP/6.2.1-GCCcore-12.2.0/lib:/sw/eb/sw/XZ/5.2.7-GCCcore-12.2.0/lib:/sw/eb/sw/SQLite/3.39.4-GCCcore-12.2.0/lib:/sw/eb/sw/Tcl/8.6.12-GCCcore-12.2.0/lib:/sw/eb/sw/libreadline/8.2-GCCcore-12.2.0/lib:/sw/eb/sw/bzip2/1.0.8-GCCcore-12.2.0/lib:/sw/eb/sw/ncurses/6.3-GCCcore-12.2.0/lib:/sw/eb/sw/binutils/2.39-GCCcore-12.2.0/lib:/sw/eb/sw/zlib/1.2.12-GCCcore-12.2.0/lib:/sw/eb/sw/GCCcore/12.2.0/lib64:/sw/eb/sw/OpenSSL/1.1/lib64:/usr/local/cuda/lib64::
+2025-04-26 16:05:30.386705: W tensorflow/compiler/xla/stream_executor/platform/default/dso_loader.cc:64] Could not load dynamic library 'libnvinfer_plugin.so.7'; dlerror: libnvinfer_plugin.so.7: cannot open shared object file: No such file or directory; LD_LIBRARY_PATH: /sw/eb/sw/CUDA/12.4.1/nvvm/lib64:/sw/eb/sw/CUDA/12.4.1/extras/CUPTI/lib64:/sw/eb/sw/CUDA/12.4.1/lib:/sw/eb/sw/Python/3.10.8-GCCcore-12.2.0/lib:/sw/eb/sw/libffi/3.4.4-GCCcore-12.2.0/lib64:/sw/eb/sw/GMP/6.2.1-GCCcore-12.2.0/lib:/sw/eb/sw/XZ/5.2.7-GCCcore-12.2.0/lib:/sw/eb/sw/SQLite/3.39.4-GCCcore-12.2.0/lib:/sw/eb/sw/Tcl/8.6.12-GCCcore-12.2.0/lib:/sw/eb/sw/libreadline/8.2-GCCcore-12.2.0/lib:/sw/eb/sw/bzip2/1.0.8-GCCcore-12.2.0/lib:/sw/eb/sw/ncurses/6.3-GCCcore-12.2.0/lib:/sw/eb/sw/binutils/2.39-GCCcore-12.2.0/lib:/sw/eb/sw/zlib/1.2.12-GCCcore-12.2.0/lib:/sw/eb/sw/GCCcore/12.2.0/lib64:/sw/eb/sw/OpenSSL/1.1/lib64:/usr/local/cuda/lib64::
+2025-04-26 16:05:30.386742: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Cannot dlopen some TensorRT libraries. If you would like to use Nvidia GPU with TensorRT, please make sure the missing libraries mentioned above are installed properly.
+[INFO] Loading model from checkpoint...
+{'tied': False}
+
+==============================
+Evaluating on translation: DEEPL
+==============================
+
+[INFO] Running evaluation on: de → en [deepl]
+Tokenizing examples from data/MAD_TSC/deepl/from_de_to_en/test.jsonl:   0%|          | 0/1000 [00:00<?, ?it/s]Tokenizing examples from data/MAD_TSC/deepl/from_de_to_en/test.jsonl:   0%|          | 1/1000 [00:00<03:49,  4.35it/s]Tokenizing examples from data/MAD_TSC/deepl/from_de_to_en/test.jsonl:  18%|█▊        | 184/1000 [00:00<00:01, 703.11it/s]Tokenizing examples from data/MAD_TSC/deepl/from_de_to_en/test.jsonl:  38%|███▊      | 379/1000 [00:00<00:00, 1141.92it/s]Tokenizing examples from data/MAD_TSC/deepl/from_de_to_en/test.jsonl:  57%|█████▋    | 572/1000 [00:00<00:00, 1405.73it/s]Tokenizing examples from data/MAD_TSC/deepl/from_de_to_en/test.jsonl:  77%|███████▋  | 770/1000 [00:00<00:00, 1591.08it/s]Tokenizing examples from data/MAD_TSC/deepl/from_de_to_en/test.jsonl:  97%|█████████▋| 968/1000 [00:00<00:00, 1711.01it/s]Tokenizing examples from data/MAD_TSC/deepl/from_de_to_en/test.jsonl: 100%|██████████| 1000/1000 [00:00<00:00, 1336.63it/s]
+[RESULT] F1_macro: 0.7187, F1_pn: 0.7319, Acc: 0.7330, Rec: 0.7330
+
+[INFO] Running evaluation on: fr → en [deepl]
+Tokenizing examples from data/MAD_TSC/deepl/from_fr_to_en/test.jsonl:   0%|          | 0/996 [00:00<?, ?it/s]Tokenizing examples from data/MAD_TSC/deepl/from_fr_to_en/test.jsonl:  20%|██        | 203/996 [00:00<00:00, 2019.44it/s]Tokenizing examples from data/MAD_TSC/deepl/from_fr_to_en/test.jsonl:  41%|████      | 407/996 [00:00<00:00, 2026.73it/s]Tokenizing examples from data/MAD_TSC/deepl/from_fr_to_en/test.jsonl:  61%|██████    | 610/996 [00:00<00:00, 2024.91it/s]Tokenizing examples from data/MAD_TSC/deepl/from_fr_to_en/test.jsonl:  82%|████████▏ | 814/996 [00:00<00:00, 2028.66it/s]Tokenizing examples from data/MAD_TSC/deepl/from_fr_to_en/test.jsonl: 100%|██████████| 996/996 [00:00<00:00, 2028.27it/s]
+[RESULT] F1_macro: 0.7356, F1_pn: 0.7494, Acc: 0.7510, Rec: 0.7510
+
+[INFO] Running evaluation on: es → en [deepl]
+Tokenizing examples from data/MAD_TSC/deepl/from_es_to_en/test.jsonl:   0%|          | 0/1000 [00:00<?, ?it/s]Tokenizing examples from data/MAD_TSC/deepl/from_es_to_en/test.jsonl:  21%|██        | 206/1000 [00:00<00:00, 2052.14it/s]Tokenizing examples from data/MAD_TSC/deepl/from_es_to_en/test.jsonl:  41%|████      | 412/1000 [00:00<00:00, 2045.22it/s]Tokenizing examples from data/MAD_TSC/deepl/from_es_to_en/test.jsonl:  62%|██████▏   | 617/1000 [00:00<00:00, 2029.18it/s]Tokenizing examples from data/MAD_TSC/deepl/from_es_to_en/test.jsonl:  82%|████████▏ | 820/1000 [00:00<00:00, 2021.82it/s]Tokenizing examples from data/MAD_TSC/deepl/from_es_to_en/test.jsonl: 100%|██████████| 1000/1000 [00:00<00:00, 2024.22it/s]
+[RESULT] F1_macro: 0.7516, F1_pn: 0.7617, Acc: 0.7650, Rec: 0.7650
+
+[INFO] Running evaluation on: it → en [deepl]
+Tokenizing examples from data/MAD_TSC/deepl/from_it_to_en/test.jsonl:   0%|          | 0/999 [00:00<?, ?it/s]Tokenizing examples from data/MAD_TSC/deepl/from_it_to_en/test.jsonl:  21%|██        | 209/999 [00:00<00:00, 2084.45it/s]Tokenizing examples from data/MAD_TSC/deepl/from_it_to_en/test.jsonl:  42%|████▏     | 418/999 [00:00<00:00, 2086.41it/s]Tokenizing examples from data/MAD_TSC/deepl/from_it_to_en/test.jsonl:  63%|██████▎   | 627/999 [00:00<00:00, 2066.76it/s]Tokenizing examples from data/MAD_TSC/deepl/from_it_to_en/test.jsonl:  83%|████████▎ | 834/999 [00:00<00:00, 2057.96it/s]Tokenizing examples from data/MAD_TSC/deepl/from_it_to_en/test.jsonl: 100%|██████████| 999/999 [00:00<00:00, 2055.80it/s]
+[RESULT] F1_macro: 0.7293, F1_pn: 0.7460, Acc: 0.7447, Rec: 0.7447
+
+[INFO] Running evaluation on: pt → en [deepl]
+Tokenizing examples from data/MAD_TSC/deepl/from_pt_to_en/test.jsonl:   0%|          | 0/1000 [00:00<?, ?it/s]Tokenizing examples from data/MAD_TSC/deepl/from_pt_to_en/test.jsonl:  20%|██        | 205/1000 [00:00<00:00, 2046.73it/s]Tokenizing examples from data/MAD_TSC/deepl/from_pt_to_en/test.jsonl:  41%|████      | 412/1000 [00:00<00:00, 2060.11it/s]Tokenizing examples from data/MAD_TSC/deepl/from_pt_to_en/test.jsonl:  62%|██████▏   | 619/1000 [00:00<00:00, 2044.57it/s]Tokenizing examples from data/MAD_TSC/deepl/from_pt_to_en/test.jsonl:  82%|████████▏ | 824/1000 [00:00<00:00, 2041.86it/s]Tokenizing examples from data/MAD_TSC/deepl/from_pt_to_en/test.jsonl: 100%|██████████| 1000/1000 [00:00<00:00, 2035.62it/s]
+[RESULT] F1_macro: 0.7299, F1_pn: 0.7371, Acc: 0.7450, Rec: 0.7450
+
+[INFO] Running evaluation on: nl → en [deepl]
+Tokenizing examples from data/MAD_TSC/deepl/from_nl_to_en/test.jsonl:   0%|          | 0/1000 [00:00<?, ?it/s]Tokenizing examples from data/MAD_TSC/deepl/from_nl_to_en/test.jsonl:  21%|██        | 206/1000 [00:00<00:00, 2056.17it/s]Tokenizing examples from data/MAD_TSC/deepl/from_nl_to_en/test.jsonl:  41%|████▏     | 413/1000 [00:00<00:00, 2060.73it/s]Tokenizing examples from data/MAD_TSC/deepl/from_nl_to_en/test.jsonl:  62%|██████▏   | 620/1000 [00:00<00:00, 2047.93it/s]Tokenizing examples from data/MAD_TSC/deepl/from_nl_to_en/test.jsonl:  82%|████████▎ | 825/1000 [00:00<00:00, 2040.61it/s]Tokenizing examples from data/MAD_TSC/deepl/from_nl_to_en/test.jsonl: 100%|██████████| 1000/1000 [00:00<00:00, 2037.78it/s]
+[RESULT] F1_macro: 0.7184, F1_pn: 0.7404, Acc: 0.7360, Rec: 0.7360
+
+[INFO] Running evaluation on: ro → en [deepl]
+Tokenizing examples from data/MAD_TSC/deepl/from_ro_to_en/test.jsonl:   0%|          | 0/999 [00:00<?, ?it/s]Tokenizing examples from data/MAD_TSC/deepl/from_ro_to_en/test.jsonl:  21%|██        | 205/999 [00:00<00:00, 2044.60it/s]Tokenizing examples from data/MAD_TSC/deepl/from_ro_to_en/test.jsonl:  41%|████      | 411/999 [00:00<00:00, 2050.05it/s]Tokenizing examples from data/MAD_TSC/deepl/from_ro_to_en/test.jsonl:  62%|██████▏   | 617/999 [00:00<00:00, 2049.42it/s]Tokenizing examples from data/MAD_TSC/deepl/from_ro_to_en/test.jsonl:  82%|████████▏ | 822/999 [00:00<00:00, 2043.46it/s]Tokenizing examples from data/MAD_TSC/deepl/from_ro_to_en/test.jsonl: 100%|██████████| 999/999 [00:00<00:00, 2039.24it/s]
+[RESULT] F1_macro: 0.7311, F1_pn: 0.7458, Acc: 0.7467, Rec: 0.7467
+
+==============================
+Evaluating on translation: M2M12B
+==============================
+
+[INFO] Running evaluation on: de → en [m2m12B]
+Tokenizing examples from data/MAD_TSC/m2m12B/from_de_to_en/test.jsonl:   0%|          | 0/984 [00:00<?, ?it/s]Tokenizing examples from data/MAD_TSC/m2m12B/from_de_to_en/test.jsonl:  21%|██        | 206/984 [00:00<00:00, 2053.87it/s]Tokenizing examples from data/MAD_TSC/m2m12B/from_de_to_en/test.jsonl:  42%|████▏     | 415/984 [00:00<00:00, 2074.13it/s]Tokenizing examples from data/MAD_TSC/m2m12B/from_de_to_en/test.jsonl:  63%|██████▎   | 623/984 [00:00<00:00, 2068.16it/s]Tokenizing examples from data/MAD_TSC/m2m12B/from_de_to_en/test.jsonl:  84%|████████▍ | 830/984 [00:00<00:00, 2055.21it/s]Tokenizing examples from data/MAD_TSC/m2m12B/from_de_to_en/test.jsonl: 100%|██████████| 984/984 [00:00<00:00, 2047.53it/s]
+[RESULT] F1_macro: 0.7039, F1_pn: 0.7148, Acc: 0.7154, Rec: 0.7154
+
+[INFO] Running evaluation on: fr → en [m2m12B]
+Tokenizing examples from data/MAD_TSC/m2m12B/from_fr_to_en/test.jsonl:   0%|          | 0/994 [00:00<?, ?it/s]Tokenizing examples from data/MAD_TSC/m2m12B/from_fr_to_en/test.jsonl:  21%|██        | 205/994 [00:00<00:00, 2040.51it/s]Tokenizing examples from data/MAD_TSC/m2m12B/from_fr_to_en/test.jsonl:  42%|████▏     | 413/994 [00:00<00:00, 2061.03it/s]Tokenizing examples from data/MAD_TSC/m2m12B/from_fr_to_en/test.jsonl:  62%|██████▏   | 620/994 [00:00<00:00, 2053.84it/s]Tokenizing examples from data/MAD_TSC/m2m12B/from_fr_to_en/test.jsonl:  83%|████████▎ | 826/994 [00:00<00:00, 2045.84it/s]Tokenizing examples from data/MAD_TSC/m2m12B/from_fr_to_en/test.jsonl: 100%|██████████| 994/994 [00:00<00:00, 2036.76it/s]
+[RESULT] F1_macro: 0.7332, F1_pn: 0.7512, Acc: 0.7495, Rec: 0.7495
+
+[INFO] Running evaluation on: es → en [m2m12B]
+Tokenizing examples from data/MAD_TSC/m2m12B/from_es_to_en/test.jsonl:   0%|          | 0/994 [00:00<?, ?it/s]Tokenizing examples from data/MAD_TSC/m2m12B/from_es_to_en/test.jsonl:  21%|██        | 204/994 [00:00<00:00, 2036.06it/s]Tokenizing examples from data/MAD_TSC/m2m12B/from_es_to_en/test.jsonl:  41%|████      | 410/994 [00:00<00:00, 2049.52it/s]Tokenizing examples from data/MAD_TSC/m2m12B/from_es_to_en/test.jsonl:  62%|██████▏   | 616/994 [00:00<00:00, 2051.47it/s]Tokenizing examples from data/MAD_TSC/m2m12B/from_es_to_en/test.jsonl:  83%|████████▎ | 822/994 [00:00<00:00, 2038.47it/s]Tokenizing examples from data/MAD_TSC/m2m12B/from_es_to_en/test.jsonl: 100%|██████████| 994/994 [00:00<00:00, 2030.65it/s]
+[RESULT] F1_macro: 0.7521, F1_pn: 0.7694, Acc: 0.7656, Rec: 0.7656
+
+[INFO] Running evaluation on: it → en [m2m12B]
+Tokenizing examples from data/MAD_TSC/m2m12B/from_it_to_en/test.jsonl:   0%|          | 0/967 [00:00<?, ?it/s]Tokenizing examples from data/MAD_TSC/m2m12B/from_it_to_en/test.jsonl:  21%|██        | 204/967 [00:00<00:00, 2034.43it/s]Tokenizing examples from data/MAD_TSC/m2m12B/from_it_to_en/test.jsonl:  43%|████▎     | 411/967 [00:00<00:00, 2051.56it/s]Tokenizing examples from data/MAD_TSC/m2m12B/from_it_to_en/test.jsonl:  64%|██████▍   | 617/967 [00:00<00:00, 2051.92it/s]Tokenizing examples from data/MAD_TSC/m2m12B/from_it_to_en/test.jsonl:  85%|████████▌ | 823/967 [00:00<00:00, 2041.67it/s]Tokenizing examples from data/MAD_TSC/m2m12B/from_it_to_en/test.jsonl: 100%|██████████| 967/967 [00:00<00:00, 2034.55it/s]
+[RESULT] F1_macro: 0.7208, F1_pn: 0.7459, Acc: 0.7353, Rec: 0.7353
+
+[INFO] Running evaluation on: pt → en [m2m12B]
+Tokenizing examples from data/MAD_TSC/m2m12B/from_pt_to_en/test.jsonl:   0%|          | 0/993 [00:00<?, ?it/s]Tokenizing examples from data/MAD_TSC/m2m12B/from_pt_to_en/test.jsonl:  20%|██        | 203/993 [00:00<00:00, 2020.65it/s]Tokenizing examples from data/MAD_TSC/m2m12B/from_pt_to_en/test.jsonl:  41%|████      | 409/993 [00:00<00:00, 2041.01it/s]Tokenizing examples from data/MAD_TSC/m2m12B/from_pt_to_en/test.jsonl:  62%|██████▏   | 614/993 [00:00<00:00, 2033.54it/s]Tokenizing examples from data/MAD_TSC/m2m12B/from_pt_to_en/test.jsonl:  82%|████████▏ | 818/993 [00:00<00:00, 2025.21it/s]Tokenizing examples from data/MAD_TSC/m2m12B/from_pt_to_en/test.jsonl: 100%|██████████| 993/993 [00:00<00:00, 2019.25it/s]
+[RESULT] F1_macro: 0.7142, F1_pn: 0.7384, Acc: 0.7331, Rec: 0.7331
+
+[INFO] Running evaluation on: nl → en [m2m12B]
+Tokenizing examples from data/MAD_TSC/m2m12B/from_nl_to_en/test.jsonl:   0%|          | 0/990 [00:00<?, ?it/s]Tokenizing examples from data/MAD_TSC/m2m12B/from_nl_to_en/test.jsonl:  20%|██        | 202/990 [00:00<00:00, 2012.84it/s]Tokenizing examples from data/MAD_TSC/m2m12B/from_nl_to_en/test.jsonl:  41%|████      | 405/990 [00:00<00:00, 2021.29it/s]Tokenizing examples from data/MAD_TSC/m2m12B/from_nl_to_en/test.jsonl:  62%|██████▏   | 610/990 [00:00<00:00, 2029.81it/s]Tokenizing examples from data/MAD_TSC/m2m12B/from_nl_to_en/test.jsonl:  82%|████████▏ | 813/990 [00:00<00:00, 2028.36it/s]Tokenizing examples from data/MAD_TSC/m2m12B/from_nl_to_en/test.jsonl: 100%|██████████| 990/990 [00:00<00:00, 2020.54it/s]
+[RESULT] F1_macro: 0.7244, F1_pn: 0.7350, Acc: 0.7374, Rec: 0.7374
+
+[INFO] Running evaluation on: ro → en [m2m12B]
+Tokenizing examples from data/MAD_TSC/m2m12B/from_ro_to_en/test.jsonl:   0%|          | 0/995 [00:00<?, ?it/s]Tokenizing examples from data/MAD_TSC/m2m12B/from_ro_to_en/test.jsonl:  20%|██        | 201/995 [00:00<00:00, 2004.69it/s]Tokenizing examples from data/MAD_TSC/m2m12B/from_ro_to_en/test.jsonl:  41%|████      | 406/995 [00:00<00:00, 2029.73it/s]Tokenizing examples from data/MAD_TSC/m2m12B/from_ro_to_en/test.jsonl:  61%|██████▏   | 610/995 [00:00<00:00, 2034.00it/s]Tokenizing examples from data/MAD_TSC/m2m12B/from_ro_to_en/test.jsonl:  82%|████████▏ | 814/995 [00:00<00:00, 2030.81it/s]Tokenizing examples from data/MAD_TSC/m2m12B/from_ro_to_en/test.jsonl: 100%|██████████| 995/995 [00:00<00:00, 2021.79it/s]
+[RESULT] F1_macro: 0.7361, F1_pn: 0.7442, Acc: 0.7477, Rec: 0.7477
+
+[INFO] Cross-lingual metrics saved at experiments/run_outputs/en_roberta_spc/en_roberta_spc_run1_exp/metrics/cross_lingual_eval_results_full_metrics.json
+Traceback (most recent call last):
+  File "/scratch/user/ps41/ws/nlp/reproduce/MAD_TSC/src/tscbench/evaluation/eval_translations_spc.py", line 204, in <module>
+    json.dump(noise_analysis, f, indent=4)
+  File "/sw/eb/sw/Python/3.10.8-GCCcore-12.2.0/lib/python3.10/json/__init__.py", line 179, in dump
+    for chunk in iterable:
+  File "/sw/eb/sw/Python/3.10.8-GCCcore-12.2.0/lib/python3.10/json/encoder.py", line 431, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/sw/eb/sw/Python/3.10.8-GCCcore-12.2.0/lib/python3.10/json/encoder.py", line 376, in _iterencode_dict
+    raise TypeError(f'keys must be str, int, float, bool or None, '
+TypeError: keys must be str, int, float, bool or None, not tuple
+[Sat Apr 26 16:08:30 CDT 2025] Duration: 00:08:51 (Exit code: 1)
+
